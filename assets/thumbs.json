@@ -396,6 +396,13 @@
       "steam_appid": null,
       "url": null,
       "메모": "2026-11-28 스팀 미등록·인벤 이미지는 핫링크 차단이라 브랜드 타일 사용."
+    },
+    "더 라스트 스쿼드 (The Last Squad)": {
+      "mono": "TLS",
+      "name": "THE LAST SQUAD",
+      "steam_appid": "3600590",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3600590/9fab0cc688c2eeb62f10c1d19eabd65763d54369/capsule_616x353.jpg?t=1795506124",
+      "메모": "2026-12-01 상점 og:image."
     }
   },
   "_이미지필요": [
