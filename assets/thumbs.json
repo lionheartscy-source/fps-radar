@@ -291,7 +291,7 @@
       "mono": "CC",
       "name": "CINDER CITY",
       "steam_appid": "4651830",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4651830/74e648073c2d2db0cdbafc3a456b2849bb5d0aaf/capsule_616x353.jpg?t=1794492099",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4651830/74e648073c2d2db0cdbafc3a456b2849bb5d0aaf/capsule_616x353.jpg?t=1796114066",
       "메모": "2026-11-13 등록. 스팀 상점 og:image."
     },
     "DERELIKT": {
@@ -401,8 +401,8 @@
       "mono": "TLS",
       "name": "THE LAST SQUAD",
       "steam_appid": "3600590",
-      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3600590/9fab0cc688c2eeb62f10c1d19eabd65763d54369/capsule_616x353.jpg?t=1795506124",
-      "메모": "2026-12-01 상점 og:image."
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3600590/ef7960c8ea8b5f34e65bcd034827bf321779220f/capsule_616x353.jpg?t=1796091430",
+      "메모": "2026-12-02 상점 og:image로 갱신(출시 후 캡슐 교체)."
     }
   },
   "_이미지필요": [
