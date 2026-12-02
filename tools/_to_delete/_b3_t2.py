@@ -1,0 +1,47 @@
+def row(k,gname,sub,n,date,dsub,typ):
+    return (f'<tr>\n<td><div class="g-cell">{thumb(k)}<span class="g-name">{gname}<em>{sub}</em></span></div></td>\n'
+     f'<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">{B[n+"-d1"]}</span></button><span class="d2">{B[n+"-d2"]}</span></td>\n'
+     f'<td>{date}<span class="dsub">{dsub}</span></td>\n<td><span class="typ">{typ}</span></td>\n<td>{B[n+"-반응"]}</td>\n</tr>')
+TH='<thead><tr><th>게임</th><th>이벤트 / 업데이트</th><th>날짜</th><th>유형</th><th>커뮤니티 반응 · 관전 포인트</th></tr></thead>'
+kr=('<div class="sec" id="kr"><span class="idx">03</span><h2>국내 포커스</h2><span class="rule"></span></div>\n'
+ '<p class="sub-lead">국내 서비스·국내 배경 IP·국내 커뮤니티(<b>인벤·루리웹·아카라이브</b>) 반응 중심.</p>\n'
+ '<div class="evkey"><b>근거 표기</b><span><span class="ev kr">KR·기사</span><span class="d">국내 매체</span></span><span><span class="ev gl">글로벌·기사</span><span class="d">해외 매체</span></span><span><span class="ev cm">커뮤니티</span><span class="d">원문 직접 확인</span></span><span><span class="ev of">공식</span><span class="d">공식 공지</span></span><span><span class="ev mt">지표</span><span class="d">수치</span></span><span><span class="ev na">국내 반응 미확인</span><span class="d">국내 소스 미확인</span></span></div>\n'
+ '<div class="tablewrap"><table>\n'+TH+'\n<tbody>\n'
+ +row('SA','서든어택','해상도 반발 7일째 · 넥슨','03-1','11/26~','오늘 정기점검','패치 · 여론')+'\n'
+ +row('PUBG','배틀그라운드','12월 상점 · IVE 외형 · 크래프톤','03-2','12/2','콘솔 12/10','상점 · 콜라보')+'\n'
+ +row('OW','오버워치2','허드슨 공개 D-1 · 넥슨','03-3','12/4~8','트레일러 02시','영웅 · 대회')+'\n'
+ +row('CC','신더시티','클로즈 알파 D-1 · 엔씨','03-4','12/4~6','NDA 적용','테스트')+'\n</tbody>\n</table></div>\n')
+def ek(cls,lab,link,d):
+    return f'<span><span class="ev {cls}">{lab}</span>{link}<span class="d">{d}</span></span>'
+gl=('<div class="sec" id="gl"><span class="idx">04</span><h2>글로벌 포커스</h2><span class="rule"></span></div>\n'
+ '<p class="sub-lead">근거는 <b>스팀 커뮤니티 토론·리뷰 원문</b>과 <b>SiegeGG·Dot Esports·Liquipedia</b> 등 전문지, 그리고 공식 패치노트입니다.</p>\n'
+ '<div class="evkey">\n<b>오늘 연 해외 커뮤니티</b>\n'
+ +ek('cm','확인',a(U['wdd'],'워독스'),'상위 22건 · 방금 전부터 · 활성 주제 1,909건 · 글 2건 본문')+'\n'
+ +ek('cm','확인',a(U['bfd'],'배틀필드 6'),'상위 22건 · 12분 전부터 · 활성 주제 1,107건 · 글 1건 본문')+'\n'
+ +ek('cm','확인',a(U['tbfd'],'The Brave Few'),'상위 22건 · 6분 전부터 · 활성 주제 118건 · 글 2건 본문')+'\n'
+ +ek('mt','확인','','스팀 Web API 현재 접속자 17종 · 07:35 한 번 · 스팀 상점 11종')+'\n'
+ +ek('gl','매체만','','CS2 메이저: Hotspawn·GosuGamers · OWCS: esports.gg')+'\n'
+ +ek('na','제외','','CS2·오버워치·마블 라이벌즈 토론은 이번 판에 열지 않았습니다')+'\n'
+ +ek('na','축 없음','','발로란트와 서든어택은 스팀 미등록')+'\n</div>\n'
+ '<div class="tablewrap"><table>\n'+TH+'\n<tbody>\n'
+ +row('WD','워독스 (WARDOGS)','휴무 사흘째 · 접속 하락','04-1','12/1~','접속 37,730명','운영 · 여론')+'\n'
+ +row('BF6','배틀필드 6','서버 브라우저 불만','04-2','11/21~','Frozen Aces 12/8','매칭 · 여론')+'\n'
+ +row('BFW','The Brave Few','출시 사흘째 · 긍정 50%','04-3','12/1~','평가 228개','출시 · 결함')+'\n'
+ +row('CS2','Counter-Strike 2','PGL 메이저 Stage 3 첫날','04-4','12/2','~12/6','대회')+'\n</tbody>\n</table></div>\n')
+def lrow(k,name,sub,tag,tagc,dt,dtem,mk,sig,links,grp=False):
+    g=' class="grp"' if grp else ''
+    return (f'<tr{g}>\n<td class="g"><div class="g-cell">{thumb(k)}<span class="g-name">{name}<em>{sub}</em></span></div></td>\n'
+      f'<td><span class="tag {tagc}">{tag}</span></td>\n<td class="dt">{dt}<em>{dtem}</em></td>\n<td class="mk">{mk}</td>\n<td class="sig">{sig}</td>\n<td class="lk">{links}</td>\n</tr>')
+launch=('<div class="sec" id="launch"><span class="idx">05</span><h2>신작 출시·발표</h2><span class="rule"></span></div>\n'
+ '<p class="sub-lead">최근 나온 슈터와 곧 나올 슈터를 한 표에 모읍니다.</p>\n'
+ '<div class="tablewrap launch"><table>\n<colgroup><col class="c-g"><col class="c-s"><col class="c-d"><col class="c-m"><col class="c-sig"><col class="c-l"></colgroup>\n'
+ '<thead><tr><th>게임</th><th>상태</th><th>날짜</th><th>개발 · 배급</th><th>관심 신호</th><th>링크</th></tr></thead>\n<tbody>\n'
+ +lrow('DK','DERELIKT','레트로 SF 호러 FPS','출시','t-new','11.14','해외 11.13','Visuwyg','평가 <b>409개</b> 중 <b>85%</b>(전날 399개) · 접속 <b>44명</b>(전날 50명)',lk(store(3810510),'pc','스팀'))+'\n'
+ +lrow('G8','GUNBOAT-8','해상 탄막 로그라이크','출시','t-new','11.27','앞서 해보기','Orange Acorn Games','평가 <b>34개</b> 중 <b>91%</b>(전날 31개·90%) · 접속 <b>86명</b>(전날 78명)',lk(store(4783980),'pc','스팀'))+'\n'
+ +lrow('BFW','The Brave Few','2차대전 폭격기 협동 슈팅','출시','t-new','12.01','IGDB 11.30','Indub','평가 <b>228개</b> 중 <b>50%</b>(전날 187개·48%) · 접속 <b>145명</b> · 토론 <b>118건</b>',lk(store(4653750),'pc','스팀'))+'\n'
+ +lrow('TLS','더 라스트 스쿼드','협동 좀비 탑다운 슈팅','출시','t-new','12.01','앞서 해보기','STOIC Ent.','평가 <b>4개</b>(전날 1개) · 접속 <b>3명</b>(전날 8명)',lk(store(3600590),'pc','스팀')+'<br>'+lk(U['tls'],'mail','정리 기사'))+'\n'
+ +lrow('HG','HUNGER','1인칭 약탈 슈팅','예정','t-live','12.03','19시 KST · 캐시 일치','GOOD FUN CORP','루리웹 신설 <b>4위</b>(전날 4위) · 평가 <b>0개</b> · 한국어 없음',lk(store(1752080),'pc','스팀'))+'\n'
+ +lrow('CC','신더시티','근미래 서울 오픈월드 3인칭 슈팅','테스트','t-live','12.04','~12.06 클로즈 알파','BIG FIRE GAMES · NC','상점 <b>출시 예정</b> · 테스트 D-<b>1</b> · NDA',lk(store(4651830),'pc','스팀')+'<br>'+lk(U['cc'],'mail','정리 기사'))+'\n'
+ +lrow('CL','Cronos: Lazarus','생존 공포 3인칭 슈팅','예정','t-live','12.04','IGDB 12.03','Bloober Team · PixelAnt Games','IGDB와 <b>1일</b> 차이 · 평가 <b>0개</b> · 한국어 지원',lk(store(4768180),'pc','스팀'))+'\n'
+ +lrow('GE','Guns of Eschaton','웨스턴 소울라이크 FPS','예정','t-live','12.09','IGDB 12.08','Eschatology Entertainment','루리웹 신설 <b>2위</b>(전날 2위) · IGDB와 <b>1일</b> 차이 · 한국어 지원',lk(store(3734220),'pc','스팀'))+'\n'
+ +'</tbody>\n</table></div>\n')
