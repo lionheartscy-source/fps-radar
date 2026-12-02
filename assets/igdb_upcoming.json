@@ -1,17 +1,8 @@
 {
-    "_생성시각":  "2026-12-01 09:20:12",
+    "_생성시각":  "2026-12-02 09:20:12",
     "_범위":  "향후 60일 · 장르=Shooter · PC/PS/Xbox",
     "_주의":  "IGDB 등록 기준이라 국내 게임·미등록 신작은 빠질 수 있음. 웹 검색으로 보완할 것.",
     "releases":  [
-                     {
-                         "name":  "The Falconeer: Revolution Remaster",
-                         "date":  "2026-12-02",
-                         "human":  "Dec 02, 2026",
-                         "platform":  "PlayStation 5",
-                         "igdb_url":  "https://www.igdb.com/games/the-falconeer-revolution-remaster--1",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codcl8.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codcl8.jpg"
-                     },
                      {
                          "name":  "Clanker Town",
                          "date":  "2026-12-03",
@@ -121,6 +112,15 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa2yp.jpg"
                      },
                      {
+                         "name":  "Whispers of The Shadow",
+                         "date":  "2026-12-08",
+                         "human":  "Dec 08, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/whispers-of-the-shadow",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8uv7.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8uv7.jpg"
+                     },
+                     {
                          "name":  "Gunfire Reborn: Lunar Melody",
                          "date":  "2026-12-08",
                          "human":  "Dec 08, 2026",
@@ -157,15 +157,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cod4h1.jpg"
                      },
                      {
-                         "name":  "Runz",
-                         "date":  "2026-12-10",
-                         "human":  "Dec 10, 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/runz--1",
-                         "cover_url":  null,
-                         "banner_url":  null
-                     },
-                     {
                          "name":  "Airsoft Online",
                          "date":  "2026-12-10",
                          "human":  "Dec 10, 2026",
@@ -173,6 +164,24 @@
                          "igdb_url":  "https://www.igdb.com/games/airsoft-online",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cocacl.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cocacl.jpg"
+                     },
+                     {
+                         "name":  "Snowballz",
+                         "date":  "2026-12-10",
+                         "human":  "Dec 10, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/snowballz",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codt94.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codt94.jpg"
+                     },
+                     {
+                         "name":  "Petri Party",
+                         "date":  "2026-12-10",
+                         "human":  "Dec 10, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/petri-party",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coczyb.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coczyb.jpg"
                      },
                      {
                          "name":  "Wilder World: Super Early Access",
@@ -191,6 +200,15 @@
                          "igdb_url":  "https://www.igdb.com/games/angelian-trigger",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaxvc.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaxvc.jpg"
+                     },
+                     {
+                         "name":  "Runz",
+                         "date":  "2026-12-10",
+                         "human":  "Dec 10, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/runz--1",
+                         "cover_url":  null,
+                         "banner_url":  null
                      },
                      {
                          "name":  "One Billion Ducks",
@@ -256,15 +274,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codewv.jpg"
                      },
                      {
-                         "name":  "Crimson System: VÉ\u0085Î Protocol",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/crimson-system-v-d-protocol",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa3f.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaa3f.jpg"
-                     },
-                     {
                          "name":  "Rotten Survivor",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -272,24 +281,6 @@
                          "igdb_url":  "https://www.igdb.com/games/rotten-survivor",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coadxx.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coadxx.jpg"
-                     },
-                     {
-                         "name":  "Black Vultures: Prey of Greed",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/black-vultures-prey-of-greed--1",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa69h.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa69h.jpg"
-                     },
-                     {
-                         "name":  "CrisisX",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/crisisx",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9ik.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa9ik.jpg"
                      },
                      {
                          "name":  "Hellfire Poncho",
@@ -301,22 +292,22 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8bv4.jpg"
                      },
                      {
-                         "name":  "Kvlt",
+                         "name":  "CrisisX",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/kvlt",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fcm.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8fcm.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/crisisx",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9ik.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa9ik.jpg"
                      },
                      {
-                         "name":  "Endlight",
+                         "name":  "Crimson System: VÉ\u0085Î Protocol",
                          "date":  "2026-12-31",
                          "human":  "2026",
-                         "platform":  "PlayStation 4",
-                         "igdb_url":  "https://www.igdb.com/games/endlight",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p69.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co3p69.jpg"
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/crimson-system-v-d-protocol",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa3f.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaa3f.jpg"
                      },
                      {
                          "name":  "Inspektor",
@@ -328,6 +319,24 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coafzt.jpg"
                      },
                      {
+                         "name":  "Endlight",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PlayStation 4",
+                         "igdb_url":  "https://www.igdb.com/games/endlight",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p69.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co3p69.jpg"
+                     },
+                     {
+                         "name":  "Doll Defenders",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PlayStation 5",
+                         "igdb_url":  "https://www.igdb.com/games/doll-defenders",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coajat.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coajat.jpg"
+                     },
+                     {
                          "name":  "Wanted 3D: Dead or Alive",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -337,13 +346,22 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9jl8.jpg"
                      },
                      {
-                         "name":  "Work In Progress",
+                         "name":  "Kvlt",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/work-in-progress",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa68a.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa68a.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/kvlt",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fcm.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8fcm.jpg"
+                     },
+                     {
+                         "name":  "Black Vultures: Prey of Greed",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/black-vultures-prey-of-greed--1",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa69h.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa69h.jpg"
                      },
                      {
                          "name":  "Splash Girls",
@@ -391,15 +409,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9uwr.jpg"
                      },
                      {
-                         "name":  "BoB: Battle of Bots",
-                         "date":  "2026-12-31",
-                         "human":  "Q4 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/bob-battle-of-bots",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4kj.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa4kj.jpg"
-                     },
-                     {
                          "name":  "Mech Log Zero",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -409,13 +418,13 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa5yl.jpg"
                      },
                      {
-                         "name":  "Mudang: Two Hearts",
+                         "name":  "Work In Progress",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/mudang-two-hearts",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co9xzl.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9xzl.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/work-in-progress",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa68a.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa68a.jpg"
                      },
                      {
                          "name":  "Escape Velocity",
@@ -425,6 +434,15 @@
                          "igdb_url":  "https://www.igdb.com/games/escape-velocity--3",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa01s.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa01s.jpg"
+                     },
+                     {
+                         "name":  "BoB: Battle of Bots",
+                         "date":  "2026-12-31",
+                         "human":  "Q4 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/bob-battle-of-bots",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa4kj.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa4kj.jpg"
                      }
                  ]
 }
