@@ -1,26 +1,8 @@
 {
-    "_생성시각":  "2026-12-03 09:20:13",
+    "_생성시각":  "2026-12-04 09:20:14",
     "_범위":  "향후 60일 · 장르=Shooter · PC/PS/Xbox",
     "_주의":  "IGDB 등록 기준이라 국내 게임·미등록 신작은 빠질 수 있음. 웹 검색으로 보완할 것.",
     "releases":  [
-                     {
-                         "name":  "Paper Tanks: Doodle Warzone",
-                         "date":  "2026-12-04",
-                         "human":  "Dec 04, 2026",
-                         "platform":  "Xbox One",
-                         "igdb_url":  "https://www.igdb.com/games/paper-tanks-doodle-warzone",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codge4.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codge4.jpg"
-                     },
-                     {
-                         "name":  "Goblinfall: Defend Da Fort",
-                         "date":  "2026-12-04",
-                         "human":  "Dec 04, 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/goblinfall-defend-da-fort",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codadg.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codadg.jpg"
-                     },
                      {
                          "name":  "Fur Squadron Phoenix",
                          "date":  "2026-12-06",
@@ -121,15 +103,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cod4h1.jpg"
                      },
                      {
-                         "name":  "Airsoft Online",
-                         "date":  "2026-12-10",
-                         "human":  "Dec 10, 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/airsoft-online",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cocacl.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cocacl.jpg"
-                     },
-                     {
                          "name":  "Snowballz",
                          "date":  "2026-12-10",
                          "human":  "Dec 10, 2026",
@@ -146,6 +119,24 @@
                          "igdb_url":  "https://www.igdb.com/games/petri-party",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coczyb.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coczyb.jpg"
+                     },
+                     {
+                         "name":  "Chopper Strike 2",
+                         "date":  "2026-12-10",
+                         "human":  "Dec 10, 2026",
+                         "platform":  "Xbox One",
+                         "igdb_url":  "https://www.igdb.com/games/chopper-strike-2",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coduc8.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coduc8.jpg"
+                     },
+                     {
+                         "name":  "Airsoft Online",
+                         "date":  "2026-12-10",
+                         "human":  "Dec 10, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/airsoft-online",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cocacl.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cocacl.jpg"
                      },
                      {
                          "name":  "Wilder World: Super Early Access",
