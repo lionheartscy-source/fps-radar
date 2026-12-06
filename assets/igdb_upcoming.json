@@ -1,17 +1,8 @@
 {
-    "_생성시각":  "2026-12-05 09:20:14",
+    "_생성시각":  "2026-12-06 09:20:12",
     "_범위":  "향후 60일 · 장르=Shooter · PC/PS/Xbox",
     "_주의":  "IGDB 등록 기준이라 국내 게임·미등록 신작은 빠질 수 있음. 웹 검색으로 보완할 것.",
     "releases":  [
-                     {
-                         "name":  "Fur Squadron Phoenix",
-                         "date":  "2026-12-06",
-                         "human":  "Dec 06, 2026",
-                         "platform":  "Xbox Series X|S",
-                         "igdb_url":  "https://www.igdb.com/games/fur-squadron-phoenix",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coan1a.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coan1a.jpg"
-                     },
                      {
                          "name":  "The Comyths",
                          "date":  "2026-12-07",
@@ -229,15 +220,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codewv.jpg"
                      },
                      {
-                         "name":  "Kvlt",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/kvlt",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fcm.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8fcm.jpg"
-                     },
-                     {
                          "name":  "Endlight",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -256,13 +238,13 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coajat.jpg"
                      },
                      {
-                         "name":  "Hellfire Poncho",
+                         "name":  "External",
                          "date":  "2026-12-31",
-                         "human":  "Q4 2026",
+                         "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/hellfire-poncho",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bv4.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8bv4.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/external",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coak02.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coak02.jpg"
                      },
                      {
                          "name":  "Inspektor",
@@ -283,22 +265,22 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9jl8.jpg"
                      },
                      {
-                         "name":  "External",
+                         "name":  "Kvlt",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/external",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coak02.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coak02.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/kvlt",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8fcm.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8fcm.jpg"
                      },
                      {
-                         "name":  "Chain Shotgun",
+                         "name":  "Hardkill System",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/chain-shotgun",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmht.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobmht.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/hardkill-system",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coas82.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coas82.jpg"
                      },
                      {
                          "name":  "B.O.D.E.",
@@ -319,13 +301,13 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobfaq.jpg"
                      },
                      {
-                         "name":  "Hardkill System",
+                         "name":  "Frog Legs",
                          "date":  "2026-12-31",
                          "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/hardkill-system",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coas82.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coas82.jpg"
+                         "platform":  "Xbox One",
+                         "igdb_url":  "https://www.igdb.com/games/frog-legs",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u07.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9u07.jpg"
                      },
                      {
                          "name":  "Daibadestructor",
@@ -344,6 +326,24 @@
                          "igdb_url":  "https://www.igdb.com/games/down-forward",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coapom.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coapom.jpg"
+                     },
+                     {
+                         "name":  "Chain Shotgun",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/chain-shotgun",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmht.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobmht.jpg"
+                     },
+                     {
+                         "name":  "Hellfire Poncho",
+                         "date":  "2026-12-31",
+                         "human":  "Q4 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/hellfire-poncho",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bv4.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8bv4.jpg"
                      },
                      {
                          "name":  "Grav My Balls",
