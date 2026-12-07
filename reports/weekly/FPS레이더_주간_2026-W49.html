@@ -1,0 +1,702 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>주간 FPS·슈터 레이더 · 2026-W49 (11.30–12.06)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --bg:#EEF1F6; --card:#FFFFFF; --card-2:#F4F6FA;
+  --ink:#161C29; --ink-2:#3B4354; --muted:#6B7488; --faint:#8B93A5;
+  --line:#E1E6EF; --line-soft:#EDF0F6; --zebra:#F7F9FC;
+  --navy:#1B2A4A; --blue:#2E5AAC; --blue-2:#3E6FCB; --blue-soft:#E7EEFB; --blue-line:#CBD9F2;
+  --red:#B3352F; --red-soft:#FBECEA; --amber:#9A6A12; --amber-soft:#FBF2DD;
+  --green:#1F7A4D; --green-soft:#E7F5EC; --violet:#6D4AA6; --violet-soft:#F0EAFA;
+  --shadow:0 1px 2px rgba(22,28,41,.04), 0 6px 18px -12px rgba(22,28,41,.22);
+  --shadow-lift:0 2px 6px rgba(22,28,41,.07), 0 20px 40px -22px rgba(22,28,41,.34);
+  --ring:var(--blue);
+  --mh-grad:linear-gradient(118deg,#152039 0%,#1F2A44 44%,#2B4A7C 100%);
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --radius:14px; --radius-sm:9px;
+}
+html[data-theme="dark"]{
+  --bg:#0E1016; --card:#171A22; --card-2:#1C2029;
+  --ink:#EAECF1; --ink-2:#C3C8D4; --muted:#8B93A5; --faint:#6E7689;
+  --line:#282D38; --line-soft:#20242D; --zebra:#1B1F27;
+  --navy:#CFE0FF; --blue:#7CA6EE; --blue-2:#8FB4F2; --blue-soft:#16202F; --blue-line:#25344C;
+  --red:#EE7469; --red-soft:#2A1715; --amber:#D9AC55; --amber-soft:#241C0E;
+  --green:#63C793; --green-soft:#0F2018; --violet:#B79BE6; --violet-soft:#1C1630;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 22px -14px rgba(0,0,0,.7);
+  --shadow-lift:0 2px 6px rgba(0,0,0,.5), 0 22px 44px -22px rgba(0,0,0,.85);
+  --mh-grad:linear-gradient(118deg,#0C1220 0%,#111A2E 46%,#1B3357 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:15px;line-height:1.66;letter-spacing:-.003em;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ring);outline-offset:3px;border-radius:4px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:0 0 6px 0;font-size:14px;font-weight:700}
+.skip:focus{left:0}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,var(--blue),var(--blue-2));transition:width .12s linear}
+
+.masthead{position:relative;background:var(--mh-grad);color:#fff;
+  padding:30px 0 34px;border-bottom:1px solid rgba(255,255,255,.06)}
+.mh-inner{max-width:1400px;margin:0 auto;padding:0 40px}
+.masthead .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#AFC4EC;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.masthead .eyebrow .live{width:7px;height:7px;border-radius:50%;background:#FF6B5E;flex:none;
+  box-shadow:0 0 0 0 rgba(255,107,94,.5);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 7px rgba(255,107,94,0)}100%{box-shadow:0 0 0 0 rgba(255,107,94,0)}}
+.masthead h1{margin:0;font-size:clamp(23px,3.1vw,30px);font-weight:800;line-height:1.24;letter-spacing:-.02em;color:#fff}
+.masthead .meta{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;
+  font-size:13px;color:#C7D2E6}
+.masthead .meta b{color:#fff;font-weight:700}
+.masthead .cover-pill{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  color:#EAF0FB;padding:3px 12px;border-radius:999px;font-size:12.5px;font-weight:700}
+.themebtn{position:absolute;top:22px;right:24px;min-height:36px;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#EAF0FB;border-radius:9px;
+  padding:8px 12px;font-family:var(--sans);font-size:12px;font-weight:600;cursor:pointer;transition:background .15s}
+.themebtn:hover{background:rgba(255,255,255,.18)}
+.themebtn .val{font-family:var(--mono);font-size:11px;letter-spacing:.06em}
+
+.wrap{max-width:1400px;margin:0 auto;padding:22px 40px 80px}
+
+.lead{color:var(--ink-2);font-size:14.5px;line-height:1.8;margin:0 0 16px;max-width:80ch}
+.lead b{color:var(--ink);font-weight:600;box-shadow:inset 0 -8px 0 var(--blue-soft)}
+
+.notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 22px;padding:12px 15px;background:var(--blue-soft);
+  border:1px solid var(--blue-line);border-radius:var(--radius-sm);font-size:13px;color:var(--ink-2);line-height:1.6}
+.notice .k{font-size:11.5px;font-weight:800;color:var(--blue);white-space:nowrap;padding-top:1px}
+.notice b{color:var(--ink)}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 17px 16px;
+  box-shadow:var(--shadow);border-top:4px solid var(--blue)}
+.kpi.good{border-top-color:var(--green)} .kpi.warn{border-top-color:var(--amber)} .kpi.risk{border-top-color:var(--red)}
+.kpi .lbl{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.kpi .big{font-size:22px;font-weight:800;color:var(--navy);line-height:1.15;margin-bottom:6px;letter-spacing:-.02em}
+.kpi.risk .big{color:var(--red)}
+.kpi .sub{font-size:12.5px;color:var(--muted);line-height:1.55}
+.kpi .sub a{font-weight:600;border-bottom:1px dashed var(--blue-line)}
+.kpi .sub a:hover{text-decoration:none;border-bottom-style:solid}
+.kpi .sep{opacity:.4;padding:0 3px}
+
+.sec{display:flex;align-items:center;gap:12px;margin:44px 0 6px;scroll-margin-top:16px}
+.sec .idx{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--blue);flex:none}
+.sec h2{margin:0;font-size:18px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.sec .rule{flex:1;height:1px;background:var(--line)}
+.sub-lead{color:var(--muted);font-size:13.5px;margin:8px 0 16px;max-width:74ch;line-height:1.7}
+.sub-lead b{color:var(--ink-2);font-weight:600}
+
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:820px;font-size:13.5px}
+thead th{position:sticky;top:0;z-index:2;background:var(--card-2);color:var(--navy);text-align:left;
+  padding:11px 14px;font-weight:800;font-size:12.5px;white-space:nowrap;border-bottom:2px solid var(--blue)}
+tbody td{padding:12px 14px;border-top:1px solid var(--line-soft);vertical-align:top}
+tbody tr:nth-child(even){background:var(--zebra)}
+tbody tr:hover{background:var(--blue-soft)}
+.game{font-weight:800;color:var(--navy);line-height:1.3}
+.ev{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.02em;padding:2px 7px;border-radius:999px;border:1px solid;white-space:nowrap;margin-right:5px}
+.ev::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.85}
+.ev.kr{color:var(--blue);background:var(--blue-soft);border-color:var(--blue-line)}
+.ev.gl{color:var(--violet);background:var(--violet-soft);border-color:color-mix(in srgb,var(--violet) 30%,transparent)}
+.ev.cm{color:var(--green);background:var(--green-soft);border-color:color-mix(in srgb,var(--green) 30%,transparent)}
+.ev.mt{color:var(--amber);background:var(--amber-soft);border-color:color-mix(in srgb,var(--amber) 34%,transparent)}
+.ev.na{color:var(--muted);background:var(--card-2);border-color:var(--line)}
+.ev.of{color:var(--ink-2);background:var(--card-2);border-color:var(--line-soft)}
+.evkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:2px 0 14px;padding:10px 14px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:var(--radius-sm);background:var(--card-2);font-size:12.5px;color:var(--ink-2)}
+.evkey b{color:var(--navy);font-size:12px;letter-spacing:.01em}
+.evkey span.d{color:var(--muted)}
+.trend{font-family:var(--mono);font-size:17px;font-weight:700}
+.trend.up{color:var(--green)} .trend.down{color:var(--red)} .trend.flat{color:var(--muted)}
+.evrow{display:block;margin:0 0 7px}
+.evrow .ev{margin-bottom:4px}
+.lb{display:block;margin-top:5px}
+
+.timeline{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px 10px;box-shadow:var(--shadow)}
+.timeline h3{margin:0 0 3px;font-size:15px;font-weight:700;letter-spacing:-.01em}
+.timeline .hint{margin:0 0 14px;font-size:12.5px;color:var(--muted)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:78px 50px 1fr;gap:14px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line-soft)}
+.tl li:first-child{border-top:none}
+.tl .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+.tl .s{font-size:11px;font-weight:800;text-align:center;padding:2px 0;border-radius:5px;line-height:1.5}
+.tl .s.end{background:var(--red-soft);color:var(--red)} .tl .s.start{background:var(--blue-soft);color:var(--blue)}
+.tl .s.on{background:var(--green-soft);color:var(--green)} .tl .s.due{background:var(--card-2);color:var(--muted)}
+.tl .t{font-size:14px;color:var(--ink-2);line-height:1.55}
+.tl .t b{color:var(--ink);font-weight:600}
+.tl .t .win{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-left:6px}
+
+.risk{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:var(--radius);padding:17px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.risk.high{border-left-color:var(--red)}
+.risk .lvl{font-size:11.5px;font-weight:800;color:var(--amber);margin-bottom:7px}
+.risk.high .lvl{color:var(--red)}
+.risk h3{margin:0 0 11px;font-size:16px;font-weight:800;color:var(--navy);letter-spacing:-.015em;line-height:1.4}
+.risk .row{display:grid;grid-template-columns:62px 1fr;gap:14px;margin-bottom:8px;font-size:13.5px;color:var(--ink-2);line-height:1.65}
+.risk .row .k{font-size:11.5px;font-weight:700;color:var(--muted);padding-top:4px}
+.risk .row b{color:var(--ink);font-weight:600}
+
+.act{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.act .num{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;flex:none;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.act h3{margin:0 0 6px;font-size:15.5px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.act p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.act p b{color:var(--ink);font-weight:600}
+
+.digest{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 22px;box-shadow:var(--shadow)}
+.dg{list-style:none;margin:0;padding:0}
+.dg li{display:grid;grid-template-columns:64px 92px 1fr;gap:14px;align-items:baseline;padding:13px 0;border-top:1px solid var(--line-soft)}
+.dg li:first-child{border-top:none}
+.dg .no{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--blue)}
+.dg .dt{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+.dg .hl{font-size:14px;color:var(--ink-2);line-height:1.55}
+.dg .hl a{font-weight:600}
+@media(max-width:640px){ .dg li{grid-template-columns:1fr;gap:3px} }
+
+.caveat{border:1px dashed var(--line);border-radius:var(--radius-sm);padding:14px 17px;margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.7}
+.caveat .k{display:block;font-size:11.5px;font-weight:800;color:var(--amber);margin-bottom:6px}
+.caveat b{color:var(--ink-2)}
+.caveat .crow{display:grid;grid-template-columns:76px 1fr;gap:0 12px;align-items:baseline;margin:0 0 6px}
+.caveat .crow:last-child{margin-bottom:0}
+.caveat .ck{font-family:var(--mono);font-weight:700;letter-spacing:.02em;text-align:center;padding:2px 0;border-radius:999px;
+  white-space:nowrap;border:1px solid;font-size:10px;border-color:var(--line);background:var(--card-2);color:var(--muted)}
+
+.sources{margin-top:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);overflow:hidden}
+.sources summary{cursor:pointer;list-style:none;padding:15px 20px;display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700;color:var(--ink);min-height:44px}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary::after{content:"+";margin-left:auto;font-family:var(--mono);font-size:17px;color:var(--muted);transition:transform .25s}
+.sources[open] summary::after{transform:rotate(45deg)}
+.sources .body{padding:0 20px 18px}
+.sources ul{margin:0;padding:0;list-style:none;columns:2;column-gap:34px}
+.sources li{font-size:12.5px;line-height:1.6;margin:0 0 11px;color:var(--muted);break-inside:avoid;padding-left:12px;border-left:1px solid var(--line-soft)}
+.sources li b{display:block;color:var(--ink-2);font-weight:700;margin-bottom:2px}
+.colophon{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.7}
+.colophon b{color:var(--navy)}
+
+/* 리드 라벨 줄 구조 (일간 판에서 복사) */
+.lead{max-width:none}
+.lead .lrow{display:grid;grid-template-columns:76px 1fr;gap:0 12px;align-items:baseline;margin:0 0 8px}
+.lead .lrow:last-child{margin-bottom:0}
+.lead .lk{font-family:var(--mono);font-weight:700;letter-spacing:.02em;text-align:center;padding:2px 0;border-radius:999px;
+  white-space:nowrap;border:1px solid;font-size:10.5px;border-color:var(--blue-line);background:var(--blue-soft);color:var(--blue)}
+.lead .lrow.hi .lk{border-color:#E6BCB8;background:var(--red-soft);color:var(--red)}
+.lead .lrow.hi .lt{font-size:15.5px;color:var(--ink);line-height:1.6}
+@media(max-width:820px){
+  .lead .lrow,.caveat .crow{grid-template-columns:1fr;gap:3px}
+  .lead .lk,.caveat .ck{justify-self:start;padding:2px 10px}
+}
+
+@media(max-width:900px){ .mh-inner,.wrap{padding-left:18px;padding-right:18px} .themebtn{right:14px} }
+@media(max-width:560px){
+  .kpis{grid-template-columns:1fr}
+  .masthead h1{font-size:21px} .risk .row{grid-template-columns:1fr;gap:2px} .sources ul{columns:1}
+  .act{grid-template-columns:1fr;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{#prog,.skip,.themebtn{display:none}.masthead{background:#1F2A44!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{max-width:none}.sources ul{columns:1}body{background:#fff}}
+
+/* 일간 판(09-27)에서 복사: 썸네일·태그·표 스타일 */
+   FPS·슈터 레이더 — 디자인 템플릿 v3
+   상단부(네이비 그라디언트 헤더 + 4-KPI): 확정본 유지
+   그 아래 섹션: v2 템플릿 구조(표·동향 카드·리스크·액션·출처) · 풀폭 단일 컬럼
+   ═══════════════════════════════════════════════════════════ */
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:920px;font-size:13.5px}
+.g-cell{display:flex;gap:13px;align-items:flex-start;min-width:230px}
+.thumb{width:128px;height:60px;flex:none;border-radius:8px;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--navy),#12203b)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.noimg img{display:none}
+.thumb.noimg{background:linear-gradient(135deg,#25406e 0%,#152039 100%)}.thumb.noimg::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(118deg,rgba(255,255,255,.055) 0 5px,transparent 5px 13px)}.thumb.noimg::after{content:attr(data-name);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:6px 9px;text-align:center;font-weight:800;font-size:12.5px;line-height:1.25;letter-spacing:-.01em;color:rgba(255,255,255,.96);text-shadow:0 1px 5px rgba(0,0,0,.45)}
+.game-sub{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:1px}
+.date-cell{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.pt{margin:0;color:var(--ink-2);line-height:1.6}
+.pt b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;margin-bottom:2px}
+.t-new{background:var(--blue-soft);color:var(--blue)} .t-live{background:var(--card-2);color:var(--muted)}
+.t-risk{background:var(--red-soft);color:var(--red)} .t-good{background:var(--green-soft);color:var(--green)}
+.t-warn{background:var(--amber-soft);color:var(--amber)}
+.src-inline a{font-size:12px;font-weight:600;border-bottom:1px dashed var(--blue-line)}
+.src-inline a:hover{text-decoration:none;border-bottom-style:solid}
+.src-inline{display:block;margin-top:10px;padding-top:7px;border-top:1px dashed var(--line)}
+.src-inline::before{content:'출처';display:inline-block;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-right:7px;vertical-align:1px}
+td .pt-lead{display:block;margin-bottom:5px}
+.hero .under .evrow{margin-bottom:6px}
+.trend-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden;box-shadow:var(--shadow);transition:border-color .18s,box-shadow .18s;display:flex;flex-direction:column}
+.tcard .tbanner{position:relative;aspect-ratio:2.5/1;background:linear-gradient(135deg,var(--navy),#12203b);overflow:hidden}
+.tcard .tbanner img{width:100%;height:100%;object-fit:cover;filter:saturate(.92)}
+.tcard .tbanner.noimg img{display:none}
+.tcard .tbanner.noimg{background:linear-gradient(135deg,#25406e 0%,#152039 100%)}.tcard .tbanner.noimg::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(118deg,rgba(255,255,255,.055) 0 7px,transparent 7px 18px)}.tcard .tbanner.noimg::after{content:attr(data-name);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px 16px;text-align:center;font-weight:800;font-size:19px;line-height:1.25;color:rgba(255,255,255,.96);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.tcard .tin{padding:16px 18px 17px;flex:1}
+.tcard:hover{border-color:var(--muted);box-shadow:var(--shadow-lift)}
+.tcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+.tcard .gm{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.tcard h3{margin:0 0 8px;font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.45;color:var(--ink)}
+.tcard p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.65}
+.tcard p b{color:var(--ink);font-weight:600}
+.tcard .obs{margin-top:9px;padding-left:12px;border-left:2px solid var(--line);font-size:12.5px}
+.tcard .obs .k{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-bottom:3px}
+.tcard .src{margin-top:11px;font-size:12px;color:var(--muted)}
+.tl li.today{background:linear-gradient(90deg,var(--red-soft),transparent 72%);margin:0 -22px;padding-left:22px;padding-right:22px}
+.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hero{position:relative;display:block;text-decoration:none;color:inherit;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s}
+.hero:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);text-decoration:none}
+.hero .shot{position:relative;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,var(--navy),#12203b)}
+.hero .shot img{width:100%;height:100%;object-fit:cover}
+.hero .shot.noimg img{display:none}
+.hero .shot.noimg{background:linear-gradient(135deg,#2a4778 0%,#141f38 100%)}.hero .shot.noimg::before{content:attr(data-name);position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;padding:0 22px 46px;text-align:center;font-weight:800;font-size:26px;line-height:1.25;color:rgba(255,255,255,.22);letter-spacing:-.01em}
+.hero .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,10,14,.94) 0%,rgba(8,10,14,.55) 40%,rgba(8,10,14,.05) 74%)}
+.hero .rank{position:absolute;top:11px;left:13px;z-index:2;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.hero .flag{position:absolute;top:12px;right:12px;z-index:2;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:5px;background:var(--red);color:#fff}
+.hero .flag.n{background:rgba(255,255,255,.93);color:#14161A}
+.hero .over{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 16px}
+.hero .over .gm{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:5px}
+.hero .over h3{margin:0;color:#fff;font-size:16px;font-weight:700;line-height:1.42;letter-spacing:-.02em;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero .under{padding:14px 16px 15px;font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.hero .under b{color:var(--ink);font-weight:600}
+@media(max-width:820px){ .heroes{grid-template-columns:1fr 1fr} }
+@media(max-width:600px){ .heroes{grid-template-columns:1fr} }
+.risk .lesson{margin-top:12px;background:var(--amber-soft);border-radius:var(--radius-sm);padding:12px 15px;font-size:13px;color:var(--ink-2);line-height:1.7}
+.risk .lesson .k{display:block;font-size:11.5px;font-weight:800;color:var(--amber);margin-bottom:6px}
+.risk .lesson b{color:var(--ink);font-weight:600}
+.risk .lesson ol{margin:0;padding-left:17px} .risk .lesson li{margin:4px 0}
+@media print{#prog,.skip,.themebtn,.tpl-note{display:none}.masthead{background:#1F2A44!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{max-width:none}.sources ul{columns:1}body{background:#fff}}
+/* 일간 판에서 복사: lead·ev2·obs·launch·dgroup 블록 */
+
+/* 2026-09-04 추가: 리드·유의사항 가독성 — 가로를 넓게 쓰고 항목마다 라벨을 단다 */
+.lead{max-width:none}
+.lead .lrow,.caveat .crow{display:grid;grid-template-columns:76px 1fr;gap:0 12px;align-items:baseline}
+.lead .lrow{margin:0 0 8px}
+.lead .lrow:last-child,.caveat .crow:last-child{margin-bottom:0}
+.caveat .crow{margin:0 0 6px}
+.lead .lk,.caveat .ck{font-family:var(--mono);font-weight:700;letter-spacing:.02em;text-align:center;
+  padding:2px 0;border-radius:999px;white-space:nowrap;border:1px solid}
+.lead .lk{font-size:10.5px;border-color:var(--blue-line);background:var(--blue-soft);color:var(--blue)}
+.lead .lrow.hi .lk{border-color:#E6BCB8;background:var(--red-soft);color:var(--red)}
+.lead .lrow.hi .lt{font-size:15.5px;color:var(--ink);line-height:1.6}
+.caveat .ck{font-size:10px;border-color:var(--line);background:var(--card-2);color:var(--muted)}
+@media(max-width:820px){
+  .lead .lrow,.caveat .crow{grid-template-columns:1fr;gap:3px}
+  .lead .lk,.caveat .ck{justify-self:start;padding:2px 10px}
+}
+/* 2026-09-04 추가: 03·04 표 칸 배분 — 반응 칸이 가장 넓어야 한다 */
+.tablewrap table{table-layout:fixed;min-width:1080px}
+.tablewrap th:nth-child(1),.tablewrap td:nth-child(1){width:19%}
+.tablewrap th:nth-child(2),.tablewrap td:nth-child(2){width:22%}
+.tablewrap th:nth-child(3),.tablewrap td:nth-child(3){width:9%}
+.tablewrap th:nth-child(4),.tablewrap td:nth-child(4){width:9%}
+.tablewrap th:nth-child(5),.tablewrap td:nth-child(5){width:41%}
+.tablewrap td{overflow-wrap:anywhere}
+.g-cell{min-width:0;gap:11px}
+.thumb{width:92px;height:52px}
+@media(max-width:1180px){
+  .tablewrap th:nth-child(1),.tablewrap td:nth-child(1){width:22%}
+  .tablewrap th:nth-child(2),.tablewrap td:nth-child(2){width:23%}
+  .tablewrap th:nth-child(5),.tablewrap td:nth-child(5){width:37%}
+}
+
+/* ── 표 2열: 한 줄 요약 + 오버/탭 상세 (2026-09-09 도입) ── */
+.ev2{position:relative}
+.ev2 .e2{display:block;width:100%;text-align:left;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer}
+.ev2 .d1{display:block;padding-right:16px}
+.ev2 .e2::after{content:"";position:absolute;top:.45em;right:0;width:6px;height:6px;border-right:1.6px solid var(--muted);border-bottom:1.6px solid var(--muted);transform:rotate(45deg);transition:transform .15s ease;opacity:.75}
+.ev2 .d2{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--muted);font-size:.94em;line-height:1.62}
+.ev2 .e2:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.ev2.open .d2{display:block}
+.ev2.open .e2::after{transform:rotate(-135deg);opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .ev2:hover .d2{display:block}
+  .ev2:hover .e2::after{opacity:1}
+}
+@media print{ .ev2 .d2{display:block} .ev2 .e2::after{display:none} }
+
+/* ── 05 관전 포인트: 라벨만 보이고 오버·탭으로 펼침 (2026-09-09) ── */
+.obs{position:relative}
+.obs .e2{display:block;width:100%;text-align:left;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer}
+.obs .k{margin-bottom:0;padding-right:14px}
+.obs .e2::after{content:"";position:absolute;top:.3em;right:0;width:5px;height:5px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);transition:transform .15s ease;opacity:.7}
+.obs .d2{display:none;margin-top:5px}
+.obs .e2:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.obs.open .d2{display:block}
+.obs.open .e2::after{transform:rotate(-135deg);opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .obs:hover .d2{display:block}
+  .obs:hover .e2::after{opacity:1}
+}
+@media print{ .obs .d2{display:block} .obs .e2::after{display:none} }
+
+/* ═══ 05 신작 출시·발표 표 (2026-09-27 신설) ═══ */
+/* 열 순서: 게임(썸네일) / 상태 / 날짜 / 개발·배급 / 관심 신호 / 링크(마지막) */
+/* ⚠ .tablewrap th:nth-child() 너비 규칙(03·04용)이 여기까지 걸리므로 더 높은 특정도로 덮어쓴다. */
+.tablewrap.launch table{min-width:1080px;table-layout:fixed}
+.tablewrap.launch th:nth-child(1),.tablewrap.launch td:nth-child(1){width:28%}
+.tablewrap.launch th:nth-child(2),.tablewrap.launch td:nth-child(2){width:7%}
+.tablewrap.launch th:nth-child(3),.tablewrap.launch td:nth-child(3){width:7%}
+.tablewrap.launch th:nth-child(4),.tablewrap.launch td:nth-child(4){width:9%}
+.tablewrap.launch th:nth-child(5),.tablewrap.launch td:nth-child(5){width:42%}
+.tablewrap.launch th:nth-child(6),.tablewrap.launch td:nth-child(6){width:7%}
+.launch col.c-g{width:28%} .launch col.c-s{width:7%} .launch col.c-d{width:7%}
+.launch col.c-m{width:9%} .launch col.c-sig{width:42%} .launch col.c-l{width:7%}
+.launch thead th,.launch tbody td{padding:11px 10px}
+.launch .g-cell{gap:9px;min-width:0;align-items:center}
+.launch .thumb{width:64px;height:36px;border-radius:6px}
+.launch .thumb.noimg::after{font-size:9px;line-height:1.15;padding:2px 4px;letter-spacing:-.02em}
+.launch .g-name{font-weight:700;color:var(--ink);line-height:1.35;min-width:0;
+  overflow-wrap:normal;word-break:keep-all;hyphens:none}
+.launch .g-name em{display:block;font-style:normal;font-weight:500;font-size:11.5px;color:var(--muted);margin-top:3px}
+.launch td.dt{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink-2);font-weight:600}
+.launch td.dt em{display:block;font-family:var(--sans);font-style:normal;font-weight:500;font-size:11px;color:var(--faint);margin-top:3px;white-space:normal}
+.launch td.mk{color:var(--muted);font-size:12px;line-height:1.45;word-break:keep-all}
+.launch td.sig{color:var(--ink-2);line-height:1.55;word-break:keep-all}
+.launch td.sig b{color:var(--ink);font-weight:700}
+.launch td.lk{font-size:12px;line-height:1.55;border-left:1px solid var(--line-soft)}
+.launch thead th:nth-child(6){border-left:1px solid var(--line-soft)}
+.launch td.lk a{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;margin:1px 0}
+.launch td.lk svg{flex:none;width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.4;
+  stroke-linecap:round;stroke-linejoin:round;opacity:.72}
+.launch td.lk a:hover svg{opacity:1}
+.launch tbody tr:nth-child(even) td{background:var(--zebra)}
+/* 묶음 행(그날 몰린 출시·쇼케이스)은 맨 아래에 모으고 구분선을 둔다 */
+.launch tbody tr.grp td{border-top:2px solid var(--line)}
+.launch tbody tr.grp + tr.grp td{border-top:1px solid var(--line-soft)}
+.launch tbody tr.grp .g-name{color:var(--ink-2)}
+
+/* ═══ 01 일정 — 날짜별 아코디언 (2026-09-27 도입) ═══ */
+.timeline details.dgroup{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--card);margin:0 0 8px;overflow:hidden}
+.timeline details.dgroup[open]{box-shadow:var(--shadow)}
+.timeline details.dgroup>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  padding:9px 14px;background:var(--card-2);font-size:13.5px;font-weight:700;letter-spacing:-.01em;
+  border-bottom:1px solid transparent}
+.timeline details.dgroup[open]>summary{border-bottom-color:var(--line-soft)}
+.timeline details.dgroup>summary::-webkit-details-marker{display:none}
+.timeline details.dgroup>summary::after{content:"";margin-left:auto;width:7px;height:7px;flex:none;
+  border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s ease}
+.timeline details.dgroup[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.timeline details.dgroup>summary:hover{background:var(--blue-soft)}
+.timeline details.dgroup>summary:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
+.timeline details.dgroup>summary .dg-d{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--navy)}
+.timeline details.dgroup>summary .dg-t{font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  background:var(--red);color:#fff;border-radius:999px;padding:1px 8px}
+.timeline details.dgroup>summary .dg-n{font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:0 7px}
+.timeline details.dgroup.today>summary{background:var(--red-soft)}
+.timeline details.dgroup.today>summary .dg-d{color:var(--red)}
+.timeline details.dgroup>.tl{padding:2px 14px 8px}
+.timeline details.dgroup>.tl li{grid-template-columns:50px 1fr;gap:12px}
+.timeline details.dgroup>.tl li.today{background:none;margin:0;padding-left:0;padding-right:0}
+@media print{
+  .timeline details.dgroup>summary::after{display:none}
+  .timeline details.dgroup>.tl{display:block}
+}
+@media (max-width:560px){
+  .timeline details.dgroup>.tl li{grid-template-columns:44px 1fr;gap:9px}
+}
+
+/* 주간 02 표 칸 배분 */
+.tablewrap.temp table{min-width:1000px;table-layout:fixed}
+.tablewrap.temp th:nth-child(1),.tablewrap.temp td:nth-child(1){width:18%}
+.tablewrap.temp th:nth-child(2),.tablewrap.temp td:nth-child(2){width:27%}
+.tablewrap.temp th:nth-child(3),.tablewrap.temp td:nth-child(3){width:7%}
+.tablewrap.temp th:nth-child(4),.tablewrap.temp td:nth-child(4){width:48%}
+.tablewrap.temp td.tr{text-align:center}
+.risk.plain{border-left-color:var(--blue)}
+.risk.plain .lvl{color:var(--blue)}
+
+</style></head><body>
+<a class="skip" href="#main">본문 바로가기</a>
+<div id="prog" aria-hidden="true"></div>
+<header class="masthead">
+<button class="themebtn" id="themebtn" type="button" aria-pressed="false" title="화면 테마">
+<span class="lbltext">테마</span><span class="val" id="themelbl">LIGHT</span>
+</button>
+<div class="mh-inner">
+<p class="eyebrow"><span class="live"></span>FPS · 슈터 위클리 커뮤니티/이벤트 레이더</p>
+<h1>주간 FPS·슈터 레이더</h1>
+<div class="meta">
+<span>주차 <b>2026-W49</b></span>
+<span class="cover-pill">커버기간: 11/30(월) – 12/6(일)</span>
+<span>일간 No.144 – No.150</span>
+</div>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<p class="lead"><span class="lrow hi"><b class="lk">핵심</b><span class="lt"><b>워독스 07시대 접속이 휴무 첫 주에 34% 줄었습니다. 12/4에는 38,326명으로 조금 올랐습니다.</b></span></span><span class="lrow"><b class="lk">국내</b><span class="lt">서든어택 해상도 반발은 9일째까지 이어졌습니다. 공지 댓글은 198개에서 222개로 늘었습니다.</span></span><span class="lrow"><b class="lk">신작</b><span class="lt">HUNGER는 첫날 동시 접속 13,398명을 모았습니다.</span></span><span class="lrow"><b class="lk">해외</b><span class="lt">CS2 메이저에서 Falcons·Astralis가 탈락했습니다.</span></span><span class="lrow"><b class="lk">방법</b><span class="lt">12/5·12/6 판은 12/7에 사후 작성했습니다. 그래서 주중 수치는 12/4까지만 비교합니다.</span></span></p>
+<div class="kpis" id="summary">
+<div class="kpi warn"><div class="lbl">다룬 날</div><div class="big">7일 · 사후 2일</div><div class="sub">일간 <b>No.144</b>–<b>No.150</b> 중 12/5·12/6은 12/7에 사후 작성했습니다</div></div>
+<div class="kpi risk"><div class="lbl">워독스 07시대 접속</div><div class="big">56,982 → 37,730명</div><div class="sub">11/30에서 12/3까지 줄었고 12/4는 <b>38,326명</b>입니다</div></div>
+<div class="kpi risk"><div class="lbl">서든어택 개선패치 7 댓글</div><div class="big">212 → 222개</div><div class="sub">12/1·12/4 판 값이며 해상도 공지는 <b>0건</b>입니다</div></div>
+<div class="kpi"><div class="lbl">HUNGER 첫날 접속</div><div class="big">13,398명</div><div class="sub">12/4 07시대 값이며 평가 708개 중 <b>76%</b>입니다</div></div>
+</div>
+<div class="sec" id="flow"><span class="idx">01</span><h2>이번 주 지배적 흐름</h2><span class="rule"></span></div>
+<p class="sub-lead">일간 리포트 <b>No.144–No.150</b>을 다시 읽어 여러 날에 걸친 변화만 골랐습니다. 새로 검색하지 않았습니다.</p>
+<article class="act">
+<div class="num">1</div>
+<div><h3>워독스 개발진이 쉬는 첫 주에 이용자가 빠졌습니다.</h3>
+<p>접속은 사흘 새 56,982명에서 37,730명이 됐습니다.<span class="lb"></span>12/4엔 부정 평가 독려 글에 답글 65개가 달렸습니다.<span class="lb"></span>12/5엔 치트가 늘었다는 주장 글이 올라왔습니다.<span class="lb"></span>12/6엔 성장 속도가 느리다는 불만이 나왔습니다.<span class="lb"></span><b>휴무 공지 뒤로 운영 창구가 비어 있다는 신호입니다.</b></p>
+</div>
+</article>
+<article class="act">
+<div class="num">2</div>
+<div><h3>서든어택 해상도 반발에 9일째 답이 없습니다.</h3>
+<p>반발은 11/30 나흘째에서 12/5 9일째로 이어졌습니다.<span class="lb"></span>개선패치 7 조회수는 76,746회까지 올랐습니다.<span class="lb"></span>사흘 동안 댓글은 212개에서 222개로 늘었습니다.<span class="lb"></span>12/3 점검·12/4 보상 공지에도 해상도 언급은 없습니다.<span class="lb"></span><b>큰 소식을 연달아 내도 이슈를 빼면 반발은 길어집니다.</b></p>
+</div>
+</article>
+<article class="act">
+<div class="num">3</div>
+<div><h3>연말 신작 출시가 한 주에 한꺼번에 몰렸습니다.</h3>
+<p>The Brave Few는 첫날 긍정 평가가 39%였습니다.<span class="lb"></span>핫픽스 7가지 공지 뒤 12/4에는 50%까지 올랐습니다.<span class="lb"></span>HUNGER는 12/3 출시 첫날 13,398명이 접속했습니다.<span class="lb"></span>"$40 is too much"에는 답글 135개가 붙었습니다.<span class="lb"></span><b>첫날 평가가 회복될 때는 핫픽스 공지가 먼저 나왔습니다.</b></p>
+</div>
+</article>
+<article class="act">
+<div class="num">4</div>
+<div><h3>CS2 메이저 Stage 3에서 이변이 이어졌습니다.</h3>
+<p>첫날에는 Vitality와 MOUZ가 나란히 졌습니다.<span class="lb"></span>12/5엔 디펜딩 챔피언 Falcons도 탈락했습니다.<span class="lb"></span>OWCS 월드 파이널에서는 T1이 8강을 3:0으로 이겼습니다.<span class="lb"></span>오버워치는 12/4 허드슨 트레일러를 공개했습니다.<span class="lb"></span><b>이변이 잦은 주라 한국 시각 요약을 찾는 수요가 있습니다.</b></p>
+</div>
+</article>
+<div class="sec" id="temp"><span class="idx">02</span><h2>게임별 온도 변화</h2><span class="rule"></span></div>
+<div class="evkey"><b>근거 표기</b><span><span class="ev cm">커뮤니티</span><span class="d">원문 직접 확인</span></span><span><span class="ev of">공식</span><span class="d">공식 공지</span></span><span><span class="ev mt">지표</span><span class="d">수치</span></span><span><span class="ev gl">글로벌·기사</span><span class="d">해외 매체</span></span><span><span class="ev kr">KR·기사</span><span class="d">국내 매체</span></span><span><span class="ev na">국내 반응 미확인</span><span class="d">국내 소스 미확인</span></span></div>
+<div class="tablewrap temp"><table>
+<thead><tr><th>게임</th><th>이번 주 흐름</th><th>온도</th><th>근거</th></tr></thead>
+<tbody>
+<tr>
+<td><span class="game">서든어택</span><span class="game-sub">해상도 반발 · 무응답 9일</span></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">해상도 반발에 운영진 답변이 9일째 없습니다.</span></button><span class="d2">개선패치 7 공지 조회수는 76,746회까지 늘었습니다.<span class="lb"></span>같은 글 댓글도 212개에서 222개로 불어났습니다.<span class="lb"></span>12/3 점검·12/4 보상 공지에 해상도 언급이 없었습니다.</span></td>
+<td class="tr"><span class="trend down">↓</span></td>
+<td><span class="evrow"><span class="ev of">공식</span><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 운영 공지가 이어져도 해상도 이야기는 빠졌습니다.<span class="lb"></span><b>① 기간</b> 11/30 나흘째였던 반발이 <b>12/5에는 9일째가 됐습니다.</b><span class="lb"></span><b>② 조회</b> 공지는 71,680회에서 76,746회까지 읽혔습니다. 같은 글의 댓글은 <b>212개에서 222개로 늘었습니다.</b><span class="lb"></span><b>③ 침묵</b> 12/3 점검에서는 NMIXX 캐릭터가 나왔습니다. <b>12/4 보상 공지에도 해상도 언급은 없었습니다.</b></td>
+</tr>
+<tr>
+<td><span class="game">워독스 WARDOGS</span><span class="game-sub">휴무 첫 주 · 접속 하락</span></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">개발진 휴무 첫 주에 접속자가 눈에 띄게 줄었습니다.</span></button><span class="d2">07시대 접속은 11/30에 56,982명이었습니다.<span class="lb"></span>휴무 사흘째인 12/3에는 37,730명까지 내려갔습니다.<span class="lb"></span>12/4에는 38,326명으로 전날보다 596명 늘었습니다.</span></td>
+<td class="tr"><span class="trend down">↓</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 휴무가 시작된 뒤 불만 게시물이 날마다 올라왔습니다.<span class="lb"></span><b>① 여론</b> 한국어 평가 3,074개 가운데 긍정은 39%입니다. 12/4 부정 리뷰를 독려하는 글에는 <b>답글 65개가 달렸습니다.</b><span class="lb"></span><b>② 보안</b> 12/5에는 치트가 늘었다는 주장이 올라왔습니다.<span class="lb"></span><b>③ 진행</b> 12/6 소감 글은 <b>성장 속도가 느리다고 적었습니다.</b></td>
+</tr>
+<tr>
+<td><span class="game">HUNGER</span><span class="game-sub">출시 · 첫날 1만 3천 명</span></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">출시 첫날 동시 접속이 13,398명을 찍었습니다.</span></button><span class="d2">12/3 19시에 출시됐고 한국어는 지원하지 않습니다.<span class="lb"></span>첫날 평가 708개 가운데 76%가 긍정이었습니다.<span class="lb"></span>12/5 패치 뒤에는 더 자주 튕긴다는 글이 올라왔습니다.</span></td>
+<td class="tr"><span class="trend up">↑</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 기대와 불만이 출시 첫 주에 한꺼번에 커졌습니다.<span class="lb"></span><b>① 관심</b> 12/3 루리웹 신설 게시판 4위에 올랐습니다. 출시 첫날 동시 접속은 <b>13,398명을 기록했습니다.</b><span class="lb"></span><b>② 가격</b> "$40 is too much" 글의 <b>답글은 135개입니다.</b><span class="lb"></span><b>③ 안정</b> 12/5 패치 뒤 더 자주 튕긴다는 제보가 나왔습니다. 이 내용은 12/7 사후 작성 때 확인했습니다.</td>
+</tr>
+<tr>
+<td><span class="game">The Brave Few</span><span class="game-sub">첫날 39% → 50%</span></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">핫픽스 뒤 긍정 평가가 39%에서 50%로 올랐습니다.</span></button><span class="d2">12/1 첫날 평가 82개 가운데 긍정은 39%였습니다.<span class="lb"></span>같은 날 개발자가 핫픽스 7가지를 공지했습니다.<span class="lb"></span>12/4에는 평가 259개 가운데 50%가 긍정이었습니다.</span></td>
+<td class="tr"><span class="trend up">↑</span></td>
+<td><span class="evrow"><span class="ev mt">지표</span><span class="ev cm">커뮤니티</span></span> 핫픽스 공지 뒤 이용자 반응이 빠르게 돌아섰습니다.<span class="lb"></span><b>① 추이</b> 12/2에는 평가 187개 가운데 48%가 긍정이었습니다. <b>12/3 228개, 12/4 259개에서도 50%가 유지됐습니다.</b><span class="lb"></span><b>② 대응</b> 12/1 개발자가 7가지 핫픽스를 바로 공지했습니다.<span class="lb"></span><b>③ 이용</b> 접속자는 <b>258명, 145명, 101명 순으로 줄었습니다.</b></td>
+</tr>
+<tr>
+<td><span class="game">Counter-Strike 2</span><span class="game-sub">메이저 Stage 3 이변</span></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">메이저 Stage 3에서 강팀이 잇달아 탈락했습니다.</span></button><span class="d2">12/2 첫날 Vitality와 MOUZ가 나란히 졌습니다.<span class="lb"></span>12/4에는 Astralis가 0-3으로 탈락했습니다.<span class="lb"></span>12/5에는 Falcons가 Aurora에 1:2로 졌습니다.</span></td>
+<td class="tr"><span class="trend up">↑</span></td>
+<td><span class="evrow"><span class="ev gl">해외</span><span class="ev mt">지표</span></span> 메이저 Stage 3에서 이변이 매일 이어졌습니다.<span class="lb"></span><b>① 첫날</b> Vitality와 MOUZ가 12/2에 졌습니다.<span class="lb"></span><b>② 3라운드</b> Astralis가 12/4 0-3으로 탈락했습니다.<span class="lb"></span><b>③ 4라운드</b> 디펜딩 챔피언 Falcons가 1:2로 졌습니다.</td>
+</tr>
+<tr>
+<td><span class="game">배틀필드 6</span><span class="game-sub">접속 하락 · 규칙 개편 예고</span></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">접속이 줄어든 가운데 티켓 규칙 개편이 예고됐습니다.</span></button><span class="d2">12/3 접속은 전날 20,102명에서 18,688명이 됐습니다.<span class="lb"></span>컨퀘스트는 시작 티켓을 900장으로 바꿀 예정입니다.<span class="lb"></span>Labs 시험에서 격차 중앙값이 43% 줄었습니다.</span></td>
+<td class="tr"><span class="trend flat">→</span></td>
+<td><span class="evrow"><span class="ev of">공식</span><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 이용자 수가 빠지는 동안 공식 안내는 새 규칙에 쏠렸습니다.<span class="lb"></span><b>① 접속</b> 12/3에는 18,688명으로 전날보다 줄었습니다.<span class="lb"></span><b>② 반응</b> 12/4 VSS 글에 답글 169개가 달렸습니다.<span class="lb"></span><b>③ 공지</b> 알려진 문제 고정글은 10/27 갱신에서 멈췄습니다.</td>
+</tr>
+</tbody>
+</table></div>
+<div class="sec" id="newgames"><span class="idx">03</span><h2>이번 주 신작 출시·발표</h2><span class="rule"></span></div>
+<p class="sub-lead">일간 05 표를 주 단위로 합쳤습니다. 날짜와 링크는 일간 판에서 확인된 값만 옮겼고, 12/5·12/6 사후판 수치는 증감에 쓰지 않았습니다.</p>
+<div class="tablewrap launch"><table>
+<colgroup><col class="c-g"><col class="c-s"><col class="c-d"><col class="c-m"><col class="c-sig"><col class="c-l"></colgroup>
+<thead><tr><th>게임</th><th>상태</th><th>날짜</th><th>개발 · 배급</th><th>관심 신호</th><th>링크</th></tr></thead>
+<tbody>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="TBF" data-name="THE BRAVE FEW"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4653750/01164ac838c4305df20612eb3eddf57dd85cb893/capsule_616x353.jpg?t=1795816227" alt=""></span><span class="g-name">The Brave Few<em>2차대전 폭격기 협동 슈팅</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.01<em>IGDB 11.30</em></td>
+<td class="mk">Indub</td>
+<td class="sig">평가 <b>82개</b>·39%(12/1) → <b>259개</b>·<b>50%</b>(12/4) · 접속 258명 → <b>101명</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/4653750/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="TLS" data-name="THE LAST SQUAD"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3600590/ef7960c8ea8b5f34e65bcd034827bf321779220f/capsule_616x353.jpg?t=1796091430" alt=""></span><span class="g-name">더 라스트 스쿼드<em>협동 좀비 탑다운 슈팅</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.01<em>앞서 해보기</em></td>
+<td class="mk">STOIC Ent.</td>
+<td class="sig">평가 <b>7개</b>(12/4) · 접속 <b>5명</b> · 위시리스트 90% 이상 해외(12/1 판)</td>
+<td class="lk"><a href="https://store.steampowered.com/app/3600590/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a><br><a href="https://www.inven.co.kr/webzine/news/?news=323986" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="3.3" width="13" height="9.4" rx="1.4"/><path d="m2.3 4.7 5.7 3.9 5.7-3.9"/></svg><span>정리 기사</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="HG" data-name="HUNGER"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_616x353.jpg?t=1794322378" alt=""></span><span class="g-name">HUNGER<em>1인칭 약탈 슈팅</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.03<em>19시 KST · 앞서 해보기</em></td>
+<td class="mk">GOOD FUN CORP</td>
+<td class="sig">루리웹 신설 <b>4위</b>(12/3) · 첫날 접속 <b>13,398명</b> · 평가 708개 중 <b>76%</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/1752080/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="CL" data-name="CRONOS: LAZARUS"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4768180/411a12bf6a84488dfa98243ac44afd670beb3166/capsule_616x353.jpg?t=1793200387" alt=""></span><span class="g-name">Cronos: Lazarus<em>생존 공포 확장 DLC</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.04<em>해외 12.03 · IGDB 12.03</em></td>
+<td class="mk">Bloober Team · PixelAnt</td>
+<td class="sig">평가 <b>63개</b>·79%(12/4) · IGDB와 <b>1일</b> 차이</td>
+<td class="lk"><a href="https://store.steampowered.com/app/4768180/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="CC" data-name="CINDER CITY"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4651830/74e648073c2d2db0cdbafc3a456b2849bb5d0aaf/capsule_616x353.jpg?t=1796114066" alt=""></span><span class="g-name">신더시티<em>근미래 서울 오픈월드 3인칭 슈팅</em></span></div></td>
+<td><span class="tag t-warn">테스트</span></td>
+<td class="dt">12.05<em>KST 첫 세션 · PST 12.04</em></td>
+<td class="mk">BIG FIRE GAMES · NC</td>
+<td class="sig">알파 2차 12/5~7(KST) · 루리웹 신설 상위 14개 밖(12/7 확인)</td>
+<td class="lk"><a href="https://store.steampowered.com/app/4651830/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a><br><a href="https://www.invenglobal.com/articles/28538/cinder-city-sets-december-4th-steam-closed-alpha-with-a-larger-open-world-and-two-new-dungeons" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="3.3" width="13" height="9.4" rx="1.4"/><path d="m2.3 4.7 5.7 3.9 5.7-3.9"/></svg><span>정리 기사</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="GE" data-name="GUNS OF ESCHATON"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d7bbf1a79027e0d819187cf7e17f785375887d1d/capsule_616x353.jpg?t=1795618362" alt=""></span><span class="g-name">Guns of Eschaton<em>웨스턴 소울라이크 FPS</em></span></div></td>
+<td><span class="tag t-live">예정</span></td>
+<td class="dt">12.09<em>IGDB 12.08</em></td>
+<td class="mk">Eschatology · 4Divinity</td>
+<td class="sig">루리웹 신설 <b>2위</b>를 주 내내 유지 · 12/9 출시</td>
+<td class="lk"><a href="https://store.steampowered.com/app/3734220/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="DK" data-name="DERELIKT"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109" alt=""></span><span class="g-name">DERELIKT<em>레트로 SF 호러 FPS</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">11.14<em>해외 11.13</em></td>
+<td class="mk">Visuwyg · Hyperstrange</td>
+<td class="sig">평가 <b>411개</b>·85%(12/4) · 접속 50명 안팎</td>
+<td class="lk"><a href="https://store.steampowered.com/app/3810510/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+</tbody>
+</table></div>
+<div class="sec" id="repeat"><span class="idx">04</span><h2>반복 관찰</h2><span class="rule"></span></div>
+<article class="risk plain">
+<div class="lvl">반복 1 · 침묵</div>
+<h3>큰 공지가 연달아 나와도 해상도 이야기는 빠졌습니다.</h3>
+<div class="row"><span class="k">관찰</span><span>서든어택은 12/3 점검 공지에서 해상도를 다루지 않았습니다.<span class="lb"></span>12/4 시즌 계급 보상 안내에도 관련 언급이 없었습니다.<span class="lb"></span>배틀필드 6 알려진 문제 고정글은 10/27에서 멈췄습니다.<span class="lb"></span>두 게임 모두 이용자가 기다린 답을 한 주 내내 내놓지 않았습니다.<span class="lb"></span><b>공지가 잇달아 나와도 이슈를 빼면 반발은 길어집니다.</b></span></div>
+</article>
+<article class="risk plain">
+<div class="lvl">반복 2 · 치트</div>
+<h3>개발진이 쉬는 사이 치트 이야기가 커뮤니티에 올라왔습니다.</h3>
+<div class="row"><span class="k">관찰</span><span>워독스는 12월 한 달 개발진 휴무에 들어갔습니다.<span class="lb"></span>12/4에는 부정 평가를 독려하는 게시물에 답글 65개가 달렸습니다.<span class="lb"></span>이튿날에는 치트가 늘었다고 주장하는 글이 올라왔습니다.<span class="lb"></span>서든어택은 매일 이용제한을 알렸고 12/5에는 4명이었습니다.<span class="lb"></span><b>휴무 공지에 제재 창구가 열려 있다는 안내가 필요합니다.</b></span></div>
+</article>
+<article class="risk plain">
+<div class="lvl">반복 3 · 가격</div>
+<h3>앞서 해보기 신작마다 가격과 첫날 평가가 화제였습니다.</h3>
+<div class="row"><span class="k">관찰</span><span>HUNGER는 가격이 비싸다는 글에 답글 135개가 달렸습니다.<span class="lb"></span>The Brave Few는 첫날 긍정 39%에서 출발했습니다.<span class="lb"></span>핫픽스 7가지를 공지한 뒤 12/4에는 50%까지 올랐습니다.<span class="lb"></span>더 라스트 스쿼드는 위시리스트의 90% 이상이 해외에서 나왔습니다.<span class="lb"></span><b>평가 회복보다 핫픽스 공지가 앞섰다는 점을 기억해야 합니다.</b></span></div>
+</article>
+<div class="sec" id="next"><span class="idx">05</span><h2>다음 주 일정</h2><span class="rule"></span></div>
+<div class="timeline">
+<h3>다음 주 일정 12건</h3>
+<p class="hint">12월 7일부터 12월 13일까지입니다. 12/7 판 일정표에서 옮겼고 IGDB 소규모 항목은 뺐습니다.</p>
+<details class="dgroup" open>
+<summary><span class="dg-d">12.07 월</span><span class="dg-n">1건</span></summary>
+<ol class="tl"><li><span class="s end">종료</span><span class="t"><b>신더시티 클로즈 알파</b> 마지막 세션이 끝납니다<span class="win">07~11시 KST</span></span></li></ol>
+</details>
+<details class="dgroup" open>
+<summary><span class="dg-d">12.08 화</span><span class="dg-n">3건</span></summary>
+<ol class="tl"><li><span class="s start">시작</span><span class="t"><b>오버워치 시즌 6</b> 허드슨과 열립니다<span class="win">PT 기준</span></span></li><li><span class="s start">시작</span><span class="t"><b>배틀필드 6 Frozen Aces</b> 예고됐습니다<span class="win">플래툰은 연기</span></span></li><li><span class="s end">종료</span><span class="t"><b>오버워치 군림 이벤트</b> 끝납니다<span class="win">패치노트</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.09 수</span><span class="dg-n">2건</span></summary>
+<ol class="tl"><li><span class="s start">시작</span><span class="t"><b>Guns of Eschaton</b> 스팀에 나옵니다<span class="win">상점 12/9</span></span></li><li><span class="s end">종료</span><span class="t"><b>오버워치 달빛 품은 꽃 신령</b> 끝납니다<span class="win">09시</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.10 목</span><span class="dg-n">3건</span></summary>
+<ol class="tl"><li><span class="s start">시작</span><span class="t"><b>CS2 메이저 플레이오프</b> 시작됩니다<span class="win">~12/13</span></span></li><li><span class="s start">시작</span><span class="t"><b>워프레임: 타우</b> 업데이트가 열립니다<span class="win">전 플랫폼</span></span></li><li><span class="s start">시작</span><span class="t"><b>배그 업데이트 44.2</b> 콘솔에 적용됩니다<span class="win">10:00~18:00</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.11 금</span><span class="dg-n">2건</span></summary>
+<ol class="tl"><li><span class="s start">시작</span><span class="t"><b>The Game Awards 2026</b> 열립니다<span class="win">현지 12/10 LA</span></span></li><li><span class="s end">종료</span><span class="t"><b>마블 라이벌즈 2주년</b> 끝납니다<span class="win">11시</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.13 일</span><span class="dg-n">1건</span></summary>
+<ol class="tl"><li><span class="s end">종료</span><span class="t"><b>CS2 메이저 결승</b> 열립니다<span class="win">5판 3선승</span></span></li></ol>
+</details>
+</div>
+<div class="sec" id="action"><span class="idx">06</span><h2>CM 액션 제안</h2><span class="rule"></span></div>
+<article class="act">
+<div class="num">1</div>
+<div><h3>휴무 공지에 제재·장애 대응 창구를 함께 적습니다.</h3>
+<p>워독스 개발진은 12월 한 달 동안 쉰다고 알렸습니다.<span class="lb"></span>접속은 사흘 만에 56,982명에서 37,730명이 됐습니다.<span class="lb"></span>12/4 부정 평가 독려 글에 답글 65개가 붙었습니다.<span class="lb"></span>우리도 쉬는 기간 공지에 제재·장애 창구를 꼭 넣겠습니다.</p>
+</div>
+</article>
+<article class="act">
+<div class="num">2</div>
+<div><h3>첫날 평가가 낮으면 하루 안에 핫픽스 목록을 고정합니다.</h3>
+<p>The Brave Few는 첫날 긍정 39%로 출발했습니다.<span class="lb"></span>개발자는 같은 날 핫픽스 7가지를 공지했습니다.<span class="lb"></span>평가는 12/2 48%, 12/4 50%까지 올라왔습니다.<span class="lb"></span>우리도 첫날이 부진하면 하루 안에 수정 목록을 고정하겠습니다.</p>
+</div>
+</article>
+<div class="sec" id="digest"><span class="idx">07</span><h2>날짜별 다이제스트</h2><span class="rule"></span></div>
+<div class="digest">
+<ol class="dg">
+<li><span class="no">No.144</span><span class="dt">11.30 (월)</span><span class="hl"><a href="../2026-11/FPS레이더_2026-11-30.html">서든어택 해상도 패치 반발이 나흘째지만 후속 공지는 없습니다.</a></span></li>
+<li><span class="no">No.145</span><span class="dt">12.01 (화)</span><span class="hl"><a href="../2026-12/FPS레이더_2026-12-01.html">서든어택 해상도 반발이 5일째인데 후속 공지는 없습니다.</a></span></li>
+<li><span class="no">No.146</span><span class="dt">12.02 (수)</span><span class="hl"><a href="../2026-12/FPS레이더_2026-12-02.html">서든어택 반발 6일째, 12/3 점검 공지에도 해상도 언급은 없습니다.</a></span></li>
+<li><span class="no">No.147</span><span class="dt">12.03 (목)</span><span class="hl"><a href="../2026-12/FPS레이더_2026-12-03.html">워독스 접속이 3만 7천 명대로 줄었고 개발진은 사흘째 쉽니다.</a></span></li>
+<li><span class="no">No.148</span><span class="dt">12.04 (금)</span><span class="hl"><a href="../2026-12/FPS레이더_2026-12-04.html">HUNGER가 출시 첫날 동시 접속 1만 3천 명대를 찍었습니다.</a></span></li>
+<li><span class="no">No.149</span><span class="dt">12.05 (토)</span><span class="hl"><a href="../2026-12/FPS레이더_2026-12-05.html">PGL 메이저에서 FUT와 FURIA가 3전 전승으로 먼저 플레이오프에 올랐습니다.</a></span></li>
+<li><span class="no">No.150</span><span class="dt">12.06 (일)</span><span class="hl"><a href="../2026-12/FPS레이더_2026-12-06.html">CS2 메이저 디펜딩 챔피언 Falcons가 Aurora에 져 탈락했습니다.</a></span></li>
+</ol>
+</div>
+<div class="caveat">
+<span class="k">유의사항</span>
+<span class="crow"><b class="ck">재료</b><span>수치는 일간 7편에서 가져왔고 새 검색은 하지 않았습니다.</span></span><span class="crow"><b class="ck">사후</b><span>12/5·12/6 판은 자동 작업이 빠져 12/7에 사후 작성했습니다. 그 두 날 수치는 증감에 쓰지 않았습니다.</span></span><span class="crow"><b class="ck">측정</b><span>접속자는 매일 07시대 스팀 Web API 한 번 값이라 요일 효과가 섞였습니다.</span></span><span class="crow"><b class="ck">표본</b><span>토론 수치는 날마다 연 목록 첫 페이지 상위 글에서 셌습니다.</span></span><span class="crow"><b class="ck">공백</b><span>아카라이브는 이번 주도 열지 못했고 CFS 그랜드 파이널 결과도 확인하지 못했습니다.</span></span>
+</div>
+<details class="sources" id="sources" open>
+<summary>출처 링크 7건</summary>
+<div class="body">
+<ul>
+<li><b>No.144 · 11.30</b><a href="../2026-11/FPS레이더_2026-11-30.html">반발 나흘째와 배그 정책 적용</a></li>
+<li><b>No.145 · 12.01</b><a href="../2026-12/FPS레이더_2026-12-01.html">워독스 휴무 시작</a></li>
+<li><b>No.146 · 12.02</b><a href="../2026-12/FPS레이더_2026-12-02.html">폭파모드와 허드슨 발표</a></li>
+<li><b>No.147 · 12.03</b><a href="../2026-12/FPS레이더_2026-12-03.html">워독스 3만 7천 명대</a></li>
+<li><b>No.148 · 12.04</b><a href="../2026-12/FPS레이더_2026-12-04.html">HUNGER 첫날 1만 3천 명</a></li>
+<li><b>No.149 · 12.05</b><a href="../2026-12/FPS레이더_2026-12-05.html">FUT·FURIA 3-0 (사후)</a></li>
+<li><b>No.150 · 12.06</b><a href="../2026-12/FPS레이더_2026-12-06.html">Falcons 탈락 (사후)</a></li>
+</ul>
+<div class="colophon">
+<b>FPS 이벤트 동향 레이더 · 주간판</b> · 라이온하트 · 자동 생성 리포트 · 2026-W49<br>
+모니터링: 루리웹 · 인벤 · 아카라이브 · 스팀 커뮤니티 · 해외 전문지 (국내+글로벌 병행)
+</div>
+</div>
+</details>
+</div>
+</main>
+
+
+<script>
+(function(){
+  /* 이미지 로드 실패 → 약어 타일 대체 */
+  document.querySelectorAll('.thumb img, .tbanner img, .hero .shot img').forEach(function(img){
+    if(!img.getAttribute('src')){var p0=img.parentElement;if(p0)p0.classList.add('noimg');return;}
+    img.addEventListener('error',function(){var p=img.parentElement;if(p)p.classList.add('noimg');});
+  });
+  /* 표 2열 상세 펼치기 (오버는 CSS, 클릭·키보드는 여기) */
+  document.querySelectorAll('td.ev2 .e2, .obs .e2').forEach(function(b){
+    b.addEventListener('click',function(){
+      var box=b.closest('td.ev2, .obs'),on=box.classList.toggle('open');
+      b.setAttribute('aria-expanded',on?'true':'false');
+    });
+  });
+  /* 01 일정 아코디언 — 인쇄 시 전부 펼침 */
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details.dgroup').forEach(function(d){d.open=true;});});
+  /* 읽기 진행바 */
+  var prog=document.getElementById('prog');
+  function tick(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;prog.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',tick,{passive:true});window.addEventListener('resize',tick);tick();
+  /* 테마 토글 (리포트/뷰어와 동일 localStorage 키 공유) */
+  var root=document.documentElement,btn=document.getElementById('themebtn'),lbl=document.getElementById('themelbl');
+  function apply(t){root.setAttribute('data-theme',t);lbl.textContent=(t==='dark'?'DARK':'LIGHT');
+    btn.setAttribute('aria-pressed',t==='dark'?'true':'false');try{localStorage.setItem('fpsradar-theme',t);}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('fpsradar-theme');}catch(e){}
+  if(!saved&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)saved='dark';
+  apply(saved||'light');
+  btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});
+})();
+</script>
+</body>
+</html>
