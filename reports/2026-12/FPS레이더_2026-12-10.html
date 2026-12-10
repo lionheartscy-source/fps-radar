@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FPS·슈터 데일리 레이더 · 2026-12-10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════════════
+   FPS·슈터 레이더 — 디자인 템플릿 v3
+   상단부(네이비 그라디언트 헤더 + 4-KPI): 확정본 유지
+   그 아래 섹션: v2 템플릿 구조(표·동향 카드·리스크·액션·출처) · 풀폭 단일 컬럼
+   ═══════════════════════════════════════════════════════════ */
+:root{
+  --bg:#EEF1F6; --card:#FFFFFF; --card-2:#F4F6FA;
+  --ink:#161C29; --ink-2:#3B4354; --muted:#6B7488; --faint:#8B93A5;
+  --line:#E1E6EF; --line-soft:#EDF0F6; --zebra:#F7F9FC;
+  --navy:#1B2A4A; --blue:#2E5AAC; --blue-2:#3E6FCB; --blue-soft:#E7EEFB; --blue-line:#CBD9F2;
+  --red:#B3352F; --red-soft:#FBECEA; --amber:#9A6A12; --amber-soft:#FBF2DD;
+  --green:#1F7A4D; --green-soft:#E7F5EC; --violet:#6D4AA6; --violet-soft:#F0EAFA;
+  --shadow:0 1px 2px rgba(22,28,41,.04), 0 6px 18px -12px rgba(22,28,41,.22);
+  --shadow-lift:0 2px 6px rgba(22,28,41,.07), 0 20px 40px -22px rgba(22,28,41,.34);
+  --ring:var(--blue);
+  --mh-grad:linear-gradient(118deg,#152039 0%,#1F2A44 44%,#2B4A7C 100%);
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --radius:14px; --radius-sm:9px;
+}
+html[data-theme="dark"]{
+  --bg:#0E1016; --card:#171A22; --card-2:#1C2029;
+  --ink:#EAECF1; --ink-2:#C3C8D4; --muted:#8B93A5; --faint:#6E7689;
+  --line:#282D38; --line-soft:#20242D; --zebra:#1B1F27;
+  --navy:#CFE0FF; --blue:#7CA6EE; --blue-2:#8FB4F2; --blue-soft:#16202F; --blue-line:#25344C;
+  --red:#EE7469; --red-soft:#2A1715; --amber:#D9AC55; --amber-soft:#241C0E;
+  --green:#63C793; --green-soft:#0F2018; --violet:#B79BE6; --violet-soft:#1C1630;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 22px -14px rgba(0,0,0,.7);
+  --shadow-lift:0 2px 6px rgba(0,0,0,.5), 0 22px 44px -22px rgba(0,0,0,.85);
+  --mh-grad:linear-gradient(118deg,#0C1220 0%,#111A2E 46%,#1B3357 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:15px;line-height:1.66;letter-spacing:-.003em;word-break:keep-all;overflow-wrap:break-word;
+  -webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+img{max-width:100%;display:block}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:2px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ring);outline-offset:3px;border-radius:4px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.skip{position:absolute;left:-9999px;top:0;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:0 0 6px 0;font-size:14px;font-weight:700}
+.skip:focus{left:0}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;z-index:90;background:linear-gradient(90deg,var(--blue),var(--blue-2));transition:width .12s linear}
+
+/* ═══ 상단부(확정본) — 네이비 그라디언트 헤더 + 4-KPI ═══ */
+.masthead{position:relative;background:var(--mh-grad);color:#fff;
+  padding:30px 0 34px;border-bottom:1px solid rgba(255,255,255,.06)}
+.mh-inner{max-width:1400px;margin:0 auto;padding:0 40px}
+.masthead .eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:#AFC4EC;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.masthead .eyebrow .live{width:7px;height:7px;border-radius:50%;background:#FF6B5E;flex:none;
+  box-shadow:0 0 0 0 rgba(255,107,94,.5);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 7px rgba(255,107,94,0)}100%{box-shadow:0 0 0 0 rgba(255,107,94,0)}}
+.masthead h1{margin:0;font-size:clamp(23px,3.1vw,30px);font-weight:800;line-height:1.24;letter-spacing:-.02em;color:#fff}
+.masthead .meta{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;
+  font-size:13px;color:#C7D2E6}
+.masthead .meta b{color:#fff;font-weight:700}
+.masthead .cover-pill{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  color:#EAF0FB;padding:3px 12px;border-radius:999px;font-size:12.5px;font-weight:700}
+.themebtn{position:absolute;top:22px;right:24px;min-height:36px;display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#EAF0FB;border-radius:9px;
+  padding:8px 12px;font-family:var(--sans);font-size:12px;font-weight:600;cursor:pointer;transition:background .15s}
+.themebtn:hover{background:rgba(255,255,255,.18)}
+.themebtn .val{font-family:var(--mono);font-size:11px;letter-spacing:.06em}
+
+.wrap{max-width:1400px;margin:0 auto;padding:22px 40px 80px}
+
+.lead{color:var(--ink-2);font-size:14.5px;line-height:1.8;margin:0 0 16px;max-width:80ch}
+.lead b{color:var(--ink);font-weight:600;box-shadow:inset 0 -8px 0 var(--blue-soft)}
+
+.notice{display:flex;gap:12px;align-items:flex-start;margin:0 0 22px;padding:12px 15px;background:var(--blue-soft);
+  border:1px solid var(--blue-line);border-radius:var(--radius-sm);font-size:13px;color:var(--ink-2);line-height:1.6}
+.notice .k{font-size:11.5px;font-weight:800;color:var(--blue);white-space:nowrap;padding-top:1px}
+.notice b{color:var(--ink)}
+
+/* 4-KPI 행 */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(212px,1fr));gap:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 17px 16px;
+  box-shadow:var(--shadow);border-top:4px solid var(--blue)}
+.kpi.good{border-top-color:var(--green)} .kpi.warn{border-top-color:var(--amber)} .kpi.risk{border-top-color:var(--red)}
+.kpi .lbl{font-size:12px;font-weight:700;color:var(--muted);margin-bottom:8px}
+.kpi .big{font-size:22px;font-weight:800;color:var(--navy);line-height:1.15;margin-bottom:6px;letter-spacing:-.02em}
+.kpi.risk .big{color:var(--red)}
+.kpi .sub{font-size:12.5px;color:var(--muted);line-height:1.55}
+.kpi .sub a{font-weight:600;border-bottom:1px dashed var(--blue-line)}
+.kpi .sub a:hover{text-decoration:none;border-bottom-style:solid}
+.kpi .sep{opacity:.4;padding:0 3px}
+
+/* ═══ 이하 섹션: v2 구조 ═══ */
+.sec{display:flex;align-items:center;gap:12px;margin:44px 0 6px;scroll-margin-top:16px}
+.sec .idx{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--blue);flex:none}
+.sec h2{margin:0;font-size:18px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.sec .rule{flex:1;height:1px;background:var(--line)}
+.sub-lead{color:var(--muted);font-size:13.5px;margin:8px 0 16px;max-width:74ch;line-height:1.7}
+.sub-lead b{color:var(--ink-2);font-weight:600}
+
+/* 표 */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:920px;font-size:13.5px}
+thead th{position:sticky;top:0;z-index:2;background:var(--card-2);color:var(--navy);text-align:left;
+  padding:11px 14px;font-weight:800;font-size:12.5px;white-space:nowrap;border-bottom:2px solid var(--blue)}
+tbody td{padding:12px 14px;border-top:1px solid var(--line-soft);vertical-align:top}
+tbody tr:nth-child(even){background:var(--zebra)}
+tbody tr:hover{background:var(--blue-soft)}
+.g-cell{display:flex;gap:13px;align-items:flex-start;min-width:230px}
+.thumb{width:128px;height:60px;flex:none;border-radius:8px;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--navy),#12203b)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.noimg img{display:none}
+.thumb.noimg{background:linear-gradient(135deg,#25406e 0%,#152039 100%)}.thumb.noimg::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(118deg,rgba(255,255,255,.055) 0 5px,transparent 5px 13px)}.thumb.noimg::after{content:attr(data-name);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:6px 9px;text-align:center;font-weight:800;font-size:12.5px;line-height:1.25;letter-spacing:-.01em;color:rgba(255,255,255,.96);text-shadow:0 1px 5px rgba(0,0,0,.45)}
+.game{font-weight:800;color:var(--navy);line-height:1.3}
+/* ── 근거 유형 라벨: 이 반응이 어디서 나온 것인지 표시 ── */
+.ev{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;font-family:var(--mono);font-size:10.5px;font-weight:600;letter-spacing:.02em;padding:2px 7px;border-radius:999px;border:1px solid;white-space:nowrap;margin-right:5px}
+.ev::before{content:'';width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.85}
+.ev.kr{color:var(--blue);background:var(--blue-soft);border-color:var(--blue-line)}
+.ev.gl{color:var(--violet);background:var(--violet-soft);border-color:color-mix(in srgb,var(--violet) 30%,transparent)}
+.ev.cm{color:var(--green);background:var(--green-soft);border-color:color-mix(in srgb,var(--green) 30%,transparent)}
+.ev.mt{color:var(--amber);background:var(--amber-soft);border-color:color-mix(in srgb,var(--amber) 34%,transparent)}
+.ev.na{color:var(--muted);background:var(--card-2);border-color:var(--line)}
+.ev.of{color:var(--ink-2);background:var(--card-2);border-color:var(--line-soft)}
+.evkey{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:2px 0 14px;padding:10px 14px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:var(--radius-sm);background:var(--card-2);font-size:12.5px;color:var(--ink-2)}
+.evkey b{color:var(--navy);font-size:12px;letter-spacing:.01em}
+.evkey span.d{color:var(--muted)}
+
+.game-sub{display:block;font-size:11px;color:var(--muted);font-weight:500;margin-top:1px}
+.date-cell{font-family:var(--mono);font-size:12px;color:var(--ink-2);white-space:nowrap}
+.pt{margin:0;color:var(--ink-2);line-height:1.6}
+.pt b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap;margin-bottom:2px}
+.t-new{background:var(--blue-soft);color:var(--blue)} .t-live{background:var(--card-2);color:var(--muted)}
+.t-risk{background:var(--red-soft);color:var(--red)} .t-good{background:var(--green-soft);color:var(--green)}
+.t-warn{background:var(--amber-soft);color:var(--amber)}
+.src-inline a{font-size:12px;font-weight:600;border-bottom:1px dashed var(--blue-line)}
+.src-inline a:hover{text-decoration:none;border-bottom-style:solid}
+/* 가독성: 배지 줄 · 출처 줄 분리 (2026-09-04) */
+.evrow{display:block;margin:0 0 7px}
+.evrow .ev{margin-bottom:4px}
+.src-inline{display:block;margin-top:10px;padding-top:7px;border-top:1px dashed var(--line)}
+.src-inline::before{content:'출처';display:inline-block;font-family:var(--mono);font-size:9.5px;font-weight:700;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:1px 5px;margin-right:7px;vertical-align:1px}
+td .pt-lead{display:block;margin-bottom:5px}
+.lb{display:block;margin-top:5px}
+.hero .under .evrow{margin-bottom:6px}
+
+/* 신작 동향 카드 */
+.trend-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:0;overflow:hidden;box-shadow:var(--shadow);transition:border-color .18s,box-shadow .18s;display:flex;flex-direction:column}
+.tcard .tbanner{position:relative;aspect-ratio:2.5/1;background:linear-gradient(135deg,var(--navy),#12203b);overflow:hidden}
+.tcard .tbanner img{width:100%;height:100%;object-fit:cover;filter:saturate(.92)}
+.tcard .tbanner.noimg img{display:none}
+.tcard .tbanner.noimg{background:linear-gradient(135deg,#25406e 0%,#152039 100%)}.tcard .tbanner.noimg::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(118deg,rgba(255,255,255,.055) 0 7px,transparent 7px 18px)}.tcard .tbanner.noimg::after{content:attr(data-name);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:10px 16px;text-align:center;font-weight:800;font-size:19px;line-height:1.25;color:rgba(255,255,255,.96);text-shadow:0 1px 8px rgba(0,0,0,.45)}
+.tcard .tin{padding:16px 18px 17px;flex:1}
+.tcard:hover{border-color:var(--muted);box-shadow:var(--shadow-lift)}
+.tcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:9px}
+.tcard .gm{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.tcard h3{margin:0 0 8px;font-size:15px;font-weight:700;letter-spacing:-.01em;line-height:1.45;color:var(--ink)}
+.tcard p{margin:0;font-size:13px;color:var(--ink-2);line-height:1.65}
+.tcard p b{color:var(--ink);font-weight:600}
+.tcard .obs{margin-top:9px;padding-left:12px;border-left:2px solid var(--line);font-size:12.5px}
+.tcard .obs .k{display:block;font-size:11px;font-weight:700;color:var(--muted);margin-bottom:3px}
+.tcard .src{margin-top:11px;font-size:12px;color:var(--muted)}
+
+
+/* 오늘의 일정 (타임라인) */
+.timeline{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px 10px;box-shadow:var(--shadow)}
+.timeline h3{margin:0 0 3px;font-size:15px;font-weight:700;letter-spacing:-.01em}
+.timeline .hint{margin:0 0 14px;font-size:12.5px;color:var(--muted)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:78px 50px 1fr;gap:14px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line-soft)}
+.tl li:first-child{border-top:none}
+.tl .d{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+.tl .s{font-size:11px;font-weight:800;text-align:center;padding:2px 0;border-radius:5px;line-height:1.5}
+.tl .s.end{background:var(--red-soft);color:var(--red)} .tl .s.start{background:var(--blue-soft);color:var(--blue)}
+.tl .s.on{background:var(--green-soft);color:var(--green)} .tl .s.due{background:var(--card-2);color:var(--muted)}
+.tl .t{font-size:14px;color:var(--ink-2);line-height:1.55}
+.tl .t b{color:var(--ink);font-weight:600}
+.tl .t .win{font-family:var(--mono);font-size:11.5px;color:var(--muted);margin-left:6px}
+.tl li.today{background:linear-gradient(90deg,var(--red-soft),transparent 72%);margin:0 -22px;padding-left:22px;padding-right:22px}
+
+/* 오늘의 헤드라인 (히어로) */
+.heroes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hero{position:relative;display:block;text-decoration:none;color:inherit;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s}
+.hero:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);text-decoration:none}
+.hero .shot{position:relative;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(135deg,var(--navy),#12203b)}
+.hero .shot img{width:100%;height:100%;object-fit:cover}
+.hero .shot.noimg img{display:none}
+.hero .shot.noimg{background:linear-gradient(135deg,#2a4778 0%,#141f38 100%)}.hero .shot.noimg::before{content:attr(data-name);position:absolute;inset:0;z-index:1;display:flex;align-items:center;justify-content:center;padding:0 22px 46px;text-align:center;font-weight:800;font-size:26px;line-height:1.25;color:rgba(255,255,255,.22);letter-spacing:-.01em}
+.hero .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,10,14,.94) 0%,rgba(8,10,14,.55) 40%,rgba(8,10,14,.05) 74%)}
+.hero .rank{position:absolute;top:11px;left:13px;z-index:2;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.85);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.hero .flag{position:absolute;top:12px;right:12px;z-index:2;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:5px;background:var(--red);color:#fff}
+.hero .flag.n{background:rgba(255,255,255,.93);color:#14161A}
+.hero .over{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 16px}
+.hero .over .gm{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:5px}
+.hero .over h3{margin:0;color:#fff;font-size:16px;font-weight:700;line-height:1.42;letter-spacing:-.02em;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.hero .under{padding:14px 16px 15px;font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.hero .under b{color:var(--ink);font-weight:600}
+@media(max-width:820px){ .heroes{grid-template-columns:1fr 1fr} }
+@media(max-width:600px){ .heroes{grid-template-columns:1fr} }
+
+/* 리스크 */
+.risk{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:var(--radius);padding:17px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.risk.high{border-left-color:var(--red)}
+.risk .lvl{font-size:11.5px;font-weight:800;color:var(--amber);margin-bottom:7px}
+.risk.high .lvl{color:var(--red)}
+.risk h3{margin:0 0 11px;font-size:16px;font-weight:800;color:var(--navy);letter-spacing:-.015em;line-height:1.4}
+.risk .row{display:grid;grid-template-columns:62px 1fr;gap:14px;margin-bottom:8px;font-size:13.5px;color:var(--ink-2);line-height:1.65}
+.risk .row .k{font-size:11.5px;font-weight:700;color:var(--muted);padding-top:4px}
+.risk .row b{color:var(--ink);font-weight:600}
+.risk .lesson{margin-top:12px;background:var(--amber-soft);border-radius:var(--radius-sm);padding:12px 15px;font-size:13px;color:var(--ink-2);line-height:1.7}
+.risk .lesson .k{display:block;font-size:11.5px;font-weight:800;color:var(--amber);margin-bottom:6px}
+.risk .lesson b{color:var(--ink);font-weight:600}
+.risk .lesson ol{margin:0;padding-left:17px} .risk .lesson li{margin:4px 0}
+
+/* 액션 */
+.act{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:12px;box-shadow:var(--shadow)}
+.act .num{width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;flex:none;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:15px}
+.act h3{margin:0 0 6px;font-size:15.5px;font-weight:800;color:var(--navy);letter-spacing:-.01em}
+.act p{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.7}
+.act p b{color:var(--ink);font-weight:600}
+
+.caveat{border:1px dashed var(--line);border-radius:var(--radius-sm);padding:14px 17px;margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.7}
+.caveat .k{display:block;font-size:11.5px;font-weight:800;color:var(--amber);margin-bottom:6px}
+.caveat b{color:var(--ink-2)}
+
+/* 출처 */
+.sources{margin-top:20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);overflow:hidden}
+.sources summary{cursor:pointer;list-style:none;padding:15px 20px;display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:700;color:var(--ink);min-height:44px}
+.sources summary::-webkit-details-marker{display:none}
+.sources summary::after{content:"+";margin-left:auto;font-family:var(--mono);font-size:17px;color:var(--muted);transition:transform .25s}
+.sources[open] summary::after{transform:rotate(45deg)}
+.sources .body{padding:0 20px 18px}
+.sources ul{margin:0;padding:0;list-style:none;columns:2;column-gap:34px}
+.sources li{font-size:12.5px;line-height:1.6;margin:0 0 11px;color:var(--muted);break-inside:avoid;padding-left:12px;border-left:1px solid var(--line-soft)}
+.sources li b{display:block;color:var(--ink-2);font-weight:700;margin-bottom:2px}
+.colophon{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.7}
+.colophon b{color:var(--navy)}
+
+.tpl-note{display:flex;gap:9px;align-items:flex-start;margin:16px 0 0;padding:10px 14px;border:1px dashed var(--blue-line);
+  background:var(--blue-soft);border-radius:var(--radius-sm);font-size:12px;color:var(--ink-2);line-height:1.6}
+.tpl-note b{color:var(--navy)}
+
+/* 반응형 */
+@media(max-width:900px){ .mh-inner,.wrap{padding-left:18px;padding-right:18px} .themebtn{right:14px} }
+@media(max-width:560px){
+  .kpis{grid-template-columns:1fr}
+  .masthead h1{font-size:21px} .risk .row{grid-template-columns:1fr;gap:2px} .sources ul{columns:1}
+  .act{grid-template-columns:1fr;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media print{#prog,.skip,.themebtn,.tpl-note{display:none}.masthead{background:#1F2A44!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.wrap{max-width:none}.sources ul{columns:1}body{background:#fff}}
+</style>
+<style>
+/* 2026-09-04 추가: 리드·유의사항 가독성 — 가로를 넓게 쓰고 항목마다 라벨을 단다 */
+.lead{max-width:none}
+.lead .lrow,.caveat .crow{display:grid;grid-template-columns:76px 1fr;gap:0 12px;align-items:baseline}
+.lead .lrow{margin:0 0 8px}
+.lead .lrow:last-child,.caveat .crow:last-child{margin-bottom:0}
+.caveat .crow{margin:0 0 6px}
+.lead .lk,.caveat .ck{font-family:var(--mono);font-weight:700;letter-spacing:.02em;text-align:center;
+  padding:2px 0;border-radius:999px;white-space:nowrap;border:1px solid}
+.lead .lk{font-size:10.5px;border-color:var(--blue-line);background:var(--blue-soft);color:var(--blue)}
+.lead .lrow.hi .lk{border-color:#E6BCB8;background:var(--red-soft);color:var(--red)}
+.lead .lrow.hi .lt{font-size:15.5px;color:var(--ink);line-height:1.6}
+.caveat .ck{font-size:10px;border-color:var(--line);background:var(--card-2);color:var(--muted)}
+@media(max-width:820px){
+  .lead .lrow,.caveat .crow{grid-template-columns:1fr;gap:3px}
+  .lead .lk,.caveat .ck{justify-self:start;padding:2px 10px}
+}
+/* 2026-09-04 추가: 03·04 표 칸 배분 — 반응 칸이 가장 넓어야 한다 */
+.tablewrap table{table-layout:fixed;min-width:1080px}
+.tablewrap th:nth-child(1),.tablewrap td:nth-child(1){width:19%}
+.tablewrap th:nth-child(2),.tablewrap td:nth-child(2){width:22%}
+.tablewrap th:nth-child(3),.tablewrap td:nth-child(3){width:9%}
+.tablewrap th:nth-child(4),.tablewrap td:nth-child(4){width:9%}
+.tablewrap th:nth-child(5),.tablewrap td:nth-child(5){width:41%}
+.tablewrap td{overflow-wrap:anywhere}
+.g-cell{min-width:0;gap:11px}
+.thumb{width:92px;height:52px}
+@media(max-width:1180px){
+  .tablewrap th:nth-child(1),.tablewrap td:nth-child(1){width:22%}
+  .tablewrap th:nth-child(2),.tablewrap td:nth-child(2){width:23%}
+  .tablewrap th:nth-child(5),.tablewrap td:nth-child(5){width:37%}
+}
+
+/* ── 표 2열: 한 줄 요약 + 오버/탭 상세 (2026-09-09 도입) ── */
+.ev2{position:relative}
+.ev2 .e2{display:block;width:100%;text-align:left;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer}
+.ev2 .d1{display:block;padding-right:16px}
+.ev2 .e2::after{content:"";position:absolute;top:.45em;right:0;width:6px;height:6px;border-right:1.6px solid var(--muted);border-bottom:1.6px solid var(--muted);transform:rotate(45deg);transition:transform .15s ease;opacity:.75}
+.ev2 .d2{display:none;margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--muted);font-size:.94em;line-height:1.62}
+.ev2 .e2:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.ev2.open .d2{display:block}
+.ev2.open .e2::after{transform:rotate(-135deg);opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .ev2:hover .d2{display:block}
+  .ev2:hover .e2::after{opacity:1}
+}
+@media print{ .ev2 .d2{display:block} .ev2 .e2::after{display:none} }
+
+/* ── 05 관전 포인트: 라벨만 보이고 오버·탭으로 펼침 (2026-09-09) ── */
+.obs{position:relative}
+.obs .e2{display:block;width:100%;text-align:left;background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer}
+.obs .k{margin-bottom:0;padding-right:14px}
+.obs .e2::after{content:"";position:absolute;top:.3em;right:0;width:5px;height:5px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(45deg);transition:transform .15s ease;opacity:.7}
+.obs .d2{display:none;margin-top:5px}
+.obs .e2:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
+.obs.open .d2{display:block}
+.obs.open .e2::after{transform:rotate(-135deg);opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .obs:hover .d2{display:block}
+  .obs:hover .e2::after{opacity:1}
+}
+@media print{ .obs .d2{display:block} .obs .e2::after{display:none} }
+
+/* ═══ 05 신작 출시·발표 표 (2026-09-19 신설) ═══ */
+/* 열 순서: 게임(썸네일) / 상태 / 날짜 / 개발·배급 / 관심 신호 / 링크(마지막) */
+/* ⚠ .tablewrap th:nth-child() 너비 규칙(03·04용)이 여기까지 걸리므로 더 높은 특정도로 덮어쓴다. */
+.tablewrap.launch table{min-width:1080px;table-layout:fixed}
+.tablewrap.launch th:nth-child(1),.tablewrap.launch td:nth-child(1){width:28%}
+.tablewrap.launch th:nth-child(2),.tablewrap.launch td:nth-child(2){width:7%}
+.tablewrap.launch th:nth-child(3),.tablewrap.launch td:nth-child(3){width:7%}
+.tablewrap.launch th:nth-child(4),.tablewrap.launch td:nth-child(4){width:9%}
+.tablewrap.launch th:nth-child(5),.tablewrap.launch td:nth-child(5){width:42%}
+.tablewrap.launch th:nth-child(6),.tablewrap.launch td:nth-child(6){width:7%}
+.launch col.c-g{width:28%} .launch col.c-s{width:7%} .launch col.c-d{width:7%}
+.launch col.c-m{width:9%} .launch col.c-sig{width:42%} .launch col.c-l{width:7%}
+.launch thead th,.launch tbody td{padding:11px 10px}
+.launch .g-cell{gap:9px;min-width:0;align-items:center}
+.launch .thumb{width:64px;height:36px;border-radius:6px}
+.launch .thumb.noimg::after{font-size:9px;line-height:1.15;padding:2px 4px;letter-spacing:-.02em}
+.launch .g-name{font-weight:700;color:var(--ink);line-height:1.35;min-width:0;
+  overflow-wrap:normal;word-break:keep-all;hyphens:none}
+.launch .g-name em{display:block;font-style:normal;font-weight:500;font-size:11.5px;color:var(--muted);margin-top:3px}
+.launch td.dt{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink-2);font-weight:600}
+.launch td.dt em{display:block;font-family:var(--sans);font-style:normal;font-weight:500;font-size:11px;color:var(--faint);margin-top:3px;white-space:normal}
+.launch td.mk{color:var(--muted);font-size:12px;line-height:1.45;word-break:keep-all}
+.launch td.sig{color:var(--ink-2);line-height:1.55;word-break:keep-all}
+.launch td.sig b{color:var(--ink);font-weight:700}
+.launch td.lk{font-size:12px;line-height:1.55;border-left:1px solid var(--line-soft)}
+.launch thead th:nth-child(6){border-left:1px solid var(--line-soft)}
+.launch td.lk a{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;margin:1px 0}
+.launch td.lk svg{flex:none;width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.4;
+  stroke-linecap:round;stroke-linejoin:round;opacity:.72}
+.launch td.lk a:hover svg{opacity:1}
+.launch tbody tr:nth-child(even) td{background:var(--zebra)}
+/* 묶음 행(그날 몰린 출시·쇼케이스)은 맨 아래에 모으고 구분선을 둔다 */
+.launch tbody tr.grp td{border-top:2px solid var(--line)}
+.launch tbody tr.grp + tr.grp td{border-top:1px solid var(--line-soft)}
+.launch tbody tr.grp .g-name{color:var(--ink-2)}
+
+/* ═══ 01 일정 — 날짜별 아코디언 (2026-09-19 도입) ═══ */
+.timeline details.dgroup{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--card);margin:0 0 8px;overflow:hidden}
+.timeline details.dgroup[open]{box-shadow:var(--shadow)}
+.timeline details.dgroup>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  padding:9px 14px;background:var(--card-2);font-size:13.5px;font-weight:700;letter-spacing:-.01em;
+  border-bottom:1px solid transparent}
+.timeline details.dgroup[open]>summary{border-bottom-color:var(--line-soft)}
+.timeline details.dgroup>summary::-webkit-details-marker{display:none}
+.timeline details.dgroup>summary::after{content:"";margin-left:auto;width:7px;height:7px;flex:none;
+  border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s ease}
+.timeline details.dgroup[open]>summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.timeline details.dgroup>summary:hover{background:var(--blue-soft)}
+.timeline details.dgroup>summary:focus-visible{outline:2px solid var(--ring);outline-offset:-2px}
+.timeline details.dgroup>summary .dg-d{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--navy)}
+.timeline details.dgroup>summary .dg-t{font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  background:var(--red);color:#fff;border-radius:999px;padding:1px 8px}
+.timeline details.dgroup>summary .dg-n{font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:0 7px}
+.timeline details.dgroup.today>summary{background:var(--red-soft)}
+.timeline details.dgroup.today>summary .dg-d{color:var(--red)}
+.timeline details.dgroup>.tl{padding:2px 14px 8px}
+.timeline details.dgroup>.tl li{grid-template-columns:50px 1fr;gap:12px}
+.timeline details.dgroup>.tl li.today{background:none;margin:0;padding-left:0;padding-right:0}
+@media print{
+  .timeline details.dgroup>summary::after{display:none}
+  .timeline details.dgroup>.tl{display:block}
+}
+@media (max-width:560px){
+  .timeline details.dgroup>.tl li{grid-template-columns:44px 1fr;gap:9px}
+}
+</style></head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<div id="prog" aria-hidden="true"></div>
+<header class="masthead">
+<button class="themebtn" id="themebtn" type="button" aria-pressed="false" title="화면 테마">
+<span class="lbltext">테마</span><span class="val" id="themelbl">LIGHT</span>
+</button>
+<div class="mh-inner">
+<p class="eyebrow"><span class="live"></span>FPS · 슈터 데일리 커뮤니티/이벤트 레이더</p>
+<h1>오늘의 FPS·슈터 동향 레이더</h1>
+<div class="meta">
+<span>기준일 <b>2026년 12월 10일 (목)</b></span>
+<span class="cover-pill">커버기간: 12/9(수) 07시대 – 12/10(목) 10시대</span>
+<span>스팀·웹 10시대 수집</span>
+</div>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<p class="lead"><span class="lrow hi"><b class="lk">핵심</b><span class="lt"><b>배틀필드 6이 새 작전 'High Roller'를 출시 사흘째 매칭에서 내렸습니다. 02:17 공지에는 답글 17개가 달렸습니다.</b></span></span><span class="lrow"><b class="lk">국내</b><span class="lt">오버워치 시즌 6 이틀째 "신캐 진짜 어지간히 재미없나보네"가 428회 읽혔습니다. 코인 구매 불가와 설정 초기화 질문도 올라왔습니다.</span></span><span class="lrow"><b class="lk">스팀</b><span class="lt">워독스 "whats everyone else playing til S4 wipe?"에 답글 143개가 달렸습니다. 아크 레이더스 토론은 하루 새 90건 늘어 1,517건입니다.</span></span><span class="lrow"><b class="lk">일정</b><span class="lt">서든어택 파이널시즌이 점검 뒤 열렸고 공지는 19,625회 읽혔습니다. 내일 09:30 TGA에서 크로스파이어 새 영상이 나옵니다.</span></span><span class="lrow"><b class="lk">기준</b><span class="lt">이번 실행은 10:28에 시작해 평소보다 약 3시간 늦었습니다. 스팀·인벤·루리웹·서든어택 홈페이지는 10:29~10:50에 열었습니다.</span></span></p>
+<div class="notice"><span class="k">신선도</span><span><b>이번 실행은 10:28에 시작해 평소 07시대보다 약 3시간 늦었습니다.</b><span class="lb"></span>인벤 오버워치 목록은 08:46 글까지 보였습니다.</span></div>
+<div class="kpis" id="summary"><div class="kpi"><div class="lbl">진행 중 시즌·이벤트</div><div class="big">9건</div><div class="sub"><a href="https://overwatch.blizzard.com/news/24316571/" target="_blank" rel="noopener">오버워치 시즌 6</a><span class="sep">·</span><a href="https://en.gamegpu.com/news/igry/finalnaya-faza-pyatogo-sezona-battlefield-6-pod-nazvaniem-frozen-aces-vyjdet-8-dekabrya" target="_blank" rel="noopener">Frozen Aces</a><span class="sep">·</span><a href="https://sa.nexon.com/news/notice/view.aspx?ArticleSN=150585" target="_blank" rel="noopener">서든 파이널시즌</a></div></div><div class="kpi risk"><div class="lbl">논란·리스크 신호</div><div class="big">배틀필드 6 대표 작전이 복구 시각 없이 멈췄습니다</div><div class="sub">공지 답글은 <b>17개</b>입니다. <a href="#risk">상세 보기</a></div></div><div class="kpi"><div class="lbl">신작 반응</div><div class="big">Guns of Eschaton 평가 287개 중 77%가 긍정입니다</div><div class="sub">전날 <b>85%</b>에서 내려왔습니다. <a href="https://store.steampowered.com/app/3734220/?l=koreana" target="_blank" rel="noopener">상점</a></div></div><div class="kpi"><div class="lbl">국내 포커스</div><div class="big">오버워치 새 영웅 혹평 글이 428회 읽혔습니다</div><div class="sub">시즌 6 <b>이틀째</b>입니다. <a href="https://www.inven.co.kr/board/overwatch/4538/5942503" target="_blank" rel="noopener">인벤</a></div></div></div>
+<div class="sec" id="today"><span class="idx">01</span><h2>오늘의 일정</h2><span class="rule"></span></div>
+<div class="timeline">
+<h3>움직이는 일정 17건</h3>
+<p class="hint">날짜 머리를 누르면 그 날 일정을 접거나 펼칠 수 있습니다. 붉은 묶음이 오늘(12/10)입니다.</p>
+<details class="dgroup today" open>
+<summary><span class="dg-d">12.10 목</span><span class="dg-t">오늘</span><span class="dg-n">12건</span></summary>
+<ol class="tl"><li class="today"><span class="s start">시작</span><span class="t"><b>서든어택 파이널시즌</b> 점검 뒤 열렸습니다<span class="win">05:30~10:00 점검</span></span></li><li class="today"><span class="s start">시작</span><span class="t"><b>배그 업데이트 44.2</b> 콘솔에 적용됩니다<span class="win">점검 뒤</span></span></li><li class="today"><span class="s start">시작</span><span class="t"><b>CS2 메이저 플레이오프</b> 8강이 시작됩니다<span class="win">~12/13</span></span></li><li class="today"><span class="s start">시작</span><span class="t"><b>워프레임: 타우</b> 업데이트가 열립니다<span class="win">전 플랫폼</span></span></li><li class="today"><span class="s end">중단</span><span class="t"><b>배틀필드 6 High Roller</b> 매칭에서 빠졌습니다<span class="win">02:17 공지</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>오버워치 시즌 6 그림자 추적</b> 이틀째입니다<span class="win">허드슨 출시</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>배틀필드 6 Frozen Aces</b> 사흘째입니다<span class="win">시즌 5 마지막 단계</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>아크 레이더스 휴전 조건</b> 사흘째입니다<span class="win">PvE 맵 순환</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>HUNGER</b> 출시 8일째입니다<span class="win">앞서 해보기</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>워독스 개발진 휴무</b> 10일째입니다<span class="win">12월 한 달</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>마블 라이벌즈 2주년</b> 이어집니다<span class="win">~12/11 11시</span></span></li><li class="today"><span class="s on">진행</span><span class="t"><b>서든어택 NMIXX 스페셜·겨울 빙고</b> 이어집니다<span class="win">~12/17</span></span></li></ol>
+</details>
+<details class="dgroup" open>
+<summary><span class="dg-d">12.11 금</span><span class="dg-n">2건</span></summary>
+<ol class="tl"><li class=""><span class="s start">시작</span><span class="t"><b>The Game Awards 2026</b> 09:30에 열립니다<span class="win">크로스파이어 새 영상</span></span></li><li class=""><span class="s end">종료</span><span class="t"><b>마블 라이벌즈 2주년</b> 11시에 끝납니다<span class="win">UTC 02시</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.13 일</span><span class="dg-n">1건</span></summary>
+<ol class="tl"><li class=""><span class="s end">종료</span><span class="t"><b>서든어택 파이널 특별 채팅 이벤트</b> 끝납니다<span class="win">23:59까지</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.17 목</span><span class="dg-n">1건</span></summary>
+<ol class="tl"><li class=""><span class="s end">종료</span><span class="t"><b>서든어택 NMIXX 스페셜·겨울 빙고</b> 끝납니다<span class="win">점검 전</span></span></li></ol>
+</details>
+<details class="dgroup">
+<summary><span class="dg-d">12.23 수</span><span class="dg-n">1건</span></summary>
+<ol class="tl"><li class=""><span class="s end">종료</span><span class="t"><b>서든어택 다이너마트·얼음깨기</b> 끝납니다<span class="win">점검 전</span></span></li></ol>
+</details>
+</div>
+
+<div class="sec" id="headline"><span class="idx">02</span><h2>오늘의 헤드라인</h2><span class="rule"></span></div>
+<section class="heroes">
+<a class="hero" href="https://steamcommunity.com/app/2807960/discussions/0/562549882736416188/" target="_blank" rel="noopener">
+<div class="shot" data-mono="BF6" data-name="BATTLEFIELD 6"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1789484400" alt=""><span class="rank">01</span><span class="flag n">중단</span><div class="over"><div class="gm">배틀필드 6 · EA</div><h3>대표 작전이 사흘 만에 매칭에서 빠졌습니다</h3></div></div>
+<div class="under"><span class="evrow"><span class="ev of">공식</span><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 오늘 02:17 공식 스팀 공지로 새 작전이 멈췄습니다. 섹터가 의도대로 작동하지 않아 원인을 조사한다고 밝혔습니다. <b>복구 시각은 공지에 아직 적혀 있지 않습니다.</b><span class="lb"></span>답글 17개 중에는 이 모드로 막 시작했다는 글도 보입니다. 10:29 동시 접속자는 18,178명으로 집계됐습니다.</div>
+</a>
+<a class="hero" href="https://www.inven.co.kr/board/overwatch/4538/5942503" target="_blank" rel="noopener">
+<div class="shot" data-mono="OW" data-name="OVERWATCH 2"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/26446ff05a359d4942e277f82fd347e89b275be3/header.jpg?t=1786471282" alt=""><span class="rank">02</span><span class="flag n">이틀째</span><div class="over"><div class="gm">오버워치2 · 블리자드</div><h3>새 영웅 평가와 오류 글이 함께 쌓였습니다</h3></div></div>
+<div class="under"><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 시즌 6 이틀째 인벤에서는 새 영웅 평가가 가장 많이 읽혔습니다. "신캐 진짜 어지간히 재미없나보네"가 428회로 맨 위입니다. <b>"역대급 개노잼 밸패"도 188회 읽혀 불만이 이어집니다.</b><span class="lb"></span>오류 글 "업뎃되고나서 게임설정 초기화"는 167회 조회됐습니다. 스팀에는 새 시즌 뒤 게임이 안 열린다는 문의가 올라왔습니다.</div>
+</a>
+<a class="hero" href="https://www.gematsu.com/event/the-game-awards-2026" target="_blank" rel="noopener">
+<div class="shot" data-mono="CF" data-name="CROSSFIRE"><img src="https://newsroom.smilegate.com/s3/board/20260608_01.jpg" alt=""><span class="rank">03</span><span class="flag n">TGA</span><div class="over"><div class="gm">크로스파이어 · 스마일게이트 IP</div><h3>내일 09:30 TGA에 국내 관련작 3종이 나옵니다</h3></div></div>
+<div class="under"><span class="evrow"><span class="ev gl">글로벌·기사</span><span class="ev of">공식</span><span class="ev na">국내 반응 미확인</span></span> TGA 2026은 한국 시각으로 내일 09:30에 열립니다. Gematsu가 집계한 확정작 11종 중 3종이 한국과 닿아 있습니다. <b>제프 키건이 크로스파이어 새 영상 공개를 확정했습니다.</b><span class="lb"></span>That's No Moon이 3인칭 싱글 전술 액션으로 개발합니다. 배급은 콘솔 스마일게이트, PC Team K1이 맡습니다.</div>
+</a>
+</section>
+<div class="sec" id="kr"><span class="idx">03</span><h2>국내 포커스</h2><span class="rule"></span></div>
+<p class="sub-lead">국내 서비스·국내 배경 IP·국내 커뮤니티(<b>인벤·루리웹·아카라이브</b>) 반응 중심.</p>
+<div class="evkey"><b>근거 표기</b><span><span class="ev kr">KR·기사</span><span class="d">국내 매체</span></span><span><span class="ev gl">글로벌·기사</span><span class="d">해외 매체</span></span><span><span class="ev cm">커뮤니티</span><span class="d">원문 직접 확인</span></span><span><span class="ev of">공식</span><span class="d">공식 공지</span></span><span><span class="ev mt">지표</span><span class="d">수치</span></span><span><span class="ev na">국내 반응 미확인</span><span class="d">국내 소스 미확인</span></span></div>
+<div class="tablewrap"><table>
+<thead><tr><th>게임</th><th>이벤트 / 업데이트</th><th>날짜</th><th>유형</th><th>커뮤니티 반응 · 관전 포인트</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="OW" data-name="OVERWATCH 2"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2357570/26446ff05a359d4942e277f82fd347e89b275be3/header.jpg?t=1786471282" alt=""></span><span class="g-name">오버워치2<em>시즌 6 이틀째 · 블리자드</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">시즌 6 '그림자 추적'이 열린 지 이틀째입니다.</span></button><span class="d2">시즌 6은 한국 시각 12/9 04시에 시작됐습니다.<span class="lb"></span>55번째 영웅 허드슨과 6대6 역할 고정 미니 경쟁전이 추가됐습니다.<span class="lb"></span>스팀 동시 접속자는 10:29 기준 57,092명입니다.</span></td>
+<td>12/9~<span class="dsub">접속 57,092명</span></td>
+<td><span class="typ">시즌 · 여론</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span><span class="ev of">공식</span></span> 인벤 오버워치 자유게시판은 오늘 08:46 글까지 확인했습니다.<span class="lb"></span><b>① 신규 영웅</b> <b>"신캐 진짜 어지간히 재미없나보네"</b>가 <b>428회</b> 읽혔습니다. "허드슨 이른 소감"도 <b>411회</b>를 기록했습니다.<span class="lb"></span><b>② 밸런스</b> "역대급 개노잼 밸패"는 <b>188회</b> 읽혔습니다. 오늘 08:46 글 "타격감을 왜건들여"도 <b>134회</b>를 기록했습니다.<span class="lb"></span><b>③ 상점 장애</b> <b>"스팀 코인 구매 불가능?"</b>이 <b>186회</b> 읽혔습니다. 안 켜진다는 토론글에는 "배틀넷에서 받으니 됐다"는 답이 붙었습니다.<span class="lb"></span>결제와 게임 시작을 막는 문제는 별도 공지로 먼저 알려야 합니다.<span class="src-inline"><a href="https://www.inven.co.kr/board/overwatch/4538/5942503" target="_blank" rel="noopener">인벤 신캐 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942509" target="_blank" rel="noopener">인벤 스팀 코인 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942479" target="_blank" rel="noopener">인벤 30주년 글</a> · <a href="https://steamcommunity.com/app/2357570/discussions/0/574934781721143127/" target="_blank" rel="noopener">스팀 실행 오류 글</a> · <a href="https://overwatch.blizzard.com/news/24316571/" target="_blank" rel="noopener">블리자드 시즌 6 소식</a></span></td>
+</tr>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="SA" data-name="서든어택"><img src="../../assets/thumbs/sudden-attack.jpg" alt=""></span><span class="g-name">서든어택<em>파이널시즌 · 넥슨</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">화면 반발 14일째인 오늘 파이널시즌이 열립니다.</span></button><span class="d2">11/26 업데이트로 16:9 화면과 글씨체가 바뀌었습니다.<span class="lb"></span>오늘 05:30부터 4시간 30분 동안 정기점검을 합니다.<span class="lb"></span>작업이 끝난 뒤에는 파이널시즌 이벤트가 열립니다.</span></td>
+<td>12/10<span class="dsub">05:30 점검</span></td>
+<td><span class="typ">시즌 · 여론</span></td>
+<td><span class="evrow"><span class="ev of">공식</span><span class="ev mt">지표</span><span class="ev na">국내 반응 미확인</span></span> 인벤·아카라이브 등 커뮤니티 원문은 이번에도 직접 확인하지 못했습니다.<span class="lb"></span><b>① 점검 공지</b> 12/10 공지는 <b>19,625회</b> 읽혔습니다. 전날 07시대 측정치는 8,080회였습니다.<span class="lb"></span><b>② GM이야기</b> 476번 글은 <b>56,915회</b> 읽혔고 의견 57개가 달렸습니다. 해상도·글꼴 이야기는 페이지 텍스트로는 찾지 못했습니다.<span class="lb"></span><b>③ 개선패치</b> 직전 글 "태디의 개선패치 7"은 답글이 <b>230개</b> 달려 있습니다. 전날 229개에서 하루 동안 1개만 늘었습니다.<span class="lb"></span>시즌 마무리 공지에는 미해결 이슈의 진행 상황을 한 줄 붙여야 합니다.<span class="src-inline"><a href="https://sa.nexon.com/news/notice/view.aspx?ArticleSN=150585" target="_blank" rel="noopener">12/10 점검 공지</a> · <a href="https://sa.nexon.com/InfoCenter/gmstory/view.aspx?n4ArticleSN=476" target="_blank" rel="noopener">GM이야기 파이널 시즌</a> · <a href="https://sa.nexon.com/news/notice/list.aspx" target="_blank" rel="noopener">공지사항 목록</a></span></td>
+</tr>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="CF" data-name="CROSSFIRE"><img src="https://newsroom.smilegate.com/s3/board/20260608_01.jpg" alt=""></span><span class="g-name">크로스파이어<em>TGA 새 영상 · 스마일게이트 IP</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">크로스파이어 신작이 TGA 2026에서 새 영상을 공개합니다.</span></button><span class="d2">스마일게이트 IP 신작으로 That's No Moon이 개발합니다.<span class="lb"></span>3인칭 싱글플레이 전술 액션 어드벤처로 출시일은 미정입니다.<span class="lb"></span>TGA는 한국 시각 12/11 09:30에 열립니다.</span></td>
+<td>12/11 09:30<span class="dsub">TGA 2026</span></td>
+<td><span class="typ">발표</span></td>
+<td><span class="evrow"><span class="ev gl">글로벌·기사</span><span class="ev of">공식</span><span class="ev na">국내 반응 미확인</span></span> 국내 커뮤니티 반응은 찾지 못해 해외 기사만 정리했습니다.<span class="lb"></span><b>① TGA 무대</b> 제프 키건이 시상식 새 영상 공개를 확정했습니다. 예고 문구는 <b>"What does the sea remember?"</b>입니다.<span class="lb"></span><b>② 배급</b> 콘솔은 스마일게이트, PC는 Team K1이 맡습니다. PS5·Xbox Series X|S와 스팀·에픽으로 나옵니다.<span class="lb"></span><b>③ 한국 출연작</b> Gematsu 확정작 11종 중 국내 관련은 3종입니다. 나머지는 NAKWON과 Vindictus: Defying Fate입니다.<span class="lb"></span>해외 무대 공개 직후 한국어 요약을 국내 채널에 바로 올려야 합니다.<span class="src-inline"><a href="https://news.instant-gaming.com/en/articles/23397-crossfire-will-get-a-new-showcase-at-the-game-awards-2026" target="_blank" rel="noopener">Instant Gaming TGA 예고</a> · <a href="https://newsroom.smilegate.com/eng/1780877955" target="_blank" rel="noopener">스마일게이트 뉴스룸</a> · <a href="https://www.gematsu.com/event/the-game-awards-2026" target="_blank" rel="noopener">Gematsu TGA 확정작</a></span></td>
+</tr>
+</tbody>
+</table></div>
+<div class="sec" id="gl"><span class="idx">04</span><h2>글로벌 포커스</h2><span class="rule"></span></div>
+<p class="sub-lead">근거는 <b>스팀 커뮤니티 토론·리뷰 원문</b>과 <b>SiegeGG·Dot Esports·Liquipedia</b> 등 전문지, 그리고 공식 패치노트입니다.</p>
+<div class="evkey">
+<b>오늘 연 해외 커뮤니티</b>
+<span><span class="ev cm">확인</span><a href="https://steamcommunity.com/app/2807960/discussions/" target="_blank" rel="noopener">배틀필드 6</a><span class="d">상위 16건 · 6분 전부터 · 활성 주제 1,111건 · 글 1건 본문</span></span>
+<span><span class="ev cm">확인</span><a href="https://steamcommunity.com/app/1867240/discussions/" target="_blank" rel="noopener">워독스</a><span class="d">상위 16건 · 방금 전부터 · 활성 주제 1,908건 · 글 2건 본문</span></span>
+<span><span class="ev cm">확인</span><a href="https://steamcommunity.com/app/1808500/discussions/" target="_blank" rel="noopener">아크 레이더스</a><span class="d">상위 16건 · 방금 전부터 · 활성 주제 1,517건 · 글 2건 본문</span></span>
+<span><span class="ev cm">확인</span><a href="https://steamcommunity.com/app/1752080/discussions/0/" target="_blank" rel="noopener">HUNGER</a><span class="d">상위 16건 · 18분 전부터 · 활성 주제 744건 · 글 2건 본문</span></span>
+<span><span class="ev cm">확인</span><a href="https://steamcommunity.com/app/2357570/discussions/" target="_blank" rel="noopener">오버워치</a><span class="d">상위 16건 · 방금 전부터 · 활성 주제 278건 · 글 2건 본문</span></span>
+<span><span class="ev mt">확인</span><span class="d">스팀 Web API 현재 접속자 20종 · 10:29 한 번 · 스팀 상점 8종</span></span>
+<span><span class="ev gl">매체만</span><span class="d">TGA 확정작: Gematsu · 크로스파이어: Instant Gaming</span></span>
+<span><span class="ev na">제외</span><span class="d">Guns of Eschaton 토론은 목록이 비었고 CS2 토론은 열지 않았습니다</span></span>
+<span><span class="ev na">축 없음</span><span class="d">발로란트와 서든어택은 스팀 미등록</span></span>
+</div>
+<div class="tablewrap"><table>
+<thead><tr><th>게임</th><th>이벤트 / 업데이트</th><th>날짜</th><th>유형</th><th>커뮤니티 반응 · 관전 포인트</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="BF6" data-name="BATTLEFIELD 6"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2807960/c12d12ce3c7d217398d3fcad77427bfc9d57c570/header.jpg?t=1789484400" alt=""></span><span class="g-name">배틀필드 6<em>High Roller 중단 · EA</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">High Roller 작전이 매칭에서 잠시 빠졌습니다.</span></button><span class="d2">시즌 5 마지막 단계 'Frozen Aces'가 12/8 열렸습니다.<span class="lb"></span>핵심 작전은 오늘 02:17 공지로 매칭에서 내려갔습니다. 섹터가 의도대로 작동하지 않아 원인을 조사합니다.<span class="lb"></span>10:29 기준 18,178명이 접속해 있습니다.</span></td>
+<td>12/10 02:17<span class="dsub">접속 18,178명</span></td>
+<td><span class="typ">운영 · 장애</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev of">공식</span><span class="ev mt">지표</span></span> 활성 토론 주제는 <b>1,111건</b>으로 전날보다 37건 늘었습니다.<span class="lb"></span><b>① 중단 공지</b> 운영진 글은 진척이 있으면 알리겠다고만 했습니다. 복구 시각은 적지 않았고 답글은 <b>17개</b>입니다.<span class="lb"></span><b>② 이용자 반응</b> 이 모드를 하려고 막 켰다는 하소연이 나왔습니다. <b>"i can wait, i really like the operation"</b>처럼 기다리겠다는 쪽도 있습니다.<span class="lb"></span><b>③ 안내와 테마</b> 고정글 "Status and Known Issues"는 12월 9일 갱신에 멈춰 있습니다. 작전 테마를 두고 "What's this casino garbage?"라는 불만도 올라왔습니다.<span class="lb"></span>대표 콘텐츠를 내릴 땐 복구나 다음 안내 시각을 같이 밝힙니다.<span class="src-inline"><a href="https://steamcommunity.com/app/2807960/discussions/0/562549882736416188/" target="_blank" rel="noopener">BFComms High Roller 중단 글</a> · <a href="https://steamcommunity.com/app/2807960/discussions/0/564794055139009742/" target="_blank" rel="noopener">알려진 문제 고정글</a> · <a href="https://steamcommunity.com/app/2807960/discussions/0/562549882736360569/" target="_blank" rel="noopener">casino garbage 글</a></span></td>
+</tr>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="WD" data-name="WARDOGS"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1867240/24c0b6c0621560e922fbed18545921e7eaa9036e/capsule_616x353.jpg?t=1794488577" alt=""></span><span class="g-name">워독스 (WARDOGS)<em>휴무 10일째 · 시즌 4 대기</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">개발진 12월 휴무가 오늘로 10일째 이어집니다.</span></button><span class="d2">10:29 기준 30,012명이 접속해 있습니다.<span class="lb"></span>한국어 평가 3,128개 중 38%가 긍정입니다. 전날 수치는 3,110개·39%였습니다. 최근 30일 전체 26,886개로 넓히면 71%로 오릅니다.</span></td>
+<td>12/1~<span class="dsub">접속 30,012명</span></td>
+<td><span class="typ">운영 · 여론</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 활성 토론 주제는 1,908건으로 전날보다 4건 늘었습니다.<span class="lb"></span><b>① 시즌 4 대기</b> "whats everyone else playing til S4 wipe?"에 답글 <b>143개</b>가 붙었습니다. 본문은 대기열이 커지고 서버 인구가 준다고 적었습니다.<span class="lb"></span><b>② 골드바 가격</b> "Gold bars are so hard to get please fix this"는 답글 24개입니다. 값이 비싸 스킨을 못 산다는 불만입니다.<span class="lb"></span><b>③ 치트 체감</b> NA-East 서버에서 치트를 겪었는지 묻는 글은 답글 <b>37개</b>입니다. 전날 16개에서 하루 새 늘었습니다.<span class="lb"></span>초기화 날짜처럼 기다리는 일정은 휴무 중에도 고정 공지로 남깁니다.<span class="src-inline"><a href="https://steamcommunity.com/app/1867240/discussions/0/574932530844862320/" target="_blank" rel="noopener">S4 wipe 글</a> · <a href="https://steamcommunity.com/app/1867240/discussions/0/574932530844940223/" target="_blank" rel="noopener">Gold bars 글</a> · <a href="https://steamcommunity.com/app/1867240/discussions/0/573808570136836186/" target="_blank" rel="noopener">NA-East 글</a></span></td>
+</tr>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="ARC" data-name="ARC RAIDERS"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/0e7ed146ffe377075b3ff5dd8bd930fb6e86a97a/capsule_616x353_alt_assets_10.jpg?t=1795511323" alt=""></span><span class="g-name">아크 레이더스<em>휴전 사흘째 · Embark</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">PvE 맵 'Ceasefire'가 열린 지 오늘로 사흘째입니다.</span></button><span class="d2">Embark가 12/8 휴전 조건을 시작했습니다.<span class="lb"></span>10:29 기준 36,546명이 접속해 있습니다. 활성 토론 주제는 1,517건으로 하루 새 90건 늘었습니다.</span></td>
+<td>12/8~<span class="dsub">접속 36,546명</span></td>
+<td><span class="typ">모드 · 여론</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> PvE를 두고 이용자 의견이 둘로 나뉘었습니다.<span class="lb"></span><b>① 접속 해석</b> "I guess PvErs were really just a loud minority."에 답글 <b>158개</b>가 달렸습니다. 본문은 <b>"Playercount barely moved."</b>라고 적었습니다.<span class="lb"></span><b>② 이용 조건</b> PvE가 생겼다고 듣고 샀다가 환불했다는 글은 답글 41개입니다. 신규 이용자는 그 모드를 쓸 수 없었다고 밝혔습니다.<span class="lb"></span><b>③ 오인 제재</b> "False ban"에는 답글 29개가 달렸고 5분 전 비슷한 새 글도 올라왔습니다.<span class="lb"></span>새 모드에 누가 언제 들어가는지 상점과 공지에 같은 말로 적습니다.<span class="src-inline"><a href="https://steamcommunity.com/app/1808500/discussions/0/562549882736345645/" target="_blank" rel="noopener">loud minority 글</a> · <a href="https://steamcommunity.com/app/1808500/discussions/0/562549882736414361/" target="_blank" rel="noopener">Half assed PvE 글</a> · <a href="https://steamcommunity.com/app/1808500/discussions/0/581684930426280856/" target="_blank" rel="noopener">False ban 글</a></span></td>
+</tr>
+<tr>
+<td><div class="g-cell"><span class="thumb" data-mono="HG" data-name="HUNGER"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_616x353.jpg?t=1796336786" alt=""></span><span class="g-name">HUNGER<em>출시 8일째 · 평가 3,386개</em></span></div></td>
+<td class="ev2"><button class="e2" type="button" aria-expanded="false"><span class="d1">앞서 해보기로 나온 지 오늘로 8일째입니다.</span></button><span class="d2">12/3 출시된 1인칭 약탈 슈팅이며 한국어는 지원하지 않습니다.<span class="lb"></span>평가 3,386개 중 74%가 긍정으로 전날 73%보다 올랐습니다. 10:29 기준 9,454명이 접속해 있습니다.</span></td>
+<td>12/3~<span class="dsub">접속 9,454명</span></td>
+<td><span class="typ">출시 · 여론</span></td>
+<td><span class="evrow"><span class="ev cm">커뮤니티</span><span class="ev mt">지표</span></span> 활성 토론 주제는 744건으로 전날보다 63건 늘었습니다.<span class="lb"></span><b>① 치트 재발</b> 잃은 물건을 돌려 달라는 글에 답글 <b>23개</b>가 붙었습니다. 오후 4시쯤 같은 이들이 또 나타났다고 적었습니다. 재장전 없이 8발을 쐈다는 묘사도 있습니다.<span class="lb"></span><b>② PvE와 AI 문구</b> "No PVE."에는 답글 87개가 달렸습니다. "AI assisted tools"는 50개로 상점 고지 속 도구가 무엇인지 묻습니다.<span class="lb"></span><b>③ 지역 지원</b> 지역 가격과 러시아어 지원을 요청한 글은 9개입니다.<span class="lb"></span>치트 피해 보상 기준을 먼저 밝혀 "돌려 달라"는 요구에 답합니다.<span class="src-inline"><a href="https://steamcommunity.com/app/1752080/discussions/0/571557082000579696/" target="_blank" rel="noopener">Hacks again today 글</a> · <a href="https://steamcommunity.com/app/1752080/discussions/0/571557082000537202/" target="_blank" rel="noopener">No PVE 글</a> · <a href="https://steamcommunity.com/app/1752080/discussions/0/568178748713676904/" target="_blank" rel="noopener">AI assisted tools 글</a></span></td>
+</tr>
+</tbody>
+</table></div>
+<div class="sec" id="launch"><span class="idx">05</span><h2>신작 출시·발표</h2><span class="rule"></span></div>
+<p class="sub-lead">최근 나온 슈터와 곧 나올 일정을 한 표에 모읍니다. 괄호 안 수 값은 전날 07시대이고 오늘 값은 10:29~10:50에 읽었습니다.</p>
+<div class="tablewrap launch"><table>
+<colgroup><col class="c-g"><col class="c-s"><col class="c-d"><col class="c-m"><col class="c-sig"><col class="c-l"></colgroup>
+<thead><tr><th>게임</th><th>상태</th><th>날짜</th><th>개발 · 배급</th><th>관심 신호</th><th>링크</th></tr></thead>
+<tbody>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="DK" data-name="DERELIKT"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3810510/ecd586ce4f242e46d4febaf9209c3d09d5f9d4c8/capsule_616x353.jpg?t=1794855109" alt=""></span><span class="g-name">DERELIKT<em>레트로 SF 호러 FPS</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">11.14<em>해외 11.13</em></td>
+<td class="mk">Visuwyg · Hyperstrange</td>
+<td class="sig">평가 <b>440개</b> 중 <b>86%</b>(수 437개) · 접속 <b>27명</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/3810510/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="TBF" data-name="THE BRAVE FEW"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4653750/01164ac838c4305df20612eb3eddf57dd85cb893/capsule_616x353.jpg?t=1796052452" alt=""></span><span class="g-name">The Brave Few<em>2차대전 폭격기 협동 슈팅</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.01<em>IGDB 11.30</em></td>
+<td class="mk">Indub</td>
+<td class="sig">평가 <b>378개</b> 중 <b>60%</b>(수 372개) · 접속 <b>105명</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/4653750/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="HG" data-name="HUNGER"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_616x353.jpg?t=1796336786" alt=""></span><span class="g-name">HUNGER<em>1인칭 약탈 슈팅</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.03<em>19시 KST · 앞서 해보기</em></td>
+<td class="mk">GOOD FUN CORP</td>
+<td class="sig">평가 <b>3,386개</b> 중 <b>74%</b>(수 3,101개) · 접속 <b>9,454명</b> · 토론 <b>744건</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/1752080/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="CL" data-name="CRONOS: LAZARUS"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4768180/411a12bf6a84488dfa98243ac44afd670beb3166/capsule_616x353.jpg?t=1796319064" alt=""></span><span class="g-name">Cronos: Lazarus<em>생존 공포 확장 DLC</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.04<em>IGDB 12.03</em></td>
+<td class="mk">Bloober Team · PixelAnt</td>
+<td class="sig">평가 <b>368개</b> 중 <b>80%</b>(수 343개) · 한국어 지원</td>
+<td class="lk"><a href="https://store.steampowered.com/app/4768180/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="GR" data-name="GUNFIRE REBORN"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5301730/3ad72f2b0cf58883fba7d2c9cb6b91c7f8febdb7/capsule_616x353.jpg?t=1796704683" alt=""></span><span class="g-name">Gunfire Reborn - Lunar Melody<em>로그라이트 FPS 확장 DLC</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.08<em>IGDB 12.08 · 일치</em></td>
+<td class="mk">Gunfire Reborn Studio · Duoyi</td>
+<td class="sig">DLC 평가 <b>61개</b> 중 <b>78%</b>(수 38개) · 본편 접속 <b>3,046명</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/5301730/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a></td>
+</tr>
+<tr>
+<td class="g"><div class="g-cell"><span class="thumb" data-mono="GE" data-name="GUNS OF ESCHATON"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d7bbf1a79027e0d819187cf7e17f785375887d1d/capsule_616x353.jpg?t=1796852535" alt=""></span><span class="g-name">Guns of Eschaton<em>웨스턴 소울라이크 FPS</em></span></div></td>
+<td><span class="tag t-new">출시</span></td>
+<td class="dt">12.08<em>루리웹 PC 12.09</em></td>
+<td class="mk">Eschatology · 4Divinity</td>
+<td class="sig">평가 <b>287개</b> 중 <b>77%</b>(수 154개·85%) · 접속 <b>1,038명</b> · 루리웹 신설 <b>2위</b></td>
+<td class="lk"><a href="https://store.steampowered.com/app/3734220/?l=koreana" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="2.5" width="13" height="9" rx="1.5"/><path d="M5.5 14h5M8 11.5V14"/></svg><span>스팀</span></a><br><a href="https://www.gematsu.com/2026/10/guns-of-eschaton-launches-december-8" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="3.3" width="13" height="9.4" rx="1.4"/><path d="m2.3 4.7 5.7 3.9 5.7-3.9"/></svg><span>정리 기사</span></a></td>
+</tr>
+<tr class="grp">
+<td class="g"><div class="g-cell"><span class="thumb noimg" data-mono="12/10" data-name="12/10 일정"></span><span class="g-name">12/10 묶음 일정<em>서든 파이널시즌 · 배그 콘솔 · CS2 8강</em></span></div></td>
+<td><span class="tag t-live">진행</span></td>
+<td class="dt">12.10<em>서든 05:30 점검</em></td>
+<td class="mk">—</td>
+<td class="sig">하루에 <b>4건</b> · 서든 점검 공지 <b>19,625회</b> · CS2 8강 <b>~12/13</b></td>
+<td class="lk"><a href="https://sa.nexon.com/news/notice/view.aspx?ArticleSN=150585" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 7.1 8 2.3l6 4.8v6.2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/><path d="M6.3 14.3V9.7h3.4v4.6"/></svg><span>공식</span></a><br><a href="https://www.gosugamers.net/counterstrike/news/79571-nip-navi-and-team-spirit-are-the-final-teams-to-qualify-for-the-cs2-singapore-major-playoffs" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="3.3" width="13" height="9.4" rx="1.4"/><path d="m2.3 4.7 5.7 3.9 5.7-3.9"/></svg><span>정리 기사</span></a></td>
+</tr>
+<tr class="grp">
+<td class="g"><div class="g-cell"><span class="thumb noimg" data-mono="TGA" data-name="THE GAME AWARDS 2026"></span><span class="g-name">The Game Awards 2026<em>시상식 · 크로스파이어 새 영상</em></span></div></td>
+<td><span class="tag t-live">발표</span></td>
+<td class="dt">12.11<em>09:30 KST · 현지 12.10</em></td>
+<td class="mk">—</td>
+<td class="sig">확정 <b>11종</b> 중 국내 관련 <b>3종</b> · 슈터 <b>2종</b></td>
+<td class="lk"><a href="https://thegameawards.com/news/tga-returns-december-10-2026" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 7.1 8 2.3l6 4.8v6.2a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/><path d="M6.3 14.3V9.7h3.4v4.6"/></svg><span>공식</span></a><br><a href="https://www.gematsu.com/event/the-game-awards-2026" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="1.5" y="3.3" width="13" height="9.4" rx="1.4"/><path d="m2.3 4.7 5.7 3.9 5.7-3.9"/></svg><span>정리 기사</span></a></td>
+</tr>
+</tbody>
+</table></div>
+<div class="sec" id="trend"><span class="idx">06</span><h2>신작 동향</h2><span class="rule"></span></div>
+<div class="trend-grid">
+<div class="tcard">
+<span class="tbanner" data-mono="GE" data-name="GUNS OF ESCHATON"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/d7bbf1a79027e0d819187cf7e17f785375887d1d/capsule_616x353.jpg?t=1796852535" alt=""></span>
+<div class="tin">
+<div class="chips"><span class="tag t-warn">긍정 77%</span><span class="tag t-live">루리웹 2위</span></div>
+<div class="gm">출시 사흘째 · 한국어 자막</div>
+<h3>평가가 두 배로 늘면서 긍정률은 77%까지 내려왔습니다.</h3><p>웨스턴 소울라이크 FPS로 12월 8일 나왔고 한국어를 지원합니다.<span class="lb"></span>스팀 평가는 <b>287개</b>로 전날 <b>154개</b>보다 거의 두 배 늘었습니다.<span class="lb"></span>반면 같은 이틀 새 긍정률은 <b>85%</b>에서 <b>77%</b>로 8%p 내려갔습니다.<span class="lb"></span>10시 29분 동시 접속은 <b>1,038명</b>이며 10% 할인 중입니다.<span class="lb"></span>루리웹 신설 게시판 순위는 1위에서 <b>2위</b>로 한 계단 밀렸습니다.</p>
+<div class="obs"><button class="e2" type="button" aria-expanded="false"><span class="k">관전 포인트</span></button><span class="d2">긍정률이 70%대에서 버티는지 지켜봐야 합니다.<span class="lb"></span>스팀 토론 목록에는 아직 글이 한 건도 없습니다.<span class="lb"></span>국내 게시판에 이야기가 붙는지도 함께 살핍니다.</span></div>
+<div class="src"><a href="https://store.steampowered.com/app/3734220/?l=koreana" target="_blank" rel="noopener">Guns of Eschaton 상점</a> · <a href="https://bbs.ruliweb.com/game/87437" target="_blank" rel="noopener">루리웹 게시판</a></div>
+</div>
+</div>
+<div class="tcard">
+<span class="tbanner" data-mono="GR" data-name="GUNFIRE REBORN"><img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5301730/3ad72f2b0cf58883fba7d2c9cb6b91c7f8febdb7/capsule_616x353.jpg?t=1796704683" alt=""></span>
+<div class="tin">
+<div class="chips"><span class="tag t-new">DLC 평가 61개</span><span class="tag t-live">본편 3,046명</span></div>
+<div class="gm">국내 강세 · 장수 슈터 DLC</div>
+<h3>Lunar Melody가 출시 사흘째 평가 61개를 모았습니다.</h3><p>Gunfire Reborn의 확장 DLC가 12월 8일 나왔습니다.<span class="lb"></span>평가는 전날 38개에서 <b>61개</b>로 늘었고 긍정률은 <b>78%</b>입니다.<span class="lb"></span>45% 할인 중인 본편의 동시 접속은 10시 29분 <b>3,046명</b>입니다.<span class="lb"></span>DLC 출시 전인 12월 8일 07시 39분에는 665명이었습니다.<span class="lb"></span>본편 한국어 평가는 <b>4,278개</b>이고 그중 <b>94%</b>가 긍정으로 높습니다.</p>
+<div class="obs"><button class="e2" type="button" aria-expanded="false"><span class="k">관전 포인트</span></button><span class="d2">DLC 출시 효과가 주말까지 이어지는지 지켜봅니다.<span class="lb"></span>본편 최근 30일 평가는 <b>307개</b> 중 <b>82%</b>가 긍정입니다.<span class="lb"></span>한국어를 오래 지원해 온 점은 국내 이용자에게 강점입니다.</span></div>
+<div class="src"><a href="https://store.steampowered.com/app/5301730/?l=koreana" target="_blank" rel="noopener">Lunar Melody 상점</a> · <a href="https://store.steampowered.com/app/1217060/?l=koreana" target="_blank" rel="noopener">Gunfire Reborn 상점</a></div>
+</div>
+</div>
+<div class="tcard">
+<span class="tbanner noimg" data-mono="TGA" data-name="THE GAME AWARDS 2026"></span>
+<div class="tin">
+<div class="chips"><span class="tag t-live">12/11 09:30</span><span class="tag t-warn">국내 3종</span></div>
+<div class="gm">내일 · 시상식</div>
+<h3>더 게임 어워드가 한국 시각 내일 오전 9시 30분에 열립니다.</h3><p>무대는 현지 12월 10일 16시 30분 LA 피콕 극장입니다.<span class="lb"></span>Gematsu 집계로 지금까지 출연이 확정된 작품은 <b>11종</b>입니다.<span class="lb"></span>국내 관련작은 NAKWON: LAST PARADISE 등 <b>3종</b>입니다.<span class="lb"></span>Vindictus: Defying Fate도 이 명단에 들어갑니다.<span class="lb"></span>슈터 계열은 스마일게이트 IP 크로스파이어와 마블 라이벌즈입니다.</p>
+<div class="obs"><button class="e2" type="button" aria-expanded="false"><span class="k">관전 포인트</span></button><span class="d2">시상식이 끝나면 슈터 신작 발표 수를 세어 다음 판에 싣습니다.<span class="lb"></span>마블 라이벌즈 2주년 행사도 같은 날 11시에 마무리됩니다.<span class="lb"></span>우리 안내는 시상식 시간대를 피해 내보냅니다.</span></div>
+<div class="src"><a href="https://www.gematsu.com/event/the-game-awards-2026" target="_blank" rel="noopener">Gematsu TGA 확정작</a> · <a href="https://news.instant-gaming.com/en/articles/23397-crossfire-will-get-a-new-showcase-at-the-game-awards-2026" target="_blank" rel="noopener">Instant Gaming 크로스파이어</a></div>
+</div>
+</div>
+</div>
+<div class="sec" id="risk"><span class="idx">07</span><h2>리스크 신호와 운영 교훈</h2><span class="rule"></span></div>
+<article class="risk high"><div class="lvl">HIGH · 콘텐츠 중단</div><h3>배틀필드 6이 복구 시각 없이 High Roller 작전을 내렸습니다.</h3><div class="row"><span class="k">무엇이</span><span>공식 공지는 12/10 <b>02:17</b>에 스팀에 올라왔습니다.<span class="lb"></span>작전 섹터 오작동으로 매칭에서 모드를 뺐다고 밝혔습니다.<span class="lb"></span>진척이 생기면 알리겠다는 말뿐 복구 시각은 없습니다.<span class="lb"></span>이 게시물에 달린 답글은 <b>17개</b>로 집계됐습니다.</span></div><div class="row"><span class="k">맥락</span><span>시즌 5 마지막 단계 Frozen Aces는 오늘 사흘째입니다.<span class="lb"></span>"removed from rotation"이라는 불만이 달렸습니다.<span class="lb"></span>기다리겠다는 "i can wait" 답글도 함께 보입니다.<span class="lb"></span>고정글 "Status and Known Issues"는 12/9 갱신입니다.</span></div><div class="lesson"><span class="k">우리 운영 교훈</span><ol><li><b>예고</b> 복구가 미정이어도 다음 안내 시각은 밝힙니다.</li><li><b>대안</b> 내린 모드 대신 즐길 콘텐츠와 보상을 알립니다.</li><li><b>갱신</b> 알려진 문제 고정글을 중단 직후 바로 고칩니다.</li></ol></div></article><article class="risk"><div class="lvl">MID · 시즌 초 오류</div><h3>오버워치 시즌 6 이틀째에 결제·실행 오류 글이 쌓입니다.</h3><div class="row"><span class="k">무엇이</span><span>인벤 "스팀 코인 구매 불가능?"은 <b>186회</b> 읽혔습니다.<span class="lb"></span>"업뎃이후 렉이 너무 심해요"는 조회 <b>177회</b>를 기록했습니다.<span class="lb"></span>설정 초기화를 묻는 게시물도 <b>167회</b> 열렸습니다.<span class="lb"></span>스팀 보고상 <b>180~200fps</b>가 <b>140~150fps</b>로 줄었습니다.</span></div><div class="row"><span class="k">맥락</span><span>업데이트 뒤 실행이 안 된다는 스팀 글이 07:16에 올라왔습니다.<span class="lb"></span>"배틀넷에서 받으니 됐다"는 답글이 우회법 노릇을 합니다.<span class="lb"></span>"Shop not working"이라는 새 게시물도 올라왔습니다.<span class="lb"></span>블리자드의 알려진 문제 안내는 이번 실행에서 찾지 못했습니다.</span></div><div class="lesson"><span class="k">우리 운영 교훈</span><ol><li><b>분리</b> 결제 오류는 시즌 공지와 떼어 따로 알립니다.</li><li><b>명시</b> 설정 초기화 같은 변경은 패치노트에 적어 둡니다.</li><li><b>우회</b> 성능 저하를 피하는 방법을 상단에 고정합니다.</li></ol></div></article>
+<div class="sec" id="action"><span class="idx">08</span><h2>CM 액션 제안</h2><span class="rule"></span></div>
+<article class="act"><div class="num">1</div><div><h3>대표 콘텐츠를 내릴 때는 다음 안내 시각을 함께 적습니다.</h3><p>배틀필드 6 High Roller 중단 공지는 <b>02:17</b>에 올라왔습니다.<span class="lb"></span>복구 시각이 빠진 그 글에는 답글 <b>17개</b>가 달려 있습니다.<span class="lb"></span><b>"removed from rotation"</b>이라며 모드를 아쉬워하는 반응이 나옵니다.<span class="lb"></span><b>대표 콘텐츠 중단 공지 첫 줄에 다음 안내 시각을 넣습니다.</b></p></div></article><article class="act"><div class="num">2</div><div><h3>결제와 실행 오류는 시즌 공지와 나눠 따로 올립니다.</h3><p>오버워치 인벤 "스팀 코인 구매 불가능?"은 <b>186회</b> 읽혔습니다.<span class="lb"></span>실행이 안 된다며 오류 코드를 올린 글도 <b>07:16</b>에 나왔습니다.<span class="lb"></span>"Shop not working"이라는 상점 관련 새 게시물도 보입니다.<span class="lb"></span><b>결제·실행 오류 안내를 시즌 공지와 따로 떼어 오늘 안에 올립니다.</b></p></div></article>
+<div class="caveat">
+<span class="k">유의사항</span>
+<span class="crow"><b class="ck">측정</b><span>동시 접속은 스팀 Web API로 10:29에 한 번 잰 값입니다.<span class="lb"></span>전날 판은 07:34에 재서 증감은 적지 않았습니다.</span></span><span class="crow"><b class="ck">일정</b><span>IGDB 캐시(12/9 09:20)의 향후 2주 15건은 소규모작이라 표에서 뺐습니다.<span class="lb"></span>표의 출시 6종은 상점 날짜와 맞았고 새 오차는 0건입니다.</span></span><span class="crow"><b class="ck">서든</b><span>GM이야기 476은 본문이 그림일 수 있어 텍스트 검색에 한계가 있습니다.<span class="lb"></span>그 글의 의견 57개는 열어 보지 못했습니다.</span></span><span class="crow"><b class="ck">범위</b><span>TGA 출연작은 Gematsu의 12/9 집계를 따랐습니다.<span class="lb"></span>크로스파이어에 대한 국내 반응은 찾지 못했습니다.</span></span><span class="crow"><b class="ck">미확인</b><span>아카라이브와 서든어택 공식 자유게시판은 열지 않았습니다.<span class="lb"></span>오버워치 결제·실행 오류에 대한 블리자드 안내는 보지 못했습니다.</span></span>
+</div>
+<!-- 09 출처 -->
+<details class="sources" id="sources" open>
+<summary>출처 링크 46건</summary>
+<div class="body">
+<ul>
+<li><b>스팀 토론</b><a href="https://steamcommunity.com/app/2807960/discussions/0/562549882736416188/" target="_blank" rel="noopener">배틀필드 6 High Roller 중단 글</a> · <a href="https://steamcommunity.com/app/2807960/discussions/0/564794055139009742/" target="_blank" rel="noopener">배틀필드 6 알려진 문제 고정글</a> · <a href="https://steamcommunity.com/app/2807960/discussions/0/562549882736360569/" target="_blank" rel="noopener">배틀필드 6 casino garbage 글</a> · <a href="https://steamcommunity.com/app/1867240/discussions/0/574932530844862320/" target="_blank" rel="noopener">워독스 S4 wipe 글</a> · <a href="https://steamcommunity.com/app/1867240/discussions/0/574932530844940223/" target="_blank" rel="noopener">워독스 Gold bars 글</a> · <a href="https://steamcommunity.com/app/1867240/discussions/0/573808570136836186/" target="_blank" rel="noopener">워독스 NA-East 글</a> · <a href="https://steamcommunity.com/app/1808500/discussions/0/562549882736345645/" target="_blank" rel="noopener">아크 loud minority 글</a> · <a href="https://steamcommunity.com/app/1808500/discussions/0/562549882736414361/" target="_blank" rel="noopener">아크 Half assed PvE 글</a> · <a href="https://steamcommunity.com/app/1808500/discussions/0/581684930426280856/" target="_blank" rel="noopener">아크 False ban 글</a> · <a href="https://steamcommunity.com/app/1752080/discussions/0/571557082000579696/" target="_blank" rel="noopener">HUNGER Hacks again today 글</a> · <a href="https://steamcommunity.com/app/1752080/discussions/0/571557082000537202/" target="_blank" rel="noopener">HUNGER No PVE 글</a> · <a href="https://steamcommunity.com/app/1752080/discussions/0/568178748713676904/" target="_blank" rel="noopener">HUNGER AI assisted tools 글</a> · <a href="https://steamcommunity.com/app/2357570/discussions/0/574934781721143127/" target="_blank" rel="noopener">오버워치 실행 오류 글</a> · <a href="https://steamcommunity.com/app/2357570/discussions/0/574934781721060419/" target="_blank" rel="noopener">오버워치 fps drop 글</a> · <a href="https://steamcommunity.com/app/2357570/discussions/" target="_blank" rel="noopener">오버워치 토론</a></li>
+<li><b>스팀 상점·지표</b><a href="https://store.steampowered.com/app/1867240/?l=koreana" target="_blank" rel="noopener">워독스 상점</a> · <a href="https://store.steampowered.com/app/1752080/?l=koreana" target="_blank" rel="noopener">HUNGER 상점</a> · <a href="https://store.steampowered.com/app/3810510/?l=koreana" target="_blank" rel="noopener">DERELIKT 상점</a> · <a href="https://store.steampowered.com/app/4653750/?l=koreana" target="_blank" rel="noopener">The Brave Few 상점</a> · <a href="https://store.steampowered.com/app/4768180/?l=koreana" target="_blank" rel="noopener">Cronos: Lazarus 상점</a> · <a href="https://store.steampowered.com/app/5301730/?l=koreana" target="_blank" rel="noopener">Lunar Melody 상점</a> · <a href="https://store.steampowered.com/app/1217060/?l=koreana" target="_blank" rel="noopener">Gunfire Reborn 상점</a> · <a href="https://store.steampowered.com/app/3734220/?l=koreana" target="_blank" rel="noopener">Guns of Eschaton 상점</a> · <a href="https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/?appid=2357570" target="_blank" rel="noopener">스팀 Web API 현재 접속자</a></li>
+<li><b>공식</b><a href="https://sa.nexon.com/news/notice/view.aspx?ArticleSN=150585" target="_blank" rel="noopener">서든어택 12/10 점검 공지</a> · <a href="https://sa.nexon.com/InfoCenter/gmstory/view.aspx?n4ArticleSN=476" target="_blank" rel="noopener">GM이야기 파이널 시즌</a> · <a href="https://sa.nexon.com/news/notice/list.aspx" target="_blank" rel="noopener">서든어택 공지사항 목록</a> · <a href="https://overwatch.blizzard.com/news/24316571/" target="_blank" rel="noopener">블리자드 시즌 6 소식</a> · <a href="https://newsroom.smilegate.com/eng/1780877955" target="_blank" rel="noopener">스마일게이트 뉴스룸 크로스파이어</a> · <a href="https://thegameawards.com/news/tga-returns-december-10-2026" target="_blank" rel="noopener">TGA 2026 일정</a></li>
+<li><b>기사</b><a href="https://www.gematsu.com/event/the-game-awards-2026" target="_blank" rel="noopener">Gematsu TGA 확정작</a> · <a href="https://news.instant-gaming.com/en/articles/23397-crossfire-will-get-a-new-showcase-at-the-game-awards-2026" target="_blank" rel="noopener">Instant Gaming 크로스파이어 TGA</a> · <a href="https://en.gamegpu.com/news/igry/finalnaya-faza-pyatogo-sezona-battlefield-6-pod-nazvaniem-frozen-aces-vyjdet-8-dekabrya" target="_blank" rel="noopener">GameGPU Frozen Aces</a> · <a href="https://www.gematsu.com/2026/10/guns-of-eschaton-launches-december-8" target="_blank" rel="noopener">Gematsu Guns of Eschaton</a> · <a href="https://www.gosugamers.net/counterstrike/news/79571-nip-navi-and-team-spirit-are-the-final-teams-to-qualify-for-the-cs2-singapore-major-playoffs" target="_blank" rel="noopener">GosuGamers CS2 8강 대진</a></li>
+<li><b>국내 커뮤니티</b><a href="https://hot.inven.co.kr/" target="_blank" rel="noopener">핫벤</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942503" target="_blank" rel="noopener">인벤 신캐 재미 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942514" target="_blank" rel="noopener">인벤 허드슨 소감 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942510" target="_blank" rel="noopener">인벤 밸패 불만 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942509" target="_blank" rel="noopener">인벤 스팀 코인 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942508" target="_blank" rel="noopener">인벤 업뎃 렉 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942490" target="_blank" rel="noopener">인벤 설정 초기화 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538/5942479" target="_blank" rel="noopener">인벤 30주년 전리품상자 글</a> · <a href="https://www.inven.co.kr/board/overwatch/4538?p=1" target="_blank" rel="noopener">인벤 오버워치 자유게시판</a> · <a href="https://bbs.ruliweb.com/" target="_blank" rel="noopener">루리웹 메인 신설 게시판</a> · <a href="https://bbs.ruliweb.com/game/87437" target="_blank" rel="noopener">루리웹 Guns of Eschaton 게시판</a></li>
+</ul>
+<div class="colophon">
+<b>FPS 이벤트 동향 레이더</b> · 라이온하트 · 자동 생성 리포트 · No.154<br>
+모니터링: 루리웹 · 인벤 · 아카라이브 · 스팀 커뮤니티 · 해외 전문지 (국내+글로벌 병행)
+</div>
+</div>
+</details>
+</div>
+</main>
+
+
+
+<script>
+(function(){
+  /* 이미지 로드 실패 → 약어 타일 대체 */
+  document.querySelectorAll('.thumb img, .tbanner img, .hero .shot img').forEach(function(img){
+    if(!img.getAttribute('src')){var p0=img.parentElement;if(p0)p0.classList.add('noimg');return;}
+    img.addEventListener('error',function(){var p=img.parentElement;if(p)p.classList.add('noimg');});
+  });
+  /* 표 2열 상세 펼치기 (오버는 CSS, 클릭·키보드는 여기) */
+  document.querySelectorAll('td.ev2 .e2, .obs .e2').forEach(function(b){
+    b.addEventListener('click',function(){
+      var box=b.closest('td.ev2, .obs'),on=box.classList.toggle('open');
+      b.setAttribute('aria-expanded',on?'true':'false');
+    });
+  });
+  /* 01 일정 아코디언 — 인쇄 시 전부 펼침 */
+  window.addEventListener('beforeprint',function(){document.querySelectorAll('details.dgroup').forEach(function(d){d.open=true;});});
+  /* 읽기 진행바 */
+  var prog=document.getElementById('prog');
+  function tick(){var h=document.documentElement,max=h.scrollHeight-h.clientHeight;prog.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  document.addEventListener('scroll',tick,{passive:true});window.addEventListener('resize',tick);tick();
+  /* 테마 토글 (리포트/뷰어와 동일 localStorage 키 공유) */
+  var root=document.documentElement,btn=document.getElementById('themebtn'),lbl=document.getElementById('themelbl');
+  function apply(t){root.setAttribute('data-theme',t);lbl.textContent=(t==='dark'?'DARK':'LIGHT');
+    btn.setAttribute('aria-pressed',t==='dark'?'true':'false');try{localStorage.setItem('fpsradar-theme',t);}catch(e){}}
+  var saved=null;try{saved=localStorage.getItem('fpsradar-theme');}catch(e){}
+  if(!saved&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)saved='dark';
+  apply(saved||'light');
+  btn.addEventListener('click',function(){apply(root.getAttribute('data-theme')==='dark'?'light':'dark');});
+})();
+</script>
+</body>
+</html>
