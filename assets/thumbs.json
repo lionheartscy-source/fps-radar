@@ -423,6 +423,27 @@
       "url": "https://newsroom.smilegate.com/s3/board/20260608_01.jpg",
       "mono": "CF",
       "note": "스마일게이트 뉴스룸 og:image, 2026-12-10 추가. 3인칭 싱글 신작(콘솔 스마일게이트·PC Team K1). CFS e스포츠판과 구분."
+    },
+    "마라톤 (Marathon)": {
+      "mono": "MRT",
+      "name": "MARATHON",
+      "steam_appid": "3065800",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1796939866",
+      "메모": "2026-12-14 상점 og:image."
+    },
+    "헤일로 캠페인 에볼브드": {
+      "mono": "HALO",
+      "name": "HALO: CAMPAIGN EVOLVED",
+      "steam_appid": "2806050",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2806050/70b74783e3c5b70276bd015c7662af1b6dd819f4/capsule_616x353.jpg?t=1786379031",
+      "메모": "2026-12-14 상점 og:image."
+    },
+    "Standard Procedures": {
+      "mono": "SP",
+      "name": "STANDARD PROCEDURES",
+      "steam_appid": "3585490",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/815887f2931d3af1452abb9e7e4dab9c52284ebd/capsule_616x353.jpg?t=1797271228",
+      "메모": "2026-12-15 상점 og:image."
     }
   },
   "_이미지필요": [

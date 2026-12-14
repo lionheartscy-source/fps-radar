@@ -336,6 +336,25 @@
       "아카라이브": null,
       "인벤": null,
       "메모": "2026-12-08 신규 등록. DLC Lunar Melody 12/8 출시. 본편 한국어 평가 4,277개·94% 긍정(한국어 지원). 국내 게시판 경로 미확인."
+    },
+    "마라톤 (Marathon)": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-14 신규 등록. 국내 게시판 경로 미확인."
+    },
+    "헤일로 캠페인 에볼브드": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-14 신규 등록. 국내 게시판 경로 미확인."
+    },
+    "Standard Procedures": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-15 등록. Hipton 개발·배급 4인 팀 물리 기반 PvP FPS, 스팀 appid 3585490. 상점 출시 2026-12-15(KST, Game Rant 12/14). IGDB 캐시에 없음.",
+      "확인": "2026-12-15 07:4x 평가 250개·93%, 동접 3,262명, 활성 토론 71건. 국내 경로 미확인."
     }
   },
   "_관찰메모": {
@@ -613,6 +632,24 @@
         "토론": "https://steamcommunity.com/app/1217060/discussions/",
         "상점": "https://store.steampowered.com/app/1217060/?l=koreana",
         "메모": "2026-12-08 등록. 07:39 동시 접속 665명."
+      },
+      "마라톤 (Marathon)": {
+        "appid": 3065800,
+        "토론": "https://steamcommunity.com/app/3065800/discussions/",
+        "상점": "https://store.steampowered.com/app/3065800/",
+        "메모": "2026-12-14 등록. Symbiosis 무료 주간 12/8~12/15. 15:2x 동시 접속 17,238명."
+      },
+      "헤일로 캠페인 에볼브드 (Halo: Campaign Evolved)": {
+        "appid": 2806050,
+        "토론": "https://steamcommunity.com/app/2806050/discussions/",
+        "상점": "https://store.steampowered.com/app/2806050/?l=koreana",
+        "메모": "2026-12-14 등록. Firefight 무료 업데이트 12/15. 최근 30일 평가 721개·80%."
+      },
+      "Standard Procedures": {
+        "appid": 3585490,
+        "토론": "https://steamcommunity.com/app/3585490/discussions/",
+        "상점": "https://store.steampowered.com/app/3585490/?l=koreana",
+        "메모": "2026-12-15 등록."
       }
     },
     "_관찰메모": {
@@ -621,7 +658,7 @@
       "공식 허브의 치트 가이드": "2026-09-02 R6·델타포스 양쪽 허브의 '주간 인기 콘텐츠'에 안티치트 우회 가이드가 노출(평가 539/230)되고 델타포스는 안티치트 제거 스크립트도 175건. 스팀 앱 허브는 평가 수 기준 자동 큐레이션이라 어그로 문서가 상단 고정됨 — 주 1회 상위 가이드 캡처를 리스크 지표로 기록할 것",
       "인게임 동접 판정(2026-09-07)": "델타포스 33,230(직전 26,936 → 변동, 사용 가능) / 마블 라이벌즈 84,973(9/4와 동일 → 캐시, 사용 금지). 두 게임이 같은 날 갈리므로 게임별로 전일 값과 대조해야 한다."
     },
-    "_스팀_캐시주의": "2026-10-12 확인 — `/discussions/` 목록은 전날 스냅샷이 그대로 나왔고 `/discussions/0/`(General Discussions)은 최신이었다. 개별 글 페이지도 오래된 값이 나오니 목록은 `/discussions/0/`로 읽는다."
+    "_스팀_캐시주의": "2026-10-12 확인 — `/discussions/` 목록은 전날 스냅샷이 그대로 나왔고 `/discussions/0/`(General Discussions)은 최신이었다. 개별 글 페이지도 오래된 값이 나오니 목록은 `/discussions/0/`로 읽는다. / 2026-12-15: WebFetch가 /discussions/ 목록을 12/5·12/10 사본으로 돌려줬다. 내장 브라우저로 열고 같은 출처 fetch로 여러 게임 목록을 한 번에 읽으면 당일 값이 온다. Web API 동접은 api.steampowered.com 탭에서 fetch하면 된다(appreviews는 막힘)."
   },
   "_리포트레이아웃": {
     "_왜": "2026-09-04에 사용자가 화면을 보고 직접 지시한 사항. 다음 리포트부터 그대로 유지한다.",
