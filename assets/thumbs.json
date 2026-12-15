@@ -428,8 +428,8 @@
       "mono": "MRT",
       "name": "MARATHON",
       "steam_appid": "3065800",
-      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/428cf02ab41c1fb89ff3cb1d4fd20df5f7bb8fda/capsule_616x353.jpg?t=1796939866",
-      "메모": "2026-12-14 상점 og:image."
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/29ee1937930f292d0adc8d60680c4fde8c572fe5/capsule_616x353_koreana.jpg?t=1797357696",
+      "메모": "2026-12-16 상점 og:image."
     },
     "헤일로 캠페인 에볼브드": {
       "mono": "HALO",
@@ -444,6 +444,27 @@
       "steam_appid": "3585490",
       "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/815887f2931d3af1452abb9e7e4dab9c52284ebd/capsule_616x353.jpg?t=1797271228",
       "메모": "2026-12-15 상점 og:image."
+    },
+    "OVERSPRAY": {
+      "mono": "OVS",
+      "name": "OVERSPRAY",
+      "steam_appid": "5601240",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5601240/b14e543a966cbaf5bb7bd1f196493f0c31ea9be1/capsule_616x353.jpg?t=1797038819",
+      "메모": "2026-12-16 상점 og:image."
+    },
+    "Meat Engine": {
+      "mono": "ME",
+      "name": "MEAT ENGINE",
+      "steam_appid": "3137010",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3137010/554a93fb8414575cad5ec0dbc2aebec87e444bd7/capsule_616x353.jpg?t=1796707766",
+      "메모": "2026-12-16 상점 og:image."
+    },
+    "낙원: LAST PARADISE (NAKWON)": {
+      "mono": "NK",
+      "name": "NAKWON: LAST PARADISE",
+      "steam_appid": "2582960",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2582960/2a721a89fd9438ed6cc4c79b979ea2459ab7e16b/capsule_616x353_koreana.jpg?t=1796958678",
+      "메모": "2026-12-16 상점 og:image."
     }
   },
   "_이미지필요": [

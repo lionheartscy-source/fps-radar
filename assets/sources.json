@@ -355,6 +355,24 @@
       "인벤": null,
       "메모": "2026-12-15 등록. Hipton 개발·배급 4인 팀 물리 기반 PvP FPS, 스팀 appid 3585490. 상점 출시 2026-12-15(KST, Game Rant 12/14). IGDB 캐시에 없음.",
       "확인": "2026-12-15 07:4x 평가 250개·93%, 동접 3,262명, 활성 토론 71건. 국내 경로 미확인."
+    },
+    "OVERSPRAY": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-16 등록. Fazay Games. 무료 4대4 전술 페인트볼 FPS, 2026-12-17 앞서 해보기. 한국어 지원. IGDB 캐시에 없음."
+    },
+    "Meat Engine": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-16 등록. Involution Entertainment. SF 레트로 FPS, 2026-12-17 출시(IGDB 일치). 한국어 지원."
+    },
+    "낙원: LAST PARADISE (NAKWON)": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-16 등록. 넥슨. 좀비 익스트랙션 슈터, 2027년. Embark 공동 개발(Destructoid 12/2). 활성 토론 272건, PvE 전용 모드 요청."
     }
   },
   "_관찰메모": {
@@ -375,7 +393,8 @@
     "★스팀 목록 캐시는 게임별·일별로 갈린다(2026-09-16 확정)": "9/15: 델타포스 신선(287→334) · BF6 캐시. 9/16: BF6 신선(1,796) · 마블 신선(677) · 델타포스 캐시(334 그대로). 하루 전에 신선했다고 오늘도 신선하지 않다. 매일 ①활성 주제 수 ②상위 글 제목 ③상대 시각 세 가지를 전일과 대조하고, 같으면 그 게임은 통째로 빼고 공식 공지·매체로 대체할 것.",
     "★셸 복구(2026-09-16)": "mcp__workspace__bash 가 9/12~9/15 나흘 고장 뒤 9/16 복구됐다. 9/15 판에 check_prose.py 를 소급 실행해 종료 코드 0을 확인했다 — 셸 없이 서브에이전트로 손 검사한 결과가 검사기와 일치했다. 다만 손 검사는 느리니 셸이 살아 있으면 반드시 직접 돌릴 것.",
     "2026-11-12": "2026-11-12 ★WebFetch로 받은 스팀 토론·상점 값이 11/11 판과 완전히 같았다(캐시). 데스크톱 내장 브라우저(Claude_Browser)로 열면 당일 값이 온다 — 스팀 토론·상점·인벤(?p=1)·핫벤·루리웹 메인 모두 성공. 기기 쪽 device_bash는 외부 네트워크 없음.",
-    "2026-11-27": "스팀 Web API는 api.steampowered.com 탭을 연 뒤 같은 출처 fetch로 21종을 한 번에 받을 수 있다. 스팀 토론·상점도 해당 출처 탭에서 fetch+DOMParser로 여러 게임을 한 호출에 읽었다. 클라우드 셸은 스팀·인벤 egress 403."
+    "2026-11-27": "스팀 Web API는 api.steampowered.com 탭을 연 뒤 같은 출처 fetch로 21종을 한 번에 받을 수 있다. 스팀 토론·상점도 해당 출처 탭에서 fetch+DOMParser로 여러 게임을 한 호출에 읽었다. 클라우드 셸은 스팀·인벤 egress 403.",
+    "2026-12-16": "내장 브라우저로 스팀 토론·상점·Web API, 인벤(?p=1)·핫벤·아카라이브·루리웹 메인·서든어택 공지 모두 당일 값 확인. 스팀 공지는 store.steampowered.com/feeds/news/app/<id>/ RSS를 같은 출처 fetch로 여러 게임 한 번에 읽힌다. 스팀 토론 글 시각은 data-timestamp 속성에서 얻는다. x.com은 WebFetch가 robots로 막혀 WebSearch 결과의 본문만 쓸 수 있다."
   },
   "_해외경로": {
     "_왜": "2026-09-01 감사 결과, 8월~9/1 리포트의 '글로벌 포커스' 링크 139건 중 해외 커뮤니티 원문은 0건이었다(해외 매체 70·공식 60·국내 9). 해외 반응이 전부 '기자가 요약한 여론'이라 국내의 ev cm 에 해당하는 축이 없었다. 스팀 커뮤니티로 그 축을 만든다.",
@@ -650,6 +669,24 @@
         "토론": "https://steamcommunity.com/app/3585490/discussions/",
         "상점": "https://store.steampowered.com/app/3585490/?l=koreana",
         "메모": "2026-12-15 등록."
+      },
+      "OVERSPRAY": {
+        "appid": 5601240,
+        "토론": "https://steamcommunity.com/app/5601240/discussions/",
+        "상점": "https://store.steampowered.com/app/5601240/?l=koreana",
+        "메모": "2026-12-16 등록."
+      },
+      "Meat Engine": {
+        "appid": 3137010,
+        "토론": "https://steamcommunity.com/app/3137010/discussions/",
+        "상점": "https://store.steampowered.com/app/3137010/?l=koreana",
+        "메모": "2026-12-16 등록."
+      },
+      "낙원: LAST PARADISE (NAKWON)": {
+        "appid": 2582960,
+        "토론": "https://steamcommunity.com/app/2582960/discussions/",
+        "상점": "https://store.steampowered.com/app/2582960/?l=koreana",
+        "메모": "2026-12-16 등록."
       }
     },
     "_관찰메모": {
