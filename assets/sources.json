@@ -373,6 +373,12 @@
       "아카라이브": null,
       "인벤": null,
       "메모": "2026-12-16 등록. 넥슨. 좀비 익스트랙션 슈터, 2027년. Embark 공동 개발(Destructoid 12/2). 활성 토론 272건, PvE 전용 모드 요청."
+    },
+    "할로우시티 (HollowCity: EscapeFromSeoul)": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-17 등록. StudioHeorang 개발·배급. 서울 배경 도트 탑다운 PvE 익스트랙션 슈터, 2027-02-02 스팀 출시. 한국어 지원. 루리웹 PC 정보 글 조회 3,097(12/17 07시대)."
     }
   },
   "_관찰메모": {
@@ -394,7 +400,8 @@
     "★셸 복구(2026-09-16)": "mcp__workspace__bash 가 9/12~9/15 나흘 고장 뒤 9/16 복구됐다. 9/15 판에 check_prose.py 를 소급 실행해 종료 코드 0을 확인했다 — 셸 없이 서브에이전트로 손 검사한 결과가 검사기와 일치했다. 다만 손 검사는 느리니 셸이 살아 있으면 반드시 직접 돌릴 것.",
     "2026-11-12": "2026-11-12 ★WebFetch로 받은 스팀 토론·상점 값이 11/11 판과 완전히 같았다(캐시). 데스크톱 내장 브라우저(Claude_Browser)로 열면 당일 값이 온다 — 스팀 토론·상점·인벤(?p=1)·핫벤·루리웹 메인 모두 성공. 기기 쪽 device_bash는 외부 네트워크 없음.",
     "2026-11-27": "스팀 Web API는 api.steampowered.com 탭을 연 뒤 같은 출처 fetch로 21종을 한 번에 받을 수 있다. 스팀 토론·상점도 해당 출처 탭에서 fetch+DOMParser로 여러 게임을 한 호출에 읽었다. 클라우드 셸은 스팀·인벤 egress 403.",
-    "2026-12-16": "내장 브라우저로 스팀 토론·상점·Web API, 인벤(?p=1)·핫벤·아카라이브·루리웹 메인·서든어택 공지 모두 당일 값 확인. 스팀 공지는 store.steampowered.com/feeds/news/app/<id>/ RSS를 같은 출처 fetch로 여러 게임 한 번에 읽힌다. 스팀 토론 글 시각은 data-timestamp 속성에서 얻는다. x.com은 WebFetch가 robots로 막혀 WebSearch 결과의 본문만 쓸 수 있다."
+    "2026-12-16": "내장 브라우저로 스팀 토론·상점·Web API, 인벤(?p=1)·핫벤·아카라이브·루리웹 메인·서든어택 공지 모두 당일 값 확인. 스팀 공지는 store.steampowered.com/feeds/news/app/<id>/ RSS를 같은 출처 fetch로 여러 게임 한 번에 읽힌다. 스팀 토론 글 시각은 data-timestamp 속성에서 얻는다. x.com은 WebFetch가 robots로 막혀 WebSearch 결과의 본문만 쓸 수 있다.",
+    "2026-12-17": "서든어택은 목요일 정기점검(03~10시) 동안 sa.nexon.com 전체가 gamebulletin.nexon.com/sa/inspection.aspx 로 넘어가 공지 목록을 못 연다. 핫벤은 200위까지 한 화면에 있다. 03·04 표 게임 부제(.g-name em)·날짜 보조 줄(.dsub)·열람 목록 간격 스타일이 빠져 있어 head 끝에 <style>로 추가했다. 다음 판도 이 head를 그대로 복사할 것."
   },
   "_해외경로": {
     "_왜": "2026-09-01 감사 결과, 8월~9/1 리포트의 '글로벌 포커스' 링크 139건 중 해외 커뮤니티 원문은 0건이었다(해외 매체 70·공식 60·국내 9). 해외 반응이 전부 '기자가 요약한 여론'이라 국내의 ev cm 에 해당하는 축이 없었다. 스팀 커뮤니티로 그 축을 만든다.",
@@ -613,7 +620,8 @@
         "토론": "https://steamcommunity.com/app/1752080/discussions/",
         "상점": "https://store.steampowered.com/app/1752080/?l=koreana",
         "메모_20261128": "토론 목록은 스팀 콘텐츠 설정(일부 노출) 확인 화면에 막혀 비로그인 브라우저로 못 연다. 상점 언어표는 한국어 미지원·영어만.",
-        "확인_20261204": "12/4 07:34 출시 첫날 실측 — 접속 13,398명, 평가 708개 76%, 일반 토론(/discussions/0/) 활성 310건. 커뮤니티 허브는 성인 콘텐츠 경고 화면이 먼저 떠 View Community Hub 클릭 필요. 한국어 미지원."
+        "확인_20261204": "12/4 07:34 출시 첫날 실측 — 접속 13,398명, 평가 708개 76%, 일반 토론(/discussions/0/) 활성 310건. 커뮤니티 허브는 성인 콘텐츠 경고 화면이 먼저 떠 View Community Hub 클릭 필요. 한국어 미지원.",
+        "메모_20261217": "/discussions/0/ 로 열면 본 토론이 보인다(활성 1,003건)."
       },
       "스페셜포스 2 스킬": {
         "appid": null,
@@ -656,7 +664,8 @@
         "appid": 3065800,
         "토론": "https://steamcommunity.com/app/3065800/discussions/",
         "상점": "https://store.steampowered.com/app/3065800/",
-        "메모": "2026-12-14 등록. Symbiosis 무료 주간 12/8~12/15. 15:2x 동시 접속 17,238명."
+        "메모": "2026-12-14 등록. Symbiosis 무료 주간 12/8~12/15. 15:2x 동시 접속 17,238명.",
+        "메모_20261217": "/discussions/ 는 Support 방(고정글 1건)으로 열린다. 본 토론은 /discussions/0/ 로 연다(활성 749건)."
       },
       "헤일로 캠페인 에볼브드 (Halo: Campaign Evolved)": {
         "appid": 2806050,
@@ -687,6 +696,13 @@
         "토론": "https://steamcommunity.com/app/2582960/discussions/",
         "상점": "https://store.steampowered.com/app/2582960/?l=koreana",
         "메모": "2026-12-16 등록."
+      },
+      "할로우시티 (HollowCity: EscapeFromSeoul)": {
+        "appid": 4434910,
+        "데모_appid": 4881740,
+        "토론": "https://steamcommunity.com/app/4434910/discussions/",
+        "상점": "https://store.steampowered.com/app/4434910/?l=koreana",
+        "메모": "2026-12-17 등록. 체험판 평가 57개 98%, 활성 토론 32건."
       }
     },
     "_관찰메모": {
