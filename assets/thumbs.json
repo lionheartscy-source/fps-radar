@@ -472,6 +472,34 @@
       "steam_appid": "4434910",
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4434910/22ab980665b0cd9f633d7ed5c64cabc47b5de6a4/capsule_616x353.jpg?t=1797296556",
       "메모": "2026-12-17 상점 og:image."
+    },
+    "Bio-Breaker": {
+      "mono": "BIO",
+      "name": "BIO-BREAKER",
+      "steam_appid": "4654980",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4654980/af3089b428d6a4c15ee7aa3ef8f5d04465b81a79/capsule_616x353.jpg?t=1796669060",
+      "메모": "2026-12-18 상점 og:image."
+    },
+    "Steel Bounty (스틸 바운티)": {
+      "mono": "SB",
+      "name": "STEEL BOUNTY",
+      "steam_appid": "1574290",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1574290/352a4c376b9aec228c4703430b7c3561561c17ba/capsule_616x353.jpg?t=1797505054",
+      "메모": "2026-12-18 상점 og:image."
+    },
+    "THE DEAD FRONT": {
+      "mono": "TDF",
+      "name": "THE DEAD FRONT",
+      "steam_appid": "5537700",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5537700/a124be22bca891a15784529925c501f92338c3ec/capsule_616x353.jpg?t=1797347929",
+      "메모": "2026-12-18 상점 og:image."
+    },
+    "Squadron 42 (스쿼드론 42)": {
+      "mono": "SQ",
+      "name": "SQUADRON 42",
+      "steam_appid": "4045720",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4045720/640df7d9f6a3485567c9de6d1562d8aa17d32de5/capsule_616x353.jpg?t=1797446964",
+      "메모": "2026-12-18 상점 og:image."
     }
   },
   "_이미지필요": [

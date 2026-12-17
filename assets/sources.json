@@ -379,6 +379,30 @@
       "아카라이브": null,
       "인벤": null,
       "메모": "2026-12-17 등록. StudioHeorang 개발·배급. 서울 배경 도트 탑다운 PvE 익스트랙션 슈터, 2027-02-02 스팀 출시. 한국어 지원. 루리웹 PC 정보 글 조회 3,097(12/17 07시대)."
+    },
+    "Bio-Breaker": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-18 등록. 12/18 출시 탑다운 웨이브 슈터, 한국어 지원"
+    },
+    "Steel Bounty (스틸 바운티)": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-18 등록. 2027-01-12 앞서 해보기, Apoc·MicroProse, 한국어 지원"
+    },
+    "THE DEAD FRONT": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-18 등록. 상점 2027-01-22(IGDB 12-30과 23일 차이), 한국어 지원"
+    },
+    "Squadron 42 (스쿼드론 42)": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-18 등록. 한국 상점 2027-07-01(미국 06-30), 한국어 지원"
     }
   },
   "_관찰메모": {
@@ -401,7 +425,8 @@
     "2026-11-12": "2026-11-12 ★WebFetch로 받은 스팀 토론·상점 값이 11/11 판과 완전히 같았다(캐시). 데스크톱 내장 브라우저(Claude_Browser)로 열면 당일 값이 온다 — 스팀 토론·상점·인벤(?p=1)·핫벤·루리웹 메인 모두 성공. 기기 쪽 device_bash는 외부 네트워크 없음.",
     "2026-11-27": "스팀 Web API는 api.steampowered.com 탭을 연 뒤 같은 출처 fetch로 21종을 한 번에 받을 수 있다. 스팀 토론·상점도 해당 출처 탭에서 fetch+DOMParser로 여러 게임을 한 호출에 읽었다. 클라우드 셸은 스팀·인벤 egress 403.",
     "2026-12-16": "내장 브라우저로 스팀 토론·상점·Web API, 인벤(?p=1)·핫벤·아카라이브·루리웹 메인·서든어택 공지 모두 당일 값 확인. 스팀 공지는 store.steampowered.com/feeds/news/app/<id>/ RSS를 같은 출처 fetch로 여러 게임 한 번에 읽힌다. 스팀 토론 글 시각은 data-timestamp 속성에서 얻는다. x.com은 WebFetch가 robots로 막혀 WebSearch 결과의 본문만 쓸 수 있다.",
-    "2026-12-17": "서든어택은 목요일 정기점검(03~10시) 동안 sa.nexon.com 전체가 gamebulletin.nexon.com/sa/inspection.aspx 로 넘어가 공지 목록을 못 연다. 핫벤은 200위까지 한 화면에 있다. 03·04 표 게임 부제(.g-name em)·날짜 보조 줄(.dsub)·열람 목록 간격 스타일이 빠져 있어 head 끝에 <style>로 추가했다. 다음 판도 이 head를 그대로 복사할 것."
+    "2026-12-17": "서든어택은 목요일 정기점검(03~10시) 동안 sa.nexon.com 전체가 gamebulletin.nexon.com/sa/inspection.aspx 로 넘어가 공지 목록을 못 연다. 핫벤은 200위까지 한 화면에 있다. 03·04 표 게임 부제(.g-name em)·날짜 보조 줄(.dsub)·열람 목록 간격 스타일이 빠져 있어 head 끝에 <style>로 추가했다. 다음 판도 이 head를 그대로 복사할 것.",
+    "2026-12-18": "내장 브라우저 탭에서 같은 출처 fetch로 스팀 토론 16종·상점 24종·공지 RSS를 한 번에 읽었다. 스팀 토론 탭에서 상대 경로 fetch가 한 번 실패해 절대 주소로 바꾸니 됐다. 서든어택 홈페이지는 점검 이튿날 정상. 인벤 댓글은 fetch로 안 오고 글을 직접 열어야 .cmtContent에서 읽힌다. 에이펙스 랭크 하락 항의는 세 글이 같은 이용자였으니 작성자를 꼭 확인할 것. 12/16 발표된 EA·새비 소식을 12/17 판이 놓쳤다 — 루리웹 메인 뉴스 블록을 매일 훑을 것."
   },
   "_해외경로": {
     "_왜": "2026-09-01 감사 결과, 8월~9/1 리포트의 '글로벌 포커스' 링크 139건 중 해외 커뮤니티 원문은 0건이었다(해외 매체 70·공식 60·국내 9). 해외 반응이 전부 '기자가 요약한 여론'이라 국내의 ev cm 에 해당하는 축이 없었다. 스팀 커뮤니티로 그 축을 만든다.",
@@ -703,6 +728,30 @@
         "토론": "https://steamcommunity.com/app/4434910/discussions/",
         "상점": "https://store.steampowered.com/app/4434910/?l=koreana",
         "메모": "2026-12-17 등록. 체험판 평가 57개 98%, 활성 토론 32건."
+      },
+      "Bio-Breaker": {
+        "appid": 4654980,
+        "토론": "https://steamcommunity.com/app/4654980/discussions/",
+        "상점": "https://store.steampowered.com/app/4654980/?l=koreana",
+        "메모": "2026-12-18 등록. 12/18 출시 탑다운 웨이브 슈터, 한국어 지원"
+      },
+      "Steel Bounty (스틸 바운티)": {
+        "appid": 1574290,
+        "토론": "https://steamcommunity.com/app/1574290/discussions/",
+        "상점": "https://store.steampowered.com/app/1574290/?l=koreana",
+        "메모": "2026-12-18 등록. 2027-01-12 앞서 해보기, Apoc·MicroProse, 한국어 지원"
+      },
+      "THE DEAD FRONT": {
+        "appid": 5537700,
+        "토론": "https://steamcommunity.com/app/5537700/discussions/",
+        "상점": "https://store.steampowered.com/app/5537700/?l=koreana",
+        "메모": "2026-12-18 등록. 상점 2027-01-22(IGDB 12-30과 23일 차이), 한국어 지원"
+      },
+      "Squadron 42 (스쿼드론 42)": {
+        "appid": 4045720,
+        "토론": "https://steamcommunity.com/app/4045720/discussions/",
+        "상점": "https://store.steampowered.com/app/4045720/?l=koreana",
+        "메모": "2026-12-18 등록. 한국 상점 2027-07-01(미국 06-30), 한국어 지원"
       }
     },
     "_관찰메모": {
