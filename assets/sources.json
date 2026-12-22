@@ -390,7 +390,7 @@
       "루리웹": null,
       "아카라이브": null,
       "인벤": null,
-      "메모": "2026-12-18 등록. 2027-01-12 앞서 해보기, Apoc·MicroProse, 한국어 지원"
+      "메모": "2026-12-18 등록. 2027-01-12 앞서 해보기, Apoc·MicroProse. 2026-12-23 정정: 상점 언어 표 기준 한국어 미지원."
     },
     "THE DEAD FRONT": {
       "루리웹": null,
@@ -415,6 +415,36 @@
       "아카라이브": null,
       "인벤": null,
       "메모": "2026-12-19 등록. Mundfish 개발, PS 스토어 배급 PROXIMA BETA, 출시일 미정. 12/18 MassivelyOP 시연 기사(약 60인)."
+    },
+    "메트로 2039": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-23 등록. 4A Games·Deep Silver. 한국 상점 2027-02-05(해외 2/4), 한국어 지원, 예약 79,000원."
+    },
+    "TankRat": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-23 등록. Alpha Channel·Kepler Interactive 3인칭 전차 슈터. 2027-01-15. 한국어 미지원."
+    },
+    "Ashes Protocol": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-23 등록. Im Youngbeen·BG Games 1~3인 PvE 익스트랙션 호러 슈터. 2026-12-21 앞서 해보기. 한국어 지원, 5,360원."
+    },
+    "Shattersight": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-23 등록. Derek Bancarz 무료 아레나 FPS. 2026-12-21 앞서 해보기. 한국어 미지원."
+    },
+    "TFZP: The F*ing Zombie Project": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-23 등록. Press F Studios·Digipotato 5인 협동 좀비 슈팅. 데모 2027년 초(루리웹 233728)."
     }
   },
   "_관찰메모": {
@@ -438,7 +468,8 @@
     "2026-11-27": "스팀 Web API는 api.steampowered.com 탭을 연 뒤 같은 출처 fetch로 21종을 한 번에 받을 수 있다. 스팀 토론·상점도 해당 출처 탭에서 fetch+DOMParser로 여러 게임을 한 호출에 읽었다. 클라우드 셸은 스팀·인벤 egress 403.",
     "2026-12-16": "내장 브라우저로 스팀 토론·상점·Web API, 인벤(?p=1)·핫벤·아카라이브·루리웹 메인·서든어택 공지 모두 당일 값 확인. 스팀 공지는 store.steampowered.com/feeds/news/app/<id>/ RSS를 같은 출처 fetch로 여러 게임 한 번에 읽힌다. 스팀 토론 글 시각은 data-timestamp 속성에서 얻는다. x.com은 WebFetch가 robots로 막혀 WebSearch 결과의 본문만 쓸 수 있다.",
     "2026-12-17": "서든어택은 목요일 정기점검(03~10시) 동안 sa.nexon.com 전체가 gamebulletin.nexon.com/sa/inspection.aspx 로 넘어가 공지 목록을 못 연다. 핫벤은 200위까지 한 화면에 있다. 03·04 표 게임 부제(.g-name em)·날짜 보조 줄(.dsub)·열람 목록 간격 스타일이 빠져 있어 head 끝에 <style>로 추가했다. 다음 판도 이 head를 그대로 복사할 것.",
-    "2026-12-18": "내장 브라우저 탭에서 같은 출처 fetch로 스팀 토론 16종·상점 24종·공지 RSS를 한 번에 읽었다. 스팀 토론 탭에서 상대 경로 fetch가 한 번 실패해 절대 주소로 바꾸니 됐다. 서든어택 홈페이지는 점검 이튿날 정상. 인벤 댓글은 fetch로 안 오고 글을 직접 열어야 .cmtContent에서 읽힌다. 에이펙스 랭크 하락 항의는 세 글이 같은 이용자였으니 작성자를 꼭 확인할 것. 12/16 발표된 EA·새비 소식을 12/17 판이 놓쳤다 — 루리웹 메인 뉴스 블록을 매일 훑을 것."
+    "2026-12-18": "내장 브라우저 탭에서 같은 출처 fetch로 스팀 토론 16종·상점 24종·공지 RSS를 한 번에 읽었다. 스팀 토론 탭에서 상대 경로 fetch가 한 번 실패해 절대 주소로 바꾸니 됐다. 서든어택 홈페이지는 점검 이튿날 정상. 인벤 댓글은 fetch로 안 오고 글을 직접 열어야 .cmtContent에서 읽힌다. 에이펙스 랭크 하락 항의는 세 글이 같은 이용자였으니 작성자를 꼭 확인할 것. 12/16 발표된 EA·새비 소식을 12/17 판이 놓쳤다 — 루리웹 메인 뉴스 블록을 매일 훑을 것.",
+    "2026-12-23": "스팀 상점 한국어 지원 여부는 #languageTable에 '한국어' 줄이 있는지가 아니라 그 줄이 unsupported('지원하지 않음')인지로 판단할 것. 미지원 게임에도 줄은 나온다(Steel Bounty·HUNGER·SP 등 오판 사례). 스팀 신작 검색은 store.steampowered.com/search/results/?tags=1663&sort_by=Released_DESC&infinite=1 을 같은 출처 fetch. 토론 글 목록 2쪽은 /discussions/0/?fp=2, 답글 2쪽은 ?ctp=2. 루리웹 PC 정보 게시판(bbs.ruliweb.com/pc/board/1003)과 뉴스 기사 하단 '관련 기사'에서 12/21 판이 놓친 서든어택 결승·탈출전 소식을 찾았다. 아카라이브 오버워치 채널은 /b/playoverwatch(/b/overwatch는 빈 채널). 서든어택은 수요일에도 정기점검(07~10시)이 있을 수 있다. ★12/21 판 head에는 .g-name em·.dsub·.evkey a+.d 스타일이 없었다(12/11 head를 쓴 탓). 12/22·12/23 판에서 되살렸으니 다음 판은 12/23 head를 복사할 것."
   },
   "_해외경로": {
     "_왜": "2026-09-01 감사 결과, 8월~9/1 리포트의 '글로벌 포커스' 링크 139건 중 해외 커뮤니티 원문은 0건이었다(해외 매체 70·공식 60·국내 9). 해외 반응이 전부 '기자가 요약한 여론'이라 국내의 ev cm 에 해당하는 축이 없었다. 스팀 커뮤니티로 그 축을 만든다.",
@@ -770,6 +801,36 @@
         "토론": "https://steamcommunity.com/app/5673600/discussions/",
         "상점": "https://store.steampowered.com/app/5673600/?l=koreana",
         "메모": "2026-12-19 등록. 활성 토론 2건."
+      },
+      "메트로 2039": {
+        "appid": 2590240,
+        "토론": "https://steamcommunity.com/app/2590240/discussions/",
+        "상점": "https://store.steampowered.com/app/2590240/?l=koreana",
+        "메모": "2026-12-23 등록. 4A Games·Deep Silver. 한국 상점 2027-02-05(해외 2/4), 한국어 지원, 예약 79,000원."
+      },
+      "TankRat": {
+        "appid": 1637460,
+        "토론": "https://steamcommunity.com/app/1637460/discussions/",
+        "상점": "https://store.steampowered.com/app/1637460/?l=koreana",
+        "메모": "2026-12-23 등록. Alpha Channel·Kepler Interactive 3인칭 전차 슈터. 2027-01-15. 한국어 미지원."
+      },
+      "Ashes Protocol": {
+        "appid": 5025120,
+        "토론": "https://steamcommunity.com/app/5025120/discussions/",
+        "상점": "https://store.steampowered.com/app/5025120/?l=koreana",
+        "메모": "2026-12-23 등록. Im Youngbeen·BG Games 1~3인 PvE 익스트랙션 호러 슈터. 2026-12-21 앞서 해보기. 한국어 지원, 5,360원."
+      },
+      "Shattersight": {
+        "appid": 5097830,
+        "토론": "https://steamcommunity.com/app/5097830/discussions/",
+        "상점": "https://store.steampowered.com/app/5097830/?l=koreana",
+        "메모": "2026-12-23 등록. Derek Bancarz 무료 아레나 FPS. 2026-12-21 앞서 해보기. 한국어 미지원."
+      },
+      "TFZP: The F*ing Zombie Project": {
+        "appid": 2947770,
+        "토론": "https://steamcommunity.com/app/2947770/discussions/",
+        "상점": "https://store.steampowered.com/app/2947770/?l=koreana",
+        "메모": "2026-12-23 등록. Press F Studios·Digipotato 5인 협동 좀비 슈팅. 데모 2027년 초(루리웹 233728)."
       }
     },
     "_관찰메모": {

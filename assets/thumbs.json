@@ -64,8 +64,8 @@
       "mono": "R6",
       "name": "RAINBOW SIX SIEGE",
       "steam_appid": "359550",
-      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/cd31c5a197317624687ad580af592e6404d13581/header.jpg?t=1786117431",
-      "메모": "2026-09-02 스팀 커뮤니티 허브 og:image에서 해시 경로 확인. 구 akamai 무해시 경로도 동작하나 해시 경로를 정본으로 사용."
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/359550/46bccfac81e0354b7e2eba2bd453a467fb14bf66/capsule_616x353_alt_assets_30.jpg?t=1797341176",
+      "메모": "2026-12-23 상점 og:image로 갱신(616x353)."
     },
     "마블 라이벌즈": {
       "mono": "MR",
@@ -513,6 +513,41 @@
       "name": "ATOMIC HEART: THE CUBE",
       "url": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0913/6fafa519a591bcbc648458521badefb002ce1d6edef47051.png?w=1024",
       "메모": "2026-12-19 PS 스토어 한국 페이지 1440x810 키아트. 스팀 페이지 미확인."
+    },
+    "메트로 2039": {
+      "mono": "M39",
+      "name": "METRO 2039",
+      "steam_appid": "2590240",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2590240/040eb14730f7f3c3128ae240fd73c907e22572c2/capsule_616x353_koreana.jpg?t=1796980775",
+      "메모": "2026-12-23 상점 og:image."
+    },
+    "TankRat": {
+      "mono": "TR",
+      "name": "TANKRAT",
+      "steam_appid": "1637460",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1637460/43fa7592ebe720d798c60b018e124557e37126b5/capsule_616x353.jpg?t=1796950354",
+      "메모": "2026-12-23 상점 og:image."
+    },
+    "Ashes Protocol": {
+      "mono": "ASH",
+      "name": "ASHES PROTOCOL",
+      "steam_appid": "5025120",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5025120/6e4aeab91dbf6f4941be14f60cdd848983d09c12/capsule_616x353.jpg?t=1797779536",
+      "메모": "2026-12-23 상점 og:image."
+    },
+    "Shattersight": {
+      "mono": "SHS",
+      "name": "SHATTERSIGHT",
+      "steam_appid": "5097830",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5097830/26d1fec3f5fa0f21fe579d35f940bd71f729a876/capsule_616x353.jpg?t=1797802381",
+      "메모": "2026-12-23 상점 og:image."
+    },
+    "TFZP: The F*ing Zombie Project": {
+      "mono": "TFZP",
+      "name": "TFZP",
+      "steam_appid": "2947770",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947770/298ce9f9de08f7af73f4a1a0a606a31e5a5204e1/capsule_616x353.jpg?t=1797944054",
+      "메모": "2026-12-23 상점 og:image."
     }
   },
   "_이미지필요": [
