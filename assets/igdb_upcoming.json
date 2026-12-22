@@ -1,17 +1,8 @@
 {
-    "_생성시각":  "2026-12-21 09:20:14",
+    "_생성시각":  "2026-12-22 09:20:14",
     "_범위":  "향후 60일 · 장르=Shooter · PC/PS/Xbox",
     "_주의":  "IGDB 등록 기준이라 국내 게임·미등록 신작은 빠질 수 있음. 웹 검색으로 보완할 것.",
     "releases":  [
-                     {
-                         "name":  "Raiden Fighters 2 Remix",
-                         "date":  "2026-12-24",
-                         "human":  "Dec 24, 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/raiden-fighters-2-remix",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobray.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobray.jpg"
-                     },
                      {
                          "name":  "Raiden Fighters Remix Collection",
                          "date":  "2026-12-24",
@@ -20,6 +11,24 @@
                          "igdb_url":  "https://www.igdb.com/games/raiden-fighters-remix-collection",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobrbe.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobrbe.jpg"
+                     },
+                     {
+                         "name":  "Spacel",
+                         "date":  "2026-12-24",
+                         "human":  "Dec 24, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/spacel",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0sm.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe0sm.jpg"
+                     },
+                     {
+                         "name":  "Raiden Fighters 2 Remix",
+                         "date":  "2026-12-24",
+                         "human":  "Dec 24, 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/raiden-fighters-2-remix",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobray.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobray.jpg"
                      },
                      {
                          "name":  "Raiden Fighters Jet Remix",
@@ -157,24 +166,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co979g.jpg"
                      },
                      {
-                         "name":  "Live Fire Exercise",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/live-fire-exercise",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9sn.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa9sn.jpg"
-                     },
-                     {
-                         "name":  "Ashes: Epoch",
-                         "date":  "2026-12-31",
-                         "human":  "Q4 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/ashes-epoch",
-                         "cover_url":  null,
-                         "banner_url":  null
-                     },
-                     {
                          "name":  "Despa",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -182,33 +173,6 @@
                          "igdb_url":  "https://www.igdb.com/games/despa",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coalwc.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coalwc.jpg"
-                     },
-                     {
-                         "name":  "Ashes: Death Zone",
-                         "date":  "2026-12-31",
-                         "human":  "Q4 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/ashes-death-zone",
-                         "cover_url":  null,
-                         "banner_url":  null
-                     },
-                     {
-                         "name":  "Alea",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/alea--2",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cob6ig.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cob6ig.jpg"
-                     },
-                     {
-                         "name":  "Backroom Cleaners",
-                         "date":  "2026-12-31",
-                         "human":  "Q4 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/backroom-cleaners",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codicw.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codicw.jpg"
                      },
                      {
                          "name":  "Kaiju Catastrophe",
@@ -220,31 +184,31 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co7cb8.jpg"
                      },
                      {
-                         "name":  "Bloodstone Rising",
+                         "name":  "Ashes: Epoch",
                          "date":  "2026-12-31",
-                         "human":  "2026",
+                         "human":  "Q4 2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/bloodstone-rising",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u7b.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9u7b.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/ashes-epoch",
+                         "cover_url":  null,
+                         "banner_url":  null
                      },
                      {
-                         "name":  "Cybrid: Survivor",
+                         "name":  "Backroom Cleaners",
                          "date":  "2026-12-31",
-                         "human":  "2026",
+                         "human":  "Q4 2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/cybrid-survivor",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknz.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaknz.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/backroom-cleaners",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codicw.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codicw.jpg"
                      },
                      {
-                         "name":  "Beast: Bio Exo Arena Suit Team",
+                         "name":  "Ashes: Death Zone",
                          "date":  "2026-12-31",
-                         "human":  "2026",
+                         "human":  "Q4 2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/beast-bio-exo-arena-suit-team",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co7s7v.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co7s7v.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/ashes-death-zone",
+                         "cover_url":  null,
+                         "banner_url":  null
                      },
                      {
                          "name":  "Quadremor",
@@ -256,6 +220,33 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9t9p.jpg"
                      },
                      {
+                         "name":  "Cybrid: Survivor",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/cybrid-survivor",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaknz.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaknz.jpg"
+                     },
+                     {
+                         "name":  "Live Fire Exercise",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/live-fire-exercise",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coa9sn.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coa9sn.jpg"
+                     },
+                     {
+                         "name":  "Bloodstone Rising",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/bloodstone-rising",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co9u7b.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9u7b.jpg"
+                     },
+                     {
                          "name":  "Feast of the Beast: Unleashed",
                          "date":  "2026-12-31",
                          "human":  "Q4 2026",
@@ -263,6 +254,24 @@
                          "igdb_url":  "https://www.igdb.com/games/feast-of-the-beast-unleashed",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1sj.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cob1sj.jpg"
+                     },
+                     {
+                         "name":  "Beast: Bio Exo Arena Suit Team",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/beast-bio-exo-arena-suit-team",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co7s7v.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co7s7v.jpg"
+                     },
+                     {
+                         "name":  "Folklore Hunter",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PlayStation 5",
+                         "igdb_url":  "https://www.igdb.com/games/folklore-hunter",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfaq.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobfaq.jpg"
                      },
                      {
                          "name":  "Mech Log Zero",
@@ -364,24 +373,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co9unr.jpg"
                      },
                      {
-                         "name":  "Crimson System: VÉ\u0085Î Protocol",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/crimson-system-v-d-protocol",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa3f.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaa3f.jpg"
-                     },
-                     {
-                         "name":  "Down Forward",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/down-forward",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coapom.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coapom.jpg"
-                     },
-                     {
                          "name":  "Daibadestructor",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -389,33 +380,6 @@
                          "igdb_url":  "https://www.igdb.com/games/daibadestructor",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coam5p.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coam5p.jpg"
-                     },
-                     {
-                         "name":  "Chain Shotgun",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/chain-shotgun",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmht.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobmht.jpg"
-                     },
-                     {
-                         "name":  "Folklore Hunter",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PlayStation 5",
-                         "igdb_url":  "https://www.igdb.com/games/folklore-hunter",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobfaq.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobfaq.jpg"
-                     },
-                     {
-                         "name":  "B.O.D.E.",
-                         "date":  "2026-12-31",
-                         "human":  "2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/bode",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqj9.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaqj9.jpg"
                      },
                      {
                          "name":  "External",
@@ -427,31 +391,31 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coak02.jpg"
                      },
                      {
-                         "name":  "Hellfire Poncho",
-                         "date":  "2026-12-31",
-                         "human":  "Q4 2026",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/hellfire-poncho",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bv4.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8bv4.jpg"
-                     },
-                     {
-                         "name":  "Rotten Survivor",
+                         "name":  "Down Forward",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/rotten-survivor",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coadxx.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coadxx.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/down-forward",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coapom.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coapom.jpg"
                      },
                      {
-                         "name":  "Inspektor",
+                         "name":  "B.O.D.E.",
                          "date":  "2026-12-31",
                          "human":  "2026",
                          "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/inspektor",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coafzt.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coafzt.jpg"
+                         "igdb_url":  "https://www.igdb.com/games/bode",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqj9.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaqj9.jpg"
+                     },
+                     {
+                         "name":  "Chain Shotgun",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/chain-shotgun",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cobmht.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cobmht.jpg"
                      },
                      {
                          "name":  "Doll Defenders",
@@ -463,6 +427,33 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coajat.jpg"
                      },
                      {
+                         "name":  "Rotten Survivor",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/rotten-survivor",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coadxx.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coadxx.jpg"
+                     },
+                     {
+                         "name":  "Crimson System: VÉ\u0085Î Protocol",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/crimson-system-v-d-protocol",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coaa3f.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coaa3f.jpg"
+                     },
+                     {
+                         "name":  "Hellfire Poncho",
+                         "date":  "2026-12-31",
+                         "human":  "Q4 2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/hellfire-poncho",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bv4.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co8bv4.jpg"
+                     },
+                     {
                          "name":  "Endlight",
                          "date":  "2026-12-31",
                          "human":  "2026",
@@ -470,6 +461,15 @@
                          "igdb_url":  "https://www.igdb.com/games/endlight",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co3p69.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co3p69.jpg"
+                     },
+                     {
+                         "name":  "Inspektor",
+                         "date":  "2026-12-31",
+                         "human":  "2026",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/inspektor",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coafzt.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coafzt.jpg"
                      }
                  ]
 }
