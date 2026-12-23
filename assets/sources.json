@@ -445,6 +445,30 @@
       "아카라이브": null,
       "인벤": null,
       "메모": "2026-12-23 등록. Press F Studios·Digipotato 5인 협동 좀비 슈팅. 데모 2027년 초(루리웹 233728)."
+    },
+    "헬다이버즈 2": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-24 등록. 애로우헤드 3인칭 협동 슈터. 활성 토론 1,060건, 30일 평가 6,234개 61%, 한국어 15,224개 51%."
+    },
+    "FRAGNAROK": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-24 등록. Malott Gameworks 무료 아레나 슈터. 2026-12-23 출시. 한국어 미지원."
+    },
+    "Knallbunt": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-24 등록. Fennrivo Studios 무료 만화풍 아레나 FPS. 2026-12-29 앞서 해보기. 한국어 지원."
+    },
+    "Lone City": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "메모": "2026-12-24 등록. YangYuanJie 무료 오픈월드 좀비 슈팅. 2027-01-01 앞서 해보기. 한국어 지원."
     }
   },
   "_관찰메모": {
@@ -469,7 +493,8 @@
     "2026-12-16": "내장 브라우저로 스팀 토론·상점·Web API, 인벤(?p=1)·핫벤·아카라이브·루리웹 메인·서든어택 공지 모두 당일 값 확인. 스팀 공지는 store.steampowered.com/feeds/news/app/<id>/ RSS를 같은 출처 fetch로 여러 게임 한 번에 읽힌다. 스팀 토론 글 시각은 data-timestamp 속성에서 얻는다. x.com은 WebFetch가 robots로 막혀 WebSearch 결과의 본문만 쓸 수 있다.",
     "2026-12-17": "서든어택은 목요일 정기점검(03~10시) 동안 sa.nexon.com 전체가 gamebulletin.nexon.com/sa/inspection.aspx 로 넘어가 공지 목록을 못 연다. 핫벤은 200위까지 한 화면에 있다. 03·04 표 게임 부제(.g-name em)·날짜 보조 줄(.dsub)·열람 목록 간격 스타일이 빠져 있어 head 끝에 <style>로 추가했다. 다음 판도 이 head를 그대로 복사할 것.",
     "2026-12-18": "내장 브라우저 탭에서 같은 출처 fetch로 스팀 토론 16종·상점 24종·공지 RSS를 한 번에 읽었다. 스팀 토론 탭에서 상대 경로 fetch가 한 번 실패해 절대 주소로 바꾸니 됐다. 서든어택 홈페이지는 점검 이튿날 정상. 인벤 댓글은 fetch로 안 오고 글을 직접 열어야 .cmtContent에서 읽힌다. 에이펙스 랭크 하락 항의는 세 글이 같은 이용자였으니 작성자를 꼭 확인할 것. 12/16 발표된 EA·새비 소식을 12/17 판이 놓쳤다 — 루리웹 메인 뉴스 블록을 매일 훑을 것.",
-    "2026-12-23": "스팀 상점 한국어 지원 여부는 #languageTable에 '한국어' 줄이 있는지가 아니라 그 줄이 unsupported('지원하지 않음')인지로 판단할 것. 미지원 게임에도 줄은 나온다(Steel Bounty·HUNGER·SP 등 오판 사례). 스팀 신작 검색은 store.steampowered.com/search/results/?tags=1663&sort_by=Released_DESC&infinite=1 을 같은 출처 fetch. 토론 글 목록 2쪽은 /discussions/0/?fp=2, 답글 2쪽은 ?ctp=2. 루리웹 PC 정보 게시판(bbs.ruliweb.com/pc/board/1003)과 뉴스 기사 하단 '관련 기사'에서 12/21 판이 놓친 서든어택 결승·탈출전 소식을 찾았다. 아카라이브 오버워치 채널은 /b/playoverwatch(/b/overwatch는 빈 채널). 서든어택은 수요일에도 정기점검(07~10시)이 있을 수 있다. ★12/21 판 head에는 .g-name em·.dsub·.evkey a+.d 스타일이 없었다(12/11 head를 쓴 탓). 12/22·12/23 판에서 되살렸으니 다음 판은 12/23 head를 복사할 것."
+    "2026-12-23": "스팀 상점 한국어 지원 여부는 #languageTable에 '한국어' 줄이 있는지가 아니라 그 줄이 unsupported('지원하지 않음')인지로 판단할 것. 미지원 게임에도 줄은 나온다(Steel Bounty·HUNGER·SP 등 오판 사례). 스팀 신작 검색은 store.steampowered.com/search/results/?tags=1663&sort_by=Released_DESC&infinite=1 을 같은 출처 fetch. 토론 글 목록 2쪽은 /discussions/0/?fp=2, 답글 2쪽은 ?ctp=2. 루리웹 PC 정보 게시판(bbs.ruliweb.com/pc/board/1003)과 뉴스 기사 하단 '관련 기사'에서 12/21 판이 놓친 서든어택 결승·탈출전 소식을 찾았다. 아카라이브 오버워치 채널은 /b/playoverwatch(/b/overwatch는 빈 채널). 서든어택은 수요일에도 정기점검(07~10시)이 있을 수 있다. ★12/21 판 head에는 .g-name em·.dsub·.evkey a+.d 스타일이 없었다(12/11 head를 쓴 탓). 12/22·12/23 판에서 되살렸으니 다음 판은 12/23 head를 복사할 것.",
+    "2026-12-24": "내장 브라우저로 전 소스 당일 값 확인. 서든어택 공식 홈페이지는 GM이야기 글(InfoCenter/gmstory/view.aspx?n4ArticleSN=번호)을 직접 열면 댓글 원문을 읽을 수 있어, 국내 3축에 서든 반응이 없을 때 대신 쓸 수 있다(fetch로는 댓글이 안 온다). 루리웹 PC 정보 글 댓글은 fetch로 .comment .text에서 읽힌다. Break Reality(5617580)는 12/23 출시로 적었으나 상점은 '출시 예정' — 출시 당일 상점을 다시 볼 것."
   },
   "_해외경로": {
     "_왜": "2026-09-01 감사 결과, 8월~9/1 리포트의 '글로벌 포커스' 링크 139건 중 해외 커뮤니티 원문은 0건이었다(해외 매체 70·공식 60·국내 9). 해외 반응이 전부 '기자가 요약한 여론'이라 국내의 ev cm 에 해당하는 축이 없었다. 스팀 커뮤니티로 그 축을 만든다.",
@@ -831,6 +856,30 @@
         "토론": "https://steamcommunity.com/app/2947770/discussions/",
         "상점": "https://store.steampowered.com/app/2947770/?l=koreana",
         "메모": "2026-12-23 등록. Press F Studios·Digipotato 5인 협동 좀비 슈팅. 데모 2027년 초(루리웹 233728)."
+      },
+      "헬다이버즈 2": {
+        "appid": 553850,
+        "토론": "https://steamcommunity.com/app/553850/discussions/",
+        "상점": "https://store.steampowered.com/app/553850/?l=koreana",
+        "메모": "2026-12-24 등록. 애로우헤드 3인칭 협동 슈터. 활성 토론 1,060건, 30일 평가 6,234개 61%, 한국어 15,224개 51%."
+      },
+      "FRAGNAROK": {
+        "appid": 4524790,
+        "토론": "https://steamcommunity.com/app/4524790/discussions/",
+        "상점": "https://store.steampowered.com/app/4524790/?l=koreana",
+        "메모": "2026-12-24 등록. Malott Gameworks 무료 아레나 슈터. 2026-12-23 출시. 한국어 미지원."
+      },
+      "Knallbunt": {
+        "appid": 5733110,
+        "토론": "https://steamcommunity.com/app/5733110/discussions/",
+        "상점": "https://store.steampowered.com/app/5733110/?l=koreana",
+        "메모": "2026-12-24 등록. Fennrivo Studios 무료 만화풍 아레나 FPS. 2026-12-29 앞서 해보기. 한국어 지원."
+      },
+      "Lone City": {
+        "appid": 3764180,
+        "토론": "https://steamcommunity.com/app/3764180/discussions/",
+        "상점": "https://store.steampowered.com/app/3764180/?l=koreana",
+        "메모": "2026-12-24 등록. YangYuanJie 무료 오픈월드 좀비 슈팅. 2027-01-01 앞서 해보기. 한국어 지원."
       }
     },
     "_관찰메모": {
