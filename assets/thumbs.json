@@ -576,6 +576,13 @@
       "steam_appid": "3764180",
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764180/ed8aaf50d018a031bec7e5fbf153d4a56167271e/capsule_616x353.jpg?t=1797505394",
       "메모": "2026-12-24 상점 og:image."
+    },
+    "데드빗: 익스트렉션": {
+      "mono": "DBX",
+      "name": "DEADBIT: EXTRACTION",
+      "steam_appid": null,
+      "url": null,
+      "메모": "2026-12-25 등록. 스팀 페이지 미확인이라 브랜드 타일."
     }
   },
   "_이미지필요": [
