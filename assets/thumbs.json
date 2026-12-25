@@ -583,6 +583,34 @@
       "steam_appid": null,
       "url": null,
       "메모": "2026-12-25 등록. 스팀 페이지 미확인이라 브랜드 타일."
+    },
+    "Break Reality": {
+      "mono": "BR",
+      "name": "BREAK REALITY",
+      "steam_appid": "5617580",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5617580/7c3c44d154466b45ea7b221083833ce638c005d0/capsule_616x353.jpg?t=1798073681",
+      "메모": "2026-12-26 상점 og:image."
+    },
+    "Escalation: Storm the Fort": {
+      "mono": "ESC",
+      "name": "ESCALATION",
+      "steam_appid": "5792500",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5792500/1ac0a1973026c5392045feba3eb00d101b6f92f0/capsule_616x353.jpg?t=1797856511",
+      "메모": "2026-12-26 상점 og:image."
+    },
+    "Back 4 Blood 2": {
+      "mono": "B4B",
+      "name": "BACK 4 BLOOD 2",
+      "steam_appid": "2411680",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2411680/75699eec9965ebcd147d123efb070f59d7b2e83f/capsule_616x353.jpg?t=1797703738",
+      "메모": "2026-12-26 상점 og:image."
+    },
+    "데스루프": {
+      "mono": "DLP",
+      "name": "DEATHLOOP",
+      "steam_appid": "1252330",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1252330/capsule_616x353.jpg?t=1750785409",
+      "메모": "2026-12-26 상점 og:image."
     }
   },
   "_이미지필요": [
