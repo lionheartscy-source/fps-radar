@@ -632,6 +632,13 @@
       "steam_appid": "5791010",
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5791010/04131d3bf9dcb510c09b0c065e8d5f9296b9bb3e/capsule_616x353.jpg?t=1798322857",
       "메모": "2026-12-28 상점 og:image."
+    },
+    "Unlawful Assembly": {
+      "mono": "UA",
+      "name": "UNLAWFUL ASSEMBLY",
+      "steam_appid": "5787680",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5787680/4d42049150b01d59c4fa024f1672d803019ffe83/capsule_616x353.jpg?t=1798495854",
+      "메모": "2026-12-29 상점 og:image."
     }
   },
   "_이미지필요": [
