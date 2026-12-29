@@ -512,6 +512,12 @@
       "아카라이브": null,
       "인벤": null,
       "확인": "2026-12-29 등록. 국내 게시판 미확인."
+    },
+    "On Sight": {
+      "루리웹": null,
+      "아카라이브": null,
+      "인벤": null,
+      "확인": "2026-12-30 등록. 국내 게시판 미확인."
     }
   },
   "_관찰메모": {
@@ -542,7 +548,8 @@
     "2026-12-26": "내장 브라우저로 전 소스 당일 값 확인. 인벤 댓글은 .cmtContent가 비어 오고 '.commentList li, #powerbbsCmt2 li'의 innerText로 읽힌다. PUBG 스팀 토론(/discussions/0/)은 목록이 비어 읽지 못했다. 배그 이벤트 기간은 pubg.com/ko/events/notice/<번호>(월별 특별 보급)를 내장 브라우저로 열면 KST로 나온다. thisisgame.com은 WebFetch 한도로 두 번 실패. tools/_build_lib_202612.py는 PC 쪽 파이썬(3.12 미만)에서 launch_row의 f-string 안 백슬래시 때문에 문법 오류가 나니 grp 표현을 빼고 읽을 것. head는 12/25 판을 복사했다.",
     "2026-12-27": "내장 브라우저로 전 소스 당일 값 확인. 워독스 공지 댓글은 steamcommunity.com/app/<id>/eventcomments/ 목록에서 글을 찾아 fetch(?ctp=2)로 읽힌다. 한국어 스팀 평가 원문은 /app/<id>/reviews/?browsefilter=mostrecent&filterLanguage=koreana 로 읽힌다. Knallbunt는 상점 날짜가 12/29에서 12/27로 앞당겨졌으니 출시 직전 작품은 매일 상점을 다시 볼 것. nate 스포츠·senseos.gg는 WebFetch 실패. head는 12/26 판을 복사했다.",
     "2026-12-28": "내장 브라우저로 전 소스 당일 값 확인. 같은 출처 fetch까지 세면 웹 조회가 실행당 상한 100회를 넘었다. 다음부터는 토론 목록은 상위 10종, 공지 댓글은 마지막 2쪽만, 상점은 표에 올릴 8종만 읽어 줄일 것. EA 포럼 배틀필드 6 기술 게시판(forums.ea.com/category/battlefield-6-en/discussions/battlefield-6-technical-issues-en)은 목록의 조회·댓글 수가 읽히지만 답글 본문은 안 나온다. 발로란트 V27 소식은 검색 제목만 봐 싣지 않았으니 다음 판에서 확인할 것. _build_lib_202612.py의 grp f-string은 3.12 미만에서 오류. 주간 W51 판에는 <p class=lead>와 액션 <p>가 두 겹이었고 W52에서 바로잡았으니 다음 주간은 W52 head를 복사할 것. head는 12/27 판을 복사했다.",
-    "2026-12-29": "내장 브라우저로 스팀 토론·상점·Web API, 인벤·핫벤·루리웹 메인·서든어택·배그 공식 당일 값 확인. 웹 조회 약 100회로 상한에 닿아 아카라이브·오버워치/PUBG 스팀 토론은 열지 않았다. 서든 GM이야기 본문은 그림(img.sa.nexon.com/gm/날짜/bp_event*.jpg)이라 페이지에서 그림만 크게 띄워 화면 캡처로 읽었다. Escalation(5792500)은 출시 당일 상점 날짜가 사라졌으니 다시 볼 것. arcraiders.com은 WebFetch 실패. head는 12/28 판을 복사했다(title의 날짜도 바꿀 것)."
+    "2026-12-29": "내장 브라우저로 스팀 토론·상점·Web API, 인벤·핫벤·루리웹 메인·서든어택·배그 공식 당일 값 확인. 웹 조회 약 100회로 상한에 닿아 아카라이브·오버워치/PUBG 스팀 토론은 열지 않았다. 서든 GM이야기 본문은 그림(img.sa.nexon.com/gm/날짜/bp_event*.jpg)이라 페이지에서 그림만 크게 띄워 화면 캡처로 읽었다. Escalation(5792500)은 출시 당일 상점 날짜가 사라졌으니 다시 볼 것. arcraiders.com은 WebFetch 실패. head는 12/28 판을 복사했다(title의 날짜도 바꿀 것).",
+    "2026-12-30": "내장 브라우저로 스팀 토론·상점·Web API, 인벤·핫벤·루리웹 메인·서든어택·배그 공식 당일 값 확인. 웹 조회 약 94회. 러시아의 4A Games 지정 소식은 루리웹 메인 뉴스 블록에서 처음 잡았다. Escalation은 상점 날짜가 12/29로 바뀌어 출시됐다. 발로란트 V27은 1/6 시작설뿐이고 라이엇 공식 날짜를 못 찾았으니 다음 판에서 확인할 것. IGDB 캐시는 52건 중 51건이 12/31 임시 날짜였다. 아카라이브는 이틀 연속 열지 않았다. head는 12/29 판을 복사했다."
   },
   "_해외경로": {
     "_왜": "2026-09-01 감사 결과, 8월~9/1 리포트의 '글로벌 포커스' 링크 139건 중 해외 커뮤니티 원문은 0건이었다(해외 매체 70·공식 60·국내 9). 해외 반응이 전부 '기자가 요약한 여론'이라 국내의 ev cm 에 해당하는 축이 없었다. 스팀 커뮤니티로 그 축을 만든다.",
@@ -975,6 +982,12 @@
         "토론": "https://steamcommunity.com/app/5787680/discussions/",
         "상점": "https://store.steampowered.com/app/5787680/?l=koreana",
         "메모": "2026-12-29 등록. 12/28 출시, 9,350원, Bitumen Games, 한국어 미지원."
+      },
+      "On Sight": {
+        "appid": 4304470,
+        "토론": "https://steamcommunity.com/app/4304470/discussions/",
+        "상점": "https://store.steampowered.com/app/4304470/?l=koreana",
+        "메모": "2026-12-30 스팀 앞서 해보기 출시(무료, dotAtomic, 아레나 FPS, 봇 지원). 한국어 미지원."
       }
     },
     "_관찰메모": {

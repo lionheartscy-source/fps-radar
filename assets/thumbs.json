@@ -639,6 +639,13 @@
       "steam_appid": "5787680",
       "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5787680/4d42049150b01d59c4fa024f1672d803019ffe83/capsule_616x353.jpg?t=1798495854",
       "메모": "2026-12-29 상점 og:image."
+    },
+    "On Sight": {
+      "mono": "OS",
+      "name": "ON SIGHT",
+      "steam_appid": "4304470",
+      "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4304470/611a7b799fbf6dd82cd171efdce5d06f682f3d0d/capsule_616x353.jpg?t=1798563627",
+      "메모": "2026-12-30 상점 og:image."
     }
   },
   "_이미지필요": [
