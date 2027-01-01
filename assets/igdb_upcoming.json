@@ -1,53 +1,8 @@
 {
-    "_생성시각":  "2026-12-31 09:20:13",
+    "_생성시각":  "2027-01-01 09:20:14",
     "_범위":  "향후 60일 · 장르=Shooter · PC/PS/Xbox",
     "_주의":  "IGDB 등록 기준이라 국내 게임·미등록 신작은 빠질 수 있음. 웹 검색으로 보완할 것.",
     "releases":  [
-                     {
-                         "name":  "Chronos Private Academy",
-                         "date":  "2027-01-01",
-                         "human":  "Jan 2027",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/chronos-private-academy",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe2rn.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe2rn.jpg"
-                     },
-                     {
-                         "name":  "Wagonslaught",
-                         "date":  "2027-01-01",
-                         "human":  "Jan 2027",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/wagonslaught",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3s4.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe3s4.jpg"
-                     },
-                     {
-                         "name":  "Breach",
-                         "date":  "2027-01-01",
-                         "human":  "Jan 01, 2027",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/breach--8",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cody1j.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cody1j.jpg"
-                     },
-                     {
-                         "name":  "Karous -The Blur of Re:venant- New Order",
-                         "date":  "2027-01-01",
-                         "human":  "Jan 2027",
-                         "platform":  "PlayStation 4",
-                         "igdb_url":  "https://www.igdb.com/games/karous-the-blur-of-re-venant-new-order",
-                         "cover_url":  null,
-                         "banner_url":  null
-                     },
-                     {
-                         "name":  "Deepwell Rising",
-                         "date":  "2027-01-01",
-                         "human":  "Jan 01, 2027",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/deepwell-rising",
-                         "cover_url":  null,
-                         "banner_url":  null
-                     },
                      {
                          "name":  "The Void",
                          "date":  "2027-01-05",
@@ -92,6 +47,15 @@
                          "igdb_url":  "https://www.igdb.com/games/buggos-death-squad",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/cod6ji.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cod6ji.jpg"
+                     },
+                     {
+                         "name":  "Last Relay",
+                         "date":  "2027-01-08",
+                         "human":  "Jan 08, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/last-relay",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe41w.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe41w.jpg"
                      },
                      {
                          "name":  "Nendo Battle",
@@ -175,15 +139,6 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coddfh.jpg"
                      },
                      {
-                         "name":  "Dark Zone",
-                         "date":  "2027-01-14",
-                         "human":  "Jan 14, 2027",
-                         "platform":  "PC (Microsoft Windows)",
-                         "igdb_url":  "https://www.igdb.com/games/dark-zone--1",
-                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co7471.jpg",
-                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co7471.jpg"
-                     },
-                     {
                          "name":  "Half Grip",
                          "date":  "2027-01-14",
                          "human":  "Jan 14, 2027",
@@ -200,6 +155,24 @@
                          "igdb_url":  "https://www.igdb.com/games/blightfall",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1et.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe1et.jpg"
+                     },
+                     {
+                         "name":  "Friendslop Extraction",
+                         "date":  "2027-01-14",
+                         "human":  "Jan 14, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/friendslop-extraction",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe3uy.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe3uy.jpg"
+                     },
+                     {
+                         "name":  "Dark Zone",
+                         "date":  "2027-01-14",
+                         "human":  "Jan 14, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/dark-zone--1",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/co7471.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/co7471.jpg"
                      },
                      {
                          "name":  "SturmjÃ¤ger",
@@ -382,6 +355,24 @@
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/cocrzy.jpg"
                      },
                      {
+                         "name":  "Bad Trip: NYC",
+                         "date":  "2027-01-28",
+                         "human":  "Jan 28, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/bad-trip-nyc",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe1cf.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe1cf.jpg"
+                     },
+                     {
+                         "name":  "Duck It",
+                         "date":  "2027-01-28",
+                         "human":  "Jan 28, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/duck-it",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0ys.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe0ys.jpg"
+                     },
+                     {
                          "name":  "Sun to Sun: Endure",
                          "date":  "2027-01-28",
                          "human":  "Jan 28, 2027",
@@ -389,6 +380,24 @@
                          "igdb_url":  "https://www.igdb.com/games/sun-to-sun-endure",
                          "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coda7y.jpg",
                          "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coda7y.jpg"
+                     },
+                     {
+                         "name":  "BrickOps",
+                         "date":  "2027-01-28",
+                         "human":  "Jan 28, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/brickops",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/coe0me.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/coe0me.jpg"
+                     },
+                     {
+                         "name":  "Pillars Party",
+                         "date":  "2027-01-29",
+                         "human":  "Jan 29, 2027",
+                         "platform":  "PC (Microsoft Windows)",
+                         "igdb_url":  "https://www.igdb.com/games/pillars-party",
+                         "cover_url":  "https://images.igdb.com/igdb/image/upload/t_cover_big/codfib.jpg",
+                         "banner_url":  "https://images.igdb.com/igdb/image/upload/t_720p/codfib.jpg"
                      }
                  ]
 }
